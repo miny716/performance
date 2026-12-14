@@ -1,0 +1,81 @@
+{
+  "meta": {
+    "api": "/api/sgm.console.web/vitals_metric/summary",
+    "app": "BTripHotel",
+    "params": {
+      "app": "BTripHotel",
+      "url": "https://trip.jd.com/whotel",
+      "start_second": "1794844800",
+      "end_second": "1794931200"
+    },
+    "fetchedAt": "2026-11-18T16:30:15.631Z",
+    "fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+    "note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+  },
+  "data": {
+    "ttiTotal": 2,
+    "fcpTotal": 3,
+    "clsTP": {
+      "TP50": 0.009999999776479999,
+      "TP90": 0.009999999776479999,
+      "TP75": 0.009999999776479999,
+      "TP95": 0.009999999776479999
+    },
+    "fcpTP": {
+      "TP50": 1833.3333333333333,
+      "TP90": 1833.3333333333333,
+      "TP75": 1833.3333333333333,
+      "TP95": 1833.3333333333333
+    },
+    "tbt": 96.5,
+    "ttfb": 309,
+    "fp": 1160,
+    "lcpTotal": 3,
+    "score": 59,
+    "fcp": 1833.33,
+    "tbtTP": {
+      "TP50": 96.5,
+      "TP90": 96.5,
+      "TP75": 96.5,
+      "TP95": 96.5
+    },
+    "lcp": 2740,
+    "lcpScore": 85,
+    "fcpScore": 89,
+    "ttiScore": 96,
+    "tti": 2974.85,
+    "cls": 0.01,
+    "tbtTotal": 2,
+    "tbtScore": 98,
+    "fpScore": 84,
+    "fpTotal": 3,
+    "lcpTP": {
+      "TP50": 2740,
+      "TP90": 2740,
+      "TP75": 2740,
+      "TP95": 2740
+    },
+    "fpTP": {
+      "TP50": 1160,
+      "TP90": 1160,
+      "TP75": 1160,
+      "TP95": 1160
+    },
+    "ttfbScore": 100,
+    "clsScore": 100,
+    "clsTotal": 3,
+    "ttfbTP": {
+      "TP50": 308.99999999996663,
+      "TP90": 308.99999999996663,
+      "TP75": 308.99999999996663,
+      "TP95": 308.99999999996663
+    },
+    "ttfbTotal": 3,
+    "ttiTP": {
+      "TP50": 2974.850097655,
+      "TP90": 2974.850097655,
+      "TP75": 2974.850097655,
+      "TP95": 2974.850097655
+    }
+  }
+}

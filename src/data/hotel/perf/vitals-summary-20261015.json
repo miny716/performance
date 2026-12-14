@@ -1,0 +1,822 @@
+{
+  "meta": {
+    "app": "BTripHotel",
+    "date": "2026-10-15",
+    "timezone": "UTC+8",
+    "startSecond": 1791993600,
+    "endSecond": 1792080000,
+    "source": "SGM OpenAPI @ http://phevos.jdfin.local",
+    "fetchedAt": "2026-10-28T05:15:31.470Z",
+    "caliber": "Web Vitals 为 P95 口径（TP95），page_metric 为平均耗时（*Avg），按小时桶原样落盘，未做二次聚合。",
+    "limitations": [
+      "SGM Web SDK 只在硬加载时采 vitals，SPA 软导航（首页→列表→详情）不产生 vitals 样本，路由级样本量显著低于 page_metric 的 total。",
+      "vitals_metric 的 url_like 被服务端忽略（返回应用级），路由级 vitals 只能按精确 URL 取；带路径参数的 /detail/:id、/list/:city、/hotelOrder/:id 无法单独取到，详情页 vitals 缺失。",
+      "page_metric 的 url_like 为子串匹配（非正则），可用于覆盖参数化路由。",
+      "SGM 不提供 LCP 元素选择器、单条长任务明细；长任务只能用 TBT（总阻塞时间）近似，阻塞阶段只能用 page_metric 分段（DNS/TCP/TTFB/资源/DOM）近似。",
+      "vitals 时序桶不含样本数（*Total 只在 summary 中），空桶与“有样本但值为 0”不可区分。"
+    ],
+    "routes": [
+      {
+        "key": "home",
+        "label": "首页",
+        "match": "url",
+        "url": "https://trip.jd.com/whotel"
+      },
+      {
+        "key": "jump",
+        "label": "中间页",
+        "match": "url",
+        "url": "https://trip.jd.com/whotel/jump"
+      },
+      {
+        "key": "list",
+        "label": "列表",
+        "match": "url",
+        "url": "https://trip.jd.com/whotel/list"
+      },
+      {
+        "key": "listAll",
+        "label": "列表(含城市路径)",
+        "match": "url_like",
+        "url_like": "whotel/list"
+      },
+      {
+        "key": "detail",
+        "label": "详情",
+        "match": "url",
+        "url": "https://trip.jd.com/whotel/detail"
+      },
+      {
+        "key": "detailAll",
+        "label": "详情(含路径参数)",
+        "match": "url_like",
+        "url_like": "whotel/detail"
+      },
+      {
+        "key": "order",
+        "label": "下单",
+        "match": "url",
+        "url": "https://trip.jd.com/whotel/order"
+      },
+      {
+        "key": "hotelOrder",
+        "label": "订单详情",
+        "match": "url",
+        "url": "https://trip.jd.com/whotel/hotelOrder"
+      },
+      {
+        "key": "hotelOrderAll",
+        "label": "订单详情(含路径参数)",
+        "match": "url_like",
+        "url_like": "whotel/hotelOrder"
+      }
+    ],
+    "api": "/vitals_metric/summary",
+    "params": {
+      "app": {
+        "app": "BTripHotel",
+        "start_second": "1791993600",
+        "end_second": "1792080000"
+      },
+      "home": {
+        "app": "BTripHotel",
+        "start_second": "1791993600",
+        "end_second": "1792080000",
+        "url": "https://trip.jd.com/whotel"
+      },
+      "jump": {
+        "app": "BTripHotel",
+        "start_second": "1791993600",
+        "end_second": "1792080000",
+        "url": "https://trip.jd.com/whotel/jump"
+      },
+      "list": {
+        "app": "BTripHotel",
+        "start_second": "1791993600",
+        "end_second": "1792080000",
+        "url": "https://trip.jd.com/whotel/list"
+      },
+      "detail": {
+        "app": "BTripHotel",
+        "start_second": "1791993600",
+        "end_second": "1792080000",
+        "url": "https://trip.jd.com/whotel/detail"
+      },
+      "order": {
+        "app": "BTripHotel",
+        "start_second": "1791993600",
+        "end_second": "1792080000",
+        "url": "https://trip.jd.com/whotel/order"
+      },
+      "hotelOrder": {
+        "app": "BTripHotel",
+        "start_second": "1791993600",
+        "end_second": "1792080000",
+        "url": "https://trip.jd.com/whotel/hotelOrder"
+      }
+    },
+    "verification": {
+      "method": "独立重查 3 组，数值按相对误差 ≤ 1e-9 比对；SGM 服务端聚合顺序不同会产生 1e-15 级浮点差，不视为不一致。",
+      "rechecked": [
+        {
+          "dataset": "vitals-summary",
+          "route": "jump",
+          "passed": true,
+          "differences": []
+        },
+        {
+          "dataset": "vitals-hourly",
+          "route": "jump",
+          "passed": true,
+          "differences": []
+        },
+        {
+          "dataset": "page-hourly",
+          "route": "detailAll",
+          "passed": true,
+          "differences": []
+        }
+      ],
+      "passed": true,
+      "verifiedAt": "2026-10-28T05:16:31.571Z"
+    },
+    "structure": {
+      "vitalsSummary": {
+        "app": {
+          "samples": 5379,
+          "hasScore": true
+        },
+        "home": {
+          "samples": 109,
+          "hasScore": true
+        },
+        "jump": {
+          "samples": 3317,
+          "hasScore": true
+        },
+        "list": {
+          "samples": 41,
+          "hasScore": true
+        },
+        "detail": {
+          "samples": 0,
+          "hasScore": true
+        },
+        "order": {
+          "samples": 175,
+          "hasScore": true
+        },
+        "hotelOrder": {
+          "samples": 833,
+          "hasScore": true
+        }
+      },
+      "vitalsHourly": {
+        "app": {
+          "buckets": 25,
+          "uniqueTimes": 25,
+          "sorted": true,
+          "nonEmpty": 25,
+          "invalid": 0
+        },
+        "home": {
+          "buckets": 24,
+          "uniqueTimes": 24,
+          "sorted": true,
+          "nonEmpty": 20,
+          "invalid": 0
+        },
+        "jump": {
+          "buckets": 25,
+          "uniqueTimes": 25,
+          "sorted": true,
+          "nonEmpty": 25,
+          "invalid": 0
+        },
+        "list": {
+          "buckets": 25,
+          "uniqueTimes": 25,
+          "sorted": true,
+          "nonEmpty": 15,
+          "invalid": 0
+        },
+        "detail": {
+          "buckets": 1,
+          "uniqueTimes": 1,
+          "sorted": true,
+          "nonEmpty": 0,
+          "invalid": 0
+        },
+        "order": {
+          "buckets": 25,
+          "uniqueTimes": 25,
+          "sorted": true,
+          "nonEmpty": 21,
+          "invalid": 0
+        },
+        "hotelOrder": {
+          "buckets": 25,
+          "uniqueTimes": 25,
+          "sorted": true,
+          "nonEmpty": 24,
+          "invalid": 0
+        }
+      },
+      "pageHourly": {
+        "app": {
+          "buckets": 25,
+          "uniqueTimes": 25,
+          "sorted": false,
+          "nonEmpty": 25,
+          "invalid": 0
+        },
+        "home": {
+          "buckets": 24,
+          "uniqueTimes": 24,
+          "sorted": false,
+          "nonEmpty": 20,
+          "invalid": 0
+        },
+        "jump": {
+          "buckets": 25,
+          "uniqueTimes": 25,
+          "sorted": false,
+          "nonEmpty": 25,
+          "invalid": 0
+        },
+        "list": {
+          "buckets": 25,
+          "uniqueTimes": 25,
+          "sorted": false,
+          "nonEmpty": 25,
+          "invalid": 0
+        },
+        "listAll": {
+          "buckets": 25,
+          "uniqueTimes": 25,
+          "sorted": false,
+          "nonEmpty": 25,
+          "invalid": 0
+        },
+        "detail": {
+          "buckets": 11,
+          "uniqueTimes": 11,
+          "sorted": false,
+          "nonEmpty": 6,
+          "invalid": 0
+        },
+        "detailAll": {
+          "buckets": 25,
+          "uniqueTimes": 25,
+          "sorted": false,
+          "nonEmpty": 25,
+          "invalid": 0
+        },
+        "order": {
+          "buckets": 25,
+          "uniqueTimes": 25,
+          "sorted": false,
+          "nonEmpty": 25,
+          "invalid": 0
+        },
+        "hotelOrder": {
+          "buckets": 25,
+          "uniqueTimes": 25,
+          "sorted": false,
+          "nonEmpty": 23,
+          "invalid": 0
+        },
+        "hotelOrderAll": {
+          "buckets": 25,
+          "uniqueTimes": 25,
+          "sorted": false,
+          "nonEmpty": 25,
+          "invalid": 0
+        }
+      }
+    },
+    "note": "page_metric 桶返回顺序不保证按时间递增，分析时需按 time 排序；vitals 时序桶不含样本数。",
+    "unavailableRoutes": {
+      "detail": "vitals 只有 1 个硬加载样本（且为空桶），参数化 /detail/:id 无法按 URL 聚合，详情页 vitals 不可得；page_metric 可覆盖。",
+      "parameterized": "vitals_metric 的 url_like 被服务端忽略，/list/:city、/hotelOrder/:id 等带路径参数的页面无法单独取 vitals；page_metric 的子串匹配可覆盖。"
+    }
+  },
+  "data": {
+    "app": {
+      "fid": 32.14,
+      "ttiTotal": 1453,
+      "inpScore": 83,
+      "fcpTotal": 5911,
+      "clsTP": {
+        "TP50": 0.1625676123699455,
+        "TP90": 0.2121480867165897,
+        "TP75": 0.19777572532516127,
+        "TP95": 0.21214808671658966
+      },
+      "fcpTP": {
+        "TP50": 715.4822363636368,
+        "TP90": 896.8371005238025,
+        "TP75": 853.5753170936803,
+        "TP95": 896.8371005238025
+      },
+      "tbt": 255.52,
+      "ttfb": 155.01,
+      "fp": 682.48,
+      "lcpTotal": 5379,
+      "score": 92,
+      "fcp": 696.93,
+      "tbtTP": {
+        "TP50": 271.53381818181816,
+        "TP90": 330.912,
+        "TP75": 330.8829090909091,
+        "TP95": 330.912
+      },
+      "lcp": 2747.45,
+      "fidScore": 100,
+      "inpTP": {
+        "TP50": 224.0956797656822,
+        "TP90": 577.220405174518,
+        "TP75": 478.992433487918,
+        "TP95": 577.220405174518
+      },
+      "fidTotal": 4045,
+      "lcpScore": 85,
+      "fcpScore": 100,
+      "ttiScore": 73,
+      "inpTotal": 4097,
+      "tti": 5304.94,
+      "inp": 253.84,
+      "cls": 0.15,
+      "tbtTotal": 1375,
+      "tbtScore": 84,
+      "fpScore": 98,
+      "fidTP": {
+        "TP50": 24.287317677303168,
+        "TP90": 57.163312661631004,
+        "TP75": 56.42872674329407,
+        "TP95": 57.163312661631004
+      },
+      "fpTotal": 3077,
+      "lcpTP": {
+        "TP50": 2883.1617946165134,
+        "TP90": 3954.0602543565446,
+        "TP75": 3710.9535018598563,
+        "TP95": 3954.0602543565437
+      },
+      "fpTP": {
+        "TP50": 700.480305222581,
+        "TP90": 857.5416644384073,
+        "TP75": 809.7144295162581,
+        "TP95": 857.5416644384072
+      },
+      "ttfbScore": 100,
+      "clsScore": 76,
+      "clsTotal": 3032,
+      "ttfbTP": {
+        "TP50": 155.4829951254003,
+        "TP90": 224.7032752334595,
+        "TP75": 211.30811919811876,
+        "TP95": 224.70327523345946
+      },
+      "ttfbTotal": 5863,
+      "ttiTP": {
+        "TP50": 5703.700342165692,
+        "TP90": 6228.457539357401,
+        "TP75": 6209.232143624435,
+        "TP95": 6228.457539357401
+      }
+    },
+    "home": {
+      "fid": 21.31,
+      "ttiTotal": 18,
+      "inpScore": 95,
+      "fcpTotal": 139,
+      "clsTP": {
+        "TP50": 0.18409999851137718,
+        "TP90": 0.18409999851137718,
+        "TP75": 0.18409999851137718,
+        "TP95": 0.18409999851137718
+      },
+      "fcpTP": {
+        "TP50": 1305.6021583611985,
+        "TP90": 1352.861151166954,
+        "TP75": 1342.0338130374575,
+        "TP95": 1352.861151166954
+      },
+      "tbt": 117.31,
+      "ttfb": 284.05,
+      "fp": 1211.24,
+      "lcpTotal": 109,
+      "score": 95,
+      "fcp": 1218.64,
+      "tbtTP": {
+        "TP50": 117.3125,
+        "TP90": 117.3125,
+        "TP75": 117.3125,
+        "TP95": 117.3125
+      },
+      "lcp": 1591.68,
+      "fidScore": 100,
+      "inpTP": {
+        "TP50": 161.33333333333334,
+        "TP90": 161.33333333333334,
+        "TP75": 161.33333333333334,
+        "TP95": 161.33333333333334
+      },
+      "fidTotal": 57,
+      "lcpScore": 99,
+      "fcpScore": 99,
+      "ttiScore": 98,
+      "inpTotal": 54,
+      "tti": 2517.97,
+      "inp": 154.81,
+      "cls": 0.18,
+      "tbtTotal": 16,
+      "tbtScore": 97,
+      "fpScore": 82,
+      "fidTP": {
+        "TP50": 21.33157896577239,
+        "TP90": 21.33157896577239,
+        "TP75": 21.33157896577239,
+        "TP95": 21.33157896577239
+      },
+      "fpTotal": 87,
+      "lcpTP": {
+        "TP50": 1726.3816511521625,
+        "TP90": 1779.115596106291,
+        "TP75": 1764.9871557393185,
+        "TP95": 1779.115596106291
+      },
+      "fpTP": {
+        "TP50": 1265.3551712912804,
+        "TP90": 1277.4931023257632,
+        "TP75": 1277.4931023257632,
+        "TP95": 1277.4931023257632
+      },
+      "ttfbScore": 100,
+      "clsScore": 68,
+      "clsTotal": 80,
+      "ttfbTP": {
+        "TP50": 292.7521003674809,
+        "TP90": 297.64285667000195,
+        "TP75": 297.64285667000195,
+        "TP95": 297.64285667000195
+      },
+      "ttfbTotal": 119,
+      "ttiTP": {
+        "TP50": 2517.966674805133,
+        "TP90": 2517.966674805133,
+        "TP75": 2517.966674805133,
+        "TP95": 2517.966674805133
+      }
+    },
+    "jump": {
+      "fid": 35.81,
+      "ttiTotal": 758,
+      "inpScore": 75,
+      "fcpTotal": 3645,
+      "clsTP": {
+        "TP50": 0.19240801369859803,
+        "TP90": 0.2744920985606119,
+        "TP75": 0.24990011225202788,
+        "TP95": 0.2744920985606119
+      },
+      "fcpTP": {
+        "TP50": 672.5622220597936,
+        "TP90": 933.2691363299189,
+        "TP75": 863.5255418565434,
+        "TP95": 933.2691363299189
+      },
+      "tbt": 206.67,
+      "ttfb": 129.95,
+      "fp": 666.97,
+      "lcpTotal": 3317,
+      "score": 84,
+      "fcp": 664.3,
+      "tbtTP": {
+        "TP50": 206.66666666666666,
+        "TP90": 206.66666666666666,
+        "TP75": 206.66666666666666,
+        "TP95": 206.66666666666666
+      },
+      "lcp": 3485.95,
+      "fidScore": 99,
+      "inpTP": {
+        "TP50": 263.8274932614555,
+        "TP90": 747.5929919137467,
+        "TP75": 612,
+        "TP95": 747.5929919137467
+      },
+      "fidTotal": 2927,
+      "lcpScore": 65,
+      "fcpScore": 100,
+      "ttiScore": 41,
+      "inpTotal": 2968,
+      "tti": 8216.94,
+      "inp": 308.34,
+      "cls": 0.18,
+      "tbtTotal": 3,
+      "tbtScore": 89,
+      "fpScore": 98,
+      "fidTP": {
+        "TP50": 24.656303392360822,
+        "TP90": 69.97318064604185,
+        "TP75": 68.95801151735279,
+        "TP95": 69.97318064604185
+      },
+      "fpTotal": 1799,
+      "lcpTP": {
+        "TP50": 3661.5838687814376,
+        "TP90": 5347.927195565157,
+        "TP75": 4954.251367503751,
+        "TP95": 5347.927195565157
+      },
+      "fpTP": {
+        "TP50": 679.3781543369053,
+        "TP90": 918.1813243040897,
+        "TP75": 836.3778769136212,
+        "TP95": 918.1813243040897
+      },
+      "ttfbScore": 100,
+      "clsScore": 68,
+      "clsTotal": 1772,
+      "ttfbTP": {
+        "TP50": 125.10977524288121,
+        "TP90": 224.9982509994315,
+        "TP75": 203.18880922347967,
+        "TP95": 224.99825099943146
+      },
+      "ttfbTotal": 3601,
+      "ttiTP": {
+        "TP50": 8936.087071480231,
+        "TP90": 9836.07388144481,
+        "TP75": 9799.220979070142,
+        "TP95": 9836.07388144481
+      }
+    },
+    "list": {
+      "fid": 29.44,
+      "ttiTotal": 14,
+      "inpScore": 95,
+      "fcpTotal": 43,
+      "clsTP": {
+        "TP50": 0.08150000055319281,
+        "TP90": 0.08150000055319281,
+        "TP75": 0.08150000055319281,
+        "TP95": 0.08150000055319281
+      },
+      "fcpTP": {
+        "TP50": 828.8395332513652,
+        "TP90": 828.8395332513652,
+        "TP75": 828.8395332513652,
+        "TP95": 828.8395332513652
+      },
+      "tbt": 312.77,
+      "ttfb": 293.04,
+      "fp": 720.32,
+      "lcpTotal": 41,
+      "score": 99,
+      "fcp": 817.19,
+      "tbtTP": {
+        "TP50": 335.4,
+        "TP90": 442.08053691275165,
+        "TP75": 442.0268456375839,
+        "TP95": 442.08053691275165
+      },
+      "lcp": 1707.3,
+      "fidScore": 100,
+      "inpTP": {
+        "TP50": 152.28571428571428,
+        "TP90": 152.28571428571428,
+        "TP75": 152.28571428571428,
+        "TP95": 152.28571428571428
+      },
+      "fidTotal": 25,
+      "lcpScore": 99,
+      "fcpScore": 100,
+      "ttiScore": 82,
+      "inpTotal": 28,
+      "tti": 4555.88,
+      "inp": 152.29,
+      "cls": 0.08,
+      "tbtTotal": 745,
+      "tbtScore": 78,
+      "fpScore": 97,
+      "fidTP": {
+        "TP50": 29.439999980925357,
+        "TP90": 29.439999980925357,
+        "TP75": 29.439999980925357,
+        "TP95": 29.439999980925357
+      },
+      "fpTotal": 32,
+      "lcpTP": {
+        "TP50": 1727.2609744188464,
+        "TP90": 1727.260974418846,
+        "TP75": 1727.2609744188464,
+        "TP95": 1727.2609744188464
+      },
+      "fpTP": {
+        "TP50": 735.971872806522,
+        "TP90": 735.971872806522,
+        "TP75": 735.971872806522,
+        "TP95": 735.971872806522
+      },
+      "ttfbScore": 100,
+      "clsScore": 94,
+      "clsTotal": 32,
+      "ttfbTP": {
+        "TP50": 296.05740771468146,
+        "TP90": 296.0574077146815,
+        "TP75": 296.05740771468146,
+        "TP95": 296.05740771468146
+      },
+      "ttfbTotal": 54,
+      "ttiTP": {
+        "TP50": 4555.878570556764,
+        "TP90": 4555.878570556764,
+        "TP75": 4555.878570556764,
+        "TP95": 4555.878570556764
+      }
+    },
+    "detail": {
+      "tbtScore": 85,
+      "score": 0,
+      "tbtTP": {
+        "TP50": 250,
+        "TP90": 250,
+        "TP75": 250,
+        "TP95": 250
+      },
+      "tbt": 250,
+      "tbtTotal": 1
+    },
+    "order": {
+      "fid": 26.87,
+      "ttiTotal": 13,
+      "inpScore": 99,
+      "fcpTotal": 171,
+      "clsTP": {
+        "TP50": 0.06047513811895407,
+        "TP90": 0.06092265176777175,
+        "TP75": 0.06092265176777175,
+        "TP95": 0.06092265176777175
+      },
+      "fcpTP": {
+        "TP50": 504.1111103971978,
+        "TP90": 504.1111103971978,
+        "TP75": 504.1111103971978,
+        "TP95": 504.1111103971978
+      },
+      "tbt": 2240,
+      "ttfb": 100.92,
+      "fp": 487.17,
+      "lcpTotal": 175,
+      "score": 100,
+      "fcp": 494.11,
+      "tbtTP": {
+        "TP50": 2240,
+        "TP90": 2240,
+        "TP75": 2240,
+        "TP95": 2240
+      },
+      "lcp": 1245.97,
+      "fidScore": 100,
+      "inpTP": {
+        "TP50": 103.34328358208955,
+        "TP90": 103.34328358208955,
+        "TP75": 103.34328358208955,
+        "TP95": 103.34328358208955
+      },
+      "fidTotal": 124,
+      "lcpScore": 100,
+      "fcpScore": 100,
+      "ttiScore": 93,
+      "inpTotal": 134,
+      "tti": 3389.42,
+      "inp": 94.99,
+      "cls": 0.05,
+      "tbtTotal": 4,
+      "tbtScore": 6,
+      "fpScore": 100,
+      "fidTP": {
+        "TP50": 27.069354941765724,
+        "TP90": 27.069354941765724,
+        "TP75": 27.069354941765724,
+        "TP95": 27.069354941765724
+      },
+      "fpTotal": 163,
+      "lcpTP": {
+        "TP50": 1305.6674269320324,
+        "TP90": 1305.6674269320324,
+        "TP75": 1305.6674269320324,
+        "TP95": 1305.6674269320324
+      },
+      "fpTP": {
+        "TP50": 499.53619656238,
+        "TP90": 499.53619656238,
+        "TP75": 499.53619656238,
+        "TP95": 499.53619656238
+      },
+      "ttfbScore": 100,
+      "clsScore": 99,
+      "clsTotal": 181,
+      "ttfbTP": {
+        "TP50": 103.81483862474457,
+        "TP90": 103.81483862474457,
+        "TP75": 103.81483862474457,
+        "TP95": 103.81483862474457
+      },
+      "ttfbTotal": 155,
+      "ttiTP": {
+        "TP50": 3389.423058141539,
+        "TP90": 3389.423058141539,
+        "TP75": 3389.423058141539,
+        "TP95": 3389.423058141539
+      }
+    },
+    "hotelOrder": {
+      "fid": 20.29,
+      "ttiTotal": 295,
+      "inpScore": 97,
+      "fcpTotal": 911,
+      "clsTP": {
+        "TP50": 0.1481771305403744,
+        "TP90": 0.15211210779075768,
+        "TP75": 0.15211210779075768,
+        "TP95": 0.15211210779075768
+      },
+      "fcpTP": {
+        "TP50": 737.4909997766114,
+        "TP90": 786.8684975951572,
+        "TP75": 786.8684975951572,
+        "TP95": 786.8684975951572
+      },
+      "tbt": 120.38,
+      "ttfb": 116.63,
+      "fp": 600.82,
+      "lcpTotal": 833,
+      "score": 97,
+      "fcp": 689.35,
+      "tbtTP": {
+        "TP50": 126.00401606425703,
+        "TP90": 128.90763052208834,
+        "TP75": 128.90763052208834,
+        "TP95": 128.90763052208834
+      },
+      "lcp": 1575.64,
+      "fidScore": 100,
+      "inpTP": {
+        "TP50": 140.0073394495413,
+        "TP90": 152.13211009174313,
+        "TP75": 152.13211009174313,
+        "TP95": 152.13211009174313
+      },
+      "fidTotal": 570,
+      "lcpScore": 99,
+      "fcpScore": 100,
+      "ttiScore": 100,
+      "inpTotal": 545,
+      "tti": 1696.51,
+      "inp": 124.2,
+      "cls": 0.13,
+      "tbtTotal": 249,
+      "tbtScore": 97,
+      "fpScore": 99,
+      "fidTP": {
+        "TP50": 21.567368391521875,
+        "TP90": 21.89473680320503,
+        "TP75": 21.894736803205035,
+        "TP95": 21.89473680320503
+      },
+      "fpTotal": 459,
+      "lcpTP": {
+        "TP50": 1625.4911160141548,
+        "TP90": 1732.0708298333138,
+        "TP75": 1731.700481694058,
+        "TP95": 1732.0708298333136
+      },
+      "fpTP": {
+        "TP50": 630.8947724319161,
+        "TP90": 662.9185208255876,
+        "TP75": 662.9185208255876,
+        "TP95": 662.9185208255876
+      },
+      "ttfbScore": 100,
+      "clsScore": 82,
+      "clsTotal": 446,
+      "ttfbTP": {
+        "TP50": 127.78533916816258,
+        "TP90": 141.03183809410422,
+        "TP75": 141.03183809410422,
+        "TP95": 141.03183809410422
+      },
+      "ttfbTotal": 914,
+      "ttiTP": {
+        "TP50": 1739.3860990879812,
+        "TP90": 1835.953567970387,
+        "TP75": 1835.953567970387,
+        "TP95": 1835.953567970387
+      }
+    }
+  }
+}

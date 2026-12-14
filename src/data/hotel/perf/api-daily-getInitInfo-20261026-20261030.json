@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "api": "/api/sgm.console.web/api_metric",
+    "app": "BTripHotel",
+    "params": {
+      "app": "BTripHotel",
+      "duration": "86400",
+      "server_path_like": "csc/common/getInitInfo",
+      "start_second": "1792944000",
+      "end_second": "1793462400"
+    },
+    "fetchedAt": "2026-10-30T05:29:00.178Z",
+    "fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+    "note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+  },
+  "data": [
+    {
+      "fail": 1,
+      "total": 131,
+      "avg": 190,
+      "tp90": 0,
+      "failRate": 0.7634,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793289600000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 32,
+      "avg": 284,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793203200000,
+      "bizFailRate": 0
+    }
+  ]
+}

@@ -1,0 +1,884 @@
+{
+  "meta": {
+    "label": "中间页 /whotel/jump 单次访问瀑布（已脱敏）",
+    "date": "20261121",
+    "time": "23:20:02",
+    "userLabel": "指定用户（userId 已脱敏）",
+    "source": "SGM log type=2(导航)/1(API)/5(静态资源)/6(Web Vitals)",
+    "lcp": 4584,
+    "fcp": 416,
+    "ttfb": 156.1,
+    "loadEnd": 606,
+    "navType": "navigate",
+    "note": "按 originTime+webviewId 归到同一次页面加载；输出已脱敏，不含 userId/ip/deviceId/userAgent/sessionId/webviewId 或带 token 的 URL。"
+  },
+  "navigation": [
+    {
+      "key": "ttfb",
+      "label": "TTFB / HTML 首字节",
+      "start": 0,
+      "end": 158
+    },
+    {
+      "key": "dom",
+      "label": "DOM 解析执行",
+      "start": 158,
+      "end": 390
+    },
+    {
+      "key": "subres",
+      "label": "子资源加载",
+      "start": 390,
+      "end": 603
+    },
+    {
+      "key": "load",
+      "label": "load 事件",
+      "start": 603,
+      "end": 606
+    }
+  ],
+  "resources": [
+    {
+      "kind": "static",
+      "name": "https://storage.jd.com/static-page/jd-did/deployid/*.0.0/index.js",
+      "page": "jump",
+      "start": 196,
+      "end": 199,
+      "cost": 3,
+      "status": 200,
+      "type": "script",
+      "size": 1870
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/css/app-*.css",
+      "page": "jump",
+      "start": 196,
+      "end": 281,
+      "cost": 84,
+      "status": 200,
+      "type": "link",
+      "size": 132171
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/js/app-*.js",
+      "page": "jump",
+      "start": 196,
+      "end": 302,
+      "cost": 105,
+      "status": 200,
+      "type": "script",
+      "size": 909055
+    },
+    {
+      "kind": "static",
+      "name": "https://wl.jd.com/unify.min.js",
+      "page": "jump",
+      "start": 290,
+      "end": 290,
+      "cost": 0,
+      "status": 200,
+      "type": "script",
+      "size": 40474
+    },
+    {
+      "kind": "static",
+      "name": "https://api.map.baidu.com/api",
+      "page": "jump",
+      "start": 375,
+      "end": 380,
+      "cost": 5,
+      "status": 200,
+      "type": "script",
+      "size": 0
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/js/14-fc594de5a7389d2a.js",
+      "page": "jump",
+      "start": 375,
+      "end": 450,
+      "cost": 74,
+      "status": 200,
+      "type": "script",
+      "size": 619
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/js/2014-d936cf61aff1924b.js",
+      "page": "jump",
+      "start": 381,
+      "end": 452,
+      "cost": 71,
+      "status": 200,
+      "type": "script",
+      "size": 9171
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/css/7408-020cb7336d56d440.css",
+      "page": "jump",
+      "start": 381,
+      "end": 455,
+      "cost": 74,
+      "status": 200,
+      "type": "link",
+      "size": 2929
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/js/7408-d3278e5cd90b561f.js",
+      "page": "jump",
+      "start": 381,
+      "end": 456,
+      "cost": 75,
+      "status": 200,
+      "type": "script",
+      "size": 160
+    },
+    {
+      "kind": "static",
+      "name": "https://api.map.baidu.com/getscript",
+      "page": "jump",
+      "start": 396,
+      "end": 581,
+      "cost": 185,
+      "status": 200,
+      "type": "script",
+      "size": 0
+    },
+    {
+      "kind": "api",
+      "name": "tmc-flow-director.jd.com/mall-web/common/server/time",
+      "page": "jump",
+      "start": 468,
+      "end": 647,
+      "cost": 179,
+      "status": 200,
+      "type": "fetch",
+      "size": 99
+    },
+    {
+      "kind": "api",
+      "name": "tmc-flow-director.jd.com/mall-web/csc/common/getInitInfo",
+      "page": "jump",
+      "start": 468,
+      "end": 714,
+      "cost": 246,
+      "status": 200,
+      "type": "fetch",
+      "size": 5095
+    },
+    {
+      "kind": "api",
+      "name": "tmc-flow-director.jd.com/mall-web/csc/basics/user/findCurrentUser",
+      "page": "jump",
+      "start": 469,
+      "end": 652,
+      "cost": 183,
+      "status": 200,
+      "type": "fetch",
+      "size": 556
+    },
+    {
+      "kind": "static",
+      "name": "https://dlswbr.baidu.com/heicha/mw/abclite-2063-s.js",
+      "page": "jump",
+      "start": 607,
+      "end": 752,
+      "cost": 145,
+      "status": 200,
+      "type": "script",
+      "size": 0
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/static/geo/data.json",
+      "page": "jump",
+      "start": 736,
+      "end": 830,
+      "cost": 95,
+      "status": 200,
+      "type": "fetch",
+      "size": 45806
+    },
+    {
+      "kind": "api",
+      "name": "tmc-flow-director.jd.com/mall-web/csc/basics/company/new/canPay",
+      "page": "jump",
+      "start": 736,
+      "end": 925,
+      "cost": 189,
+      "status": 200,
+      "type": "fetch",
+      "size": 259
+    },
+    {
+      "kind": "api",
+      "name": "tmc-flow-director.jd.com/mall-web/csc/basics/rank/findRankApprove",
+      "page": "jump",
+      "start": 737,
+      "end": 940,
+      "cost": 204,
+      "status": 200,
+      "type": "fetch",
+      "size": 205
+    },
+    {
+      "kind": "api",
+      "name": "tmc-flow-director.jd.com/mall-web/csc/basics/applicationForm/findByTravelTypeAndUserId",
+      "page": "jump",
+      "start": 737,
+      "end": 1190,
+      "cost": 453,
+      "status": 200,
+      "type": "fetch",
+      "size": 2061
+    },
+    {
+      "kind": "api",
+      "name": "tmc-flow-director.jd.com/mall-web/csc/basics/company/getBusinessMallBanner",
+      "page": "jump",
+      "start": 740,
+      "end": 943,
+      "cost": 203,
+      "status": 200,
+      "type": "fetch",
+      "size": 91
+    },
+    {
+      "kind": "static",
+      "name": "https://dlswbr.baidu.com/heicha/mw/abclite-2063-s.original.js",
+      "page": "jump",
+      "start": 755,
+      "end": 791,
+      "cost": 36,
+      "status": 200,
+      "type": "script",
+      "size": 0
+    },
+    {
+      "kind": "api",
+      "name": "miao.baidu.com/abdr",
+      "page": "jump",
+      "start": 889,
+      "end": 1045,
+      "cost": 156,
+      "status": 200,
+      "type": "xmlhttprequest",
+      "size": 0
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/css/5053-020cb7336d56d440.css",
+      "page": "list",
+      "start": 1230,
+      "end": 1311,
+      "cost": 81,
+      "status": 200,
+      "type": "link",
+      "size": 4124
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/js/2831-13fa9e1eefc197aa.js",
+      "page": "list",
+      "start": 1230,
+      "end": 1312,
+      "cost": 82,
+      "status": 200,
+      "type": "script",
+      "size": 22332
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/js/1198-77a4fe8e807e3da0.js",
+      "page": "list",
+      "start": 1230,
+      "end": 1313,
+      "cost": 83,
+      "status": 200,
+      "type": "script",
+      "size": 11616
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/js/2212-d879f6562fe9a495.js",
+      "page": "list",
+      "start": 1230,
+      "end": 1314,
+      "cost": 84,
+      "status": 200,
+      "type": "script",
+      "size": 3311
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/css/4828-020cb7336d56d440.css",
+      "page": "list",
+      "start": 1231,
+      "end": 1311,
+      "cost": 81,
+      "status": 200,
+      "type": "link",
+      "size": 7255
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/css/5434-020cb7336d56d440.css",
+      "page": "list",
+      "start": 1231,
+      "end": 1311,
+      "cost": 81,
+      "status": 200,
+      "type": "link",
+      "size": 7908
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/css/264-020cb7336d56d440.css",
+      "page": "list",
+      "start": 1231,
+      "end": 1312,
+      "cost": 81,
+      "status": 200,
+      "type": "link",
+      "size": 5165
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/js/4264-0cace624a01441ee.js",
+      "page": "list",
+      "start": 1231,
+      "end": 1379,
+      "cost": 148,
+      "status": 200,
+      "type": "script",
+      "size": 3813
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/js/8886-f3c7a024e708c7b4.js",
+      "page": "list",
+      "start": 1231,
+      "end": 1381,
+      "cost": 151,
+      "status": 200,
+      "type": "script",
+      "size": 6526
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/js/4564-ce6d194bf5eeea29.js",
+      "page": "list",
+      "start": 1231,
+      "end": 1382,
+      "cost": 151,
+      "status": 200,
+      "type": "script",
+      "size": 5210
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/js/5434-ea1bdfc7c06951cf.js",
+      "page": "list",
+      "start": 1231,
+      "end": 1383,
+      "cost": 152,
+      "status": 200,
+      "type": "script",
+      "size": 4958
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/js/264-e513305b9e7006c7.js",
+      "page": "list",
+      "start": 1231,
+      "end": 1384,
+      "cost": 153,
+      "status": 200,
+      "type": "script",
+      "size": 9730
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/js/3127-f5ca7a99803d4a7a.js",
+      "page": "list",
+      "start": 1231,
+      "end": 1384,
+      "cost": 153,
+      "status": 200,
+      "type": "script",
+      "size": 161
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/js/4828-d4dc26b852783dda.js",
+      "page": "list",
+      "start": 1231,
+      "end": 1385,
+      "cost": 155,
+      "status": 200,
+      "type": "script",
+      "size": 5447
+    },
+    {
+      "kind": "api",
+      "name": "tmc-flow-director.jd.com/mall-web/csc/criteria/hotel/listByCityCodeWithSceneCascading",
+      "page": "list",
+      "start": 1233,
+      "end": 1493,
+      "cost": 261,
+      "status": 200,
+      "type": "fetch",
+      "size": 621
+    },
+    {
+      "kind": "api",
+      "name": "trip.jd.com/wmstaff/",
+      "page": "list",
+      "start": 1235,
+      "end": 1384,
+      "cost": 148,
+      "status": 200,
+      "type": "fetch",
+      "size": 853
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/wmstaff/umi.*.css",
+      "page": "list",
+      "start": 1389,
+      "end": 1460,
+      "cost": 71,
+      "status": 200,
+      "type": "fetch",
+      "size": 76464
+    },
+    {
+      "kind": "static",
+      "name": "https://img20.360buyimg.com/img/jfs/*/*/*/*/*/*/*.png.qpng",
+      "page": "list",
+      "start": 1402,
+      "end": 1405,
+      "cost": 3,
+      "status": 200,
+      "type": "img",
+      "size": 429
+    },
+    {
+      "kind": "static",
+      "name": "https://img13.360buyimg.com/ling/jfs/*/*/*/*/*/*/*.png.qpng",
+      "page": "list",
+      "start": 1402,
+      "end": 1405,
+      "cost": 3,
+      "status": 200,
+      "type": "img",
+      "size": 459
+    },
+    {
+      "kind": "static",
+      "name": "https://img13.360buyimg.com/img/jfs/*/*/*/*/*/*/*.png.qpng",
+      "page": "list",
+      "start": 1402,
+      "end": 1405,
+      "cost": 3,
+      "status": 200,
+      "type": "img",
+      "size": 237
+    },
+    {
+      "kind": "static",
+      "name": "https://img30.360buyimg.com/ling/jfs/*/*/*/*/*/*/*.png.qpng",
+      "page": "list",
+      "start": 1402,
+      "end": 1405,
+      "cost": 3,
+      "status": 200,
+      "type": "img",
+      "size": 232
+    },
+    {
+      "kind": "api",
+      "name": "tmc-flow-director.jd.com/mall-web/csc/common/getInitInfo",
+      "page": "list",
+      "start": 1402,
+      "end": 1564,
+      "cost": 162,
+      "status": 200,
+      "type": "fetch",
+      "size": 917
+    },
+    {
+      "kind": "api",
+      "name": "api.m.jd.com/api",
+      "page": "list",
+      "start": 1403,
+      "end": 1485,
+      "cost": 82,
+      "status": 200,
+      "type": "fetch",
+      "size": 0
+    },
+    {
+      "kind": "static",
+      "name": "https://webapi.amap.com/maps",
+      "page": "list",
+      "start": 1403,
+      "end": 1673,
+      "cost": 270,
+      "status": 200,
+      "type": "script",
+      "size": 114097
+    },
+    {
+      "kind": "api",
+      "name": "tmc-flow-director.jd.com/mall-web/csc/criteria/hotel/listByCityCodeWithSceneCascading",
+      "page": "list",
+      "start": 1404,
+      "end": 1657,
+      "cost": 254,
+      "status": 200,
+      "type": "fetch",
+      "size": 621
+    },
+    {
+      "kind": "static",
+      "name": "https://sgm-static.jd.com/sgm-web-*.2.1.js",
+      "page": "list",
+      "start": 1467,
+      "end": 1470,
+      "cost": 3,
+      "status": 200,
+      "type": "fetch",
+      "size": 10274
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/wmstaff/umi.*.js",
+      "page": "list",
+      "start": 1467,
+      "end": 1555,
+      "cost": 88,
+      "status": 200,
+      "type": "fetch",
+      "size": 732704
+    },
+    {
+      "kind": "static",
+      "name": "https://storage.jd.com/static-page/jd-did/deployid/*.0.0/index.js",
+      "page": "list",
+      "start": 1475,
+      "end": 1478,
+      "cost": 3,
+      "status": 200,
+      "type": "fetch",
+      "size": 1870
+    },
+    {
+      "kind": "api",
+      "name": "tmc-flow-director.jd.com/mall-hotel-web/hotel/bim/findLandmarkByCategory",
+      "page": "list",
+      "start": 1660,
+      "end": 1871,
+      "cost": 211,
+      "status": 200,
+      "type": "fetch",
+      "size": 413
+    },
+    {
+      "kind": "api",
+      "name": "tmc-flow-director.jd.com/mall-hotel-web/hotel/filter/list",
+      "page": "list",
+      "start": 1662,
+      "end": 1979,
+      "cost": 316,
+      "status": 200,
+      "type": "fetch",
+      "size": 1624
+    },
+    {
+      "kind": "api",
+      "name": "tmc-flow-director.jd.com/mall-hotel-web/hotel/search",
+      "page": "list",
+      "start": 1662,
+      "end": 4423,
+      "cost": 2761,
+      "status": 200,
+      "type": "fetch",
+      "size": 3663
+    },
+    {
+      "kind": "static",
+      "name": "https://restapi.amap.com/v3/log/init",
+      "page": "list",
+      "start": 1699,
+      "end": 1841,
+      "cost": 142,
+      "status": 200,
+      "type": "script",
+      "size": 0
+    },
+    {
+      "kind": "static",
+      "name": "https://restapi.amap.com/v3/assistant/coordinate/convert",
+      "page": "list",
+      "start": 1751,
+      "end": 1877,
+      "cost": 126,
+      "status": 200,
+      "type": "script",
+      "size": 0
+    },
+    {
+      "kind": "static",
+      "name": "https://restapi.amap.com/v3/assistant/coordinate/convert",
+      "page": "list",
+      "start": 1752,
+      "end": 1877,
+      "cost": 125,
+      "status": 200,
+      "type": "script",
+      "size": 0
+    },
+    {
+      "kind": "static",
+      "name": "https://webapi.amap.com/count",
+      "page": "list",
+      "start": 1752,
+      "end": 1908,
+      "cost": 156,
+      "status": 200,
+      "type": "script",
+      "size": 37
+    },
+    {
+      "kind": "static",
+      "name": "https://restapi.amap.com/v3/geocode/regeo",
+      "page": "list",
+      "start": 1754,
+      "end": 1883,
+      "cost": 129,
+      "status": 200,
+      "type": "script",
+      "size": 0
+    },
+    {
+      "kind": "static",
+      "name": "https://miao.baidu.com/abdr",
+      "page": "list",
+      "start": 1821,
+      "end": 1859,
+      "cost": 38,
+      "status": 200,
+      "type": "img",
+      "size": 0
+    },
+    {
+      "kind": "api",
+      "name": "tmc-flow-director.jd.com/mall-hotel-web/hotel/bim/locationCategory",
+      "page": "list",
+      "start": 1877,
+      "end": 2053,
+      "cost": 175,
+      "status": 200,
+      "type": "fetch",
+      "size": 202
+    },
+    {
+      "kind": "static",
+      "name": "https://restapi.amap.com/v3/geocode/regeo",
+      "page": "list",
+      "start": 1881,
+      "end": 1996,
+      "cost": 115,
+      "status": 200,
+      "type": "script",
+      "size": 0
+    },
+    {
+      "kind": "static",
+      "name": "https://restapi.amap.com/v3/geocode/regeo",
+      "page": "list",
+      "start": 1882,
+      "end": 1995,
+      "cost": 113,
+      "status": 200,
+      "type": "script",
+      "size": 0
+    },
+    {
+      "kind": "static",
+      "name": "https://restapi.amap.com/v3/config/district",
+      "page": "list",
+      "start": 1885,
+      "end": 2000,
+      "cost": 115,
+      "status": 200,
+      "type": "script",
+      "size": 0
+    },
+    {
+      "kind": "static",
+      "name": "https://restapi.amap.com/v3/config/district",
+      "page": "list",
+      "start": 1996,
+      "end": 2121,
+      "cost": 125,
+      "status": 200,
+      "type": "script",
+      "size": 0
+    },
+    {
+      "kind": "static",
+      "name": "https://api.map.baidu.com/",
+      "page": "list",
+      "start": 2128,
+      "end": 2174,
+      "cost": 45,
+      "status": 200,
+      "type": "script",
+      "size": 0
+    },
+    {
+      "kind": "api",
+      "name": "tmc-flow-director.jd.com/mall-web/pay/activity/can/useActivity",
+      "page": "list",
+      "start": 4521,
+      "end": 4729,
+      "cost": 208,
+      "status": 200,
+      "type": "fetch",
+      "size": 327
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/font/jd-font.ttf",
+      "page": "list",
+      "start": 4524,
+      "end": 4601,
+      "cost": 77,
+      "status": 200,
+      "type": "css",
+      "size": 27212
+    },
+    {
+      "kind": "static",
+      "name": "https://trip.jd.com/whotel/font/JDZhengHT-EN-Regular.ttf",
+      "page": "list",
+      "start": 4524,
+      "end": 4609,
+      "cost": 85,
+      "status": 200,
+      "type": "css",
+      "size": 26876
+    }
+  ],
+  "metrics": [
+    {
+      "name": "INP",
+      "value": 72,
+      "at": 342933
+    },
+    {
+      "name": "FI",
+      "value": 297147.2,
+      "at": 297212
+    },
+    {
+      "name": "TTI",
+      "value": 4522.7,
+      "at": 54066
+    },
+    {
+      "name": "TBT",
+      "value": 69,
+      "at": 54067
+    },
+    {
+      "name": "LCP",
+      "value": 4584,
+      "at": 4584
+    },
+    {
+      "name": "CLS",
+      "value": 0,
+      "at": 5545
+    },
+    {
+      "name": "FP",
+      "value": 416,
+      "at": 474
+    },
+    {
+      "name": "TTFB",
+      "value": 156.1,
+      "at": 606
+    },
+    {
+      "name": "FCP",
+      "value": 416,
+      "at": 474
+    }
+  ],
+  "phases4": [
+    {
+      "key": "req",
+      "label": "① 请求资源",
+      "ms": 369,
+      "share": 8
+    },
+    {
+      "key": "exec",
+      "label": "② 代码执行&准备参数",
+      "ms": 233,
+      "share": 5.1
+    },
+    {
+      "key": "api",
+      "label": "③ 接口耗时",
+      "ms": 3658,
+      "share": 79.8
+    },
+    {
+      "key": "render",
+      "label": "④ 逻辑处理&渲染",
+      "ms": 324,
+      "share": 7.1
+    }
+  ],
+  "phases4Detail": [
+    {
+      "label": "getCurrentUser",
+      "ms": 183
+    },
+    {
+      "label": "max(findCompanyById, getApplyConfig, findByTravelTypeAndUserId)",
+      "ms": 453
+    },
+    {
+      "label": "差标 listByCityCodeWithSceneCascading",
+      "ms": 261
+    },
+    {
+      "label": "max(hotel/search, filter/list, locationCategory, findLandmarkByCategory)",
+      "ms": 2761
+    }
+  ],
+  "navRaw": {
+    "dns": 0,
+    "connect": 0,
+    "ssl": 0,
+    "ttfb": 154,
+    "trans": 2,
+    "res": 213,
+    "dom": 233,
+    "fpt": 416,
+    "dcl": 390.3,
+    "domComplete": 602.8,
+    "loadEnd": 606.1
+  }
+}

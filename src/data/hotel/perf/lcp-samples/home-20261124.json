@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "api": "/api/sgm.console.web/vitals_metric/summary",
+    "app": "BTripHotel",
+    "params": {
+      "app": "BTripHotel",
+      "url": "https://trip.jd.com/whotel",
+      "start_second": "1795449600",
+      "end_second": "1795536000"
+    },
+    "fetchedAt": "2026-11-26T05:46:55.412Z",
+    "fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+    "note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+  },
+  "data": {
+    "fid": 4.22,
+    "ttiTotal": 1,
+    "inpScore": 88,
+    "fcpTotal": 4,
+    "clsTP": {
+      "TP50": 0.27599999820802246,
+      "TP90": 0.27599999820802246,
+      "TP75": 0.27599999820802246,
+      "TP95": 0.27599999820802246
+    },
+    "fcpTP": {
+      "TP50": 1302,
+      "TP90": 1302,
+      "TP75": 1302,
+      "TP95": 1302
+    },
+    "tbt": 14,
+    "ttfb": 159.23,
+    "fp": 675,
+    "lcpTotal": 3,
+    "score": 91,
+    "fcp": 1302,
+    "tbtTP": {
+      "TP50": 14,
+      "TP90": 14,
+      "TP75": 14,
+      "TP95": 14
+    },
+    "lcp": 1132,
+    "fidScore": 100,
+    "inpTP": {
+      "TP50": 212,
+      "TP90": 212,
+      "TP75": 212,
+      "TP95": 212
+    },
+    "fidTotal": 4,
+    "lcpScore": 100,
+    "fcpScore": 98,
+    "ttiScore": 100,
+    "inpTotal": 4,
+    "tti": 1102.4,
+    "inp": 212,
+    "cls": 0.28,
+    "tbtTotal": 1,
+    "tbtScore": 100,
+    "fpScore": 98,
+    "fidTP": {
+      "TP50": 4.2249999195335,
+      "TP90": 4.2249999195335,
+      "TP75": 4.2249999195335,
+      "TP95": 4.2249999195335
+    },
+    "fpTotal": 4,
+    "lcpTP": {
+      "TP50": 1132,
+      "TP90": 1132,
+      "TP75": 1132,
+      "TP95": 1132
+    },
+    "fpTP": {
+      "TP50": 675,
+      "TP90": 675,
+      "TP75": 675,
+      "TP95": 675
+    },
+    "ttfbScore": 100,
+    "clsScore": 44,
+    "clsTotal": 4,
+    "ttfbTP": {
+      "TP50": 159.2250022888,
+      "TP90": 159.2250022888,
+      "TP75": 159.2250022888,
+      "TP95": 159.2250022888
+    },
+    "ttfbTotal": 4,
+    "ttiTP": {
+      "TP50": 1102.400024414,
+      "TP90": 1102.400024414,
+      "TP75": 1102.400024414,
+      "TP95": 1102.400024414
+    }
+  }
+}

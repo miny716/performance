@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "api": "/api/sgm.console.web/api_metric",
+    "app": "BTripHotel",
+    "params": {
+      "app": "BTripHotel",
+      "duration": "86400",
+      "server_path_like": "csc/companyConfig/getWhiteUserIdList",
+      "start_second": "1792944000",
+      "end_second": "1793462400"
+    },
+    "fetchedAt": "2026-10-30T05:29:01.279Z",
+    "fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+    "note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+  },
+  "data": [
+    {
+      "fail": 34,
+      "total": 6618,
+      "avg": 239,
+      "tp90": 0,
+      "failRate": 0.5138,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793030400000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 14,
+      "total": 6559,
+      "avg": 227,
+      "tp90": 0,
+      "failRate": 0.2134,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1792944000000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 26,
+      "total": 6288,
+      "avg": 252,
+      "tp90": 0,
+      "failRate": 0.4135,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793116800000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 30,
+      "total": 5417,
+      "avg": 210,
+      "tp90": 0,
+      "failRate": 0.5538,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793203200000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 3,
+      "total": 1168,
+      "avg": 188,
+      "tp90": 0,
+      "failRate": 0.2568,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793289600000,
+      "bizFailRate": 0
+    }
+  ]
+}

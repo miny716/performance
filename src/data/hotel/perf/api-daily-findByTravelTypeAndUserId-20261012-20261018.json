@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "api": "/api/sgm.console.web/api_metric",
+    "app": "BTripHotel",
+    "params": {
+      "app": "BTripHotel",
+      "duration": "86400",
+      "server_path_like": "csc/basics/applicationForm/findByTravelTypeAndUserId",
+      "start_second": "1791734400",
+      "end_second": "1792339200"
+    },
+    "fetchedAt": "2026-10-30T02:07:28.207Z",
+    "fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+    "note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+  },
+  "data": [
+    {
+      "fail": 0,
+      "total": 4423,
+      "avg": 478,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1791820800000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 4256,
+      "avg": 444,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1792339200000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 4244,
+      "avg": 482,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1791907200000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 3561,
+      "avg": 474,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1791993600000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 2054,
+      "avg": 447,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1792080000000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 1974,
+      "avg": 409,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1792252800000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 1343,
+      "avg": 430,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1792166400000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 1270,
+      "avg": 440,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1791734400000,
+      "bizFailRate": 0
+    }
+  ]
+}

@@ -1,0 +1,1569 @@
+{
+  "meta": {
+    "label": "中间页 /whotel/jump 每日 LCP TP95 分布对比 · 500ms",
+    "app": "BTripHotel",
+    "url": "https://trip.jd.com/whotel/jump",
+    "source": "SGM vitals_metric duration=60，2.5h 分块取真分钟桶；每个点取 lcpTP.TP95",
+    "binMs": 500,
+    "overflowMs": 20000,
+    "rule": "按每天的分钟 TP95 值统计 0–20s 的 500ms 分桶；≥20s 合并为溢出桶；占比为该日有效分钟内的百分比。",
+    "generatedBy": "scripts/build-hotel-jump-lcp-tp95-distribution.cjs",
+    "generatedAt": "2026-11-20T07:51:26.578Z",
+    "days": {
+      "2026-10-25": {
+        "n": 775,
+        "file": "src/data/hotel/sgm/first-screen/minute/vitals-jump-minute-20261025-20261025.json"
+      },
+      "2026-10-28": {
+        "n": 1019,
+        "file": "src/data/hotel/sgm/first-screen/minute/vitals-jump-minute-20261028-20261028.json"
+      },
+      "2026-10-31": {
+        "n": 515,
+        "file": "src/data/hotel/sgm/first-screen/minute/vitals-jump-minute-20261031-20261031.json"
+      },
+      "2026-11-11": {
+        "n": 982,
+        "file": "src/data/hotel/sgm/first-screen/minute/vitals-jump-minute-20261111-20261111.json"
+      },
+      "2026-11-13": {
+        "n": 850,
+        "file": "src/data/hotel/sgm/first-screen/minute/vitals-jump-minute-20261113-20261113.json"
+      },
+      "2026-11-14": {
+        "n": 723,
+        "file": "src/data/hotel/sgm/first-screen/minute/vitals-jump-minute-20261114-20261114.json"
+      },
+      "2026-11-16": {
+        "n": 999,
+        "file": "src/data/hotel/sgm/first-screen/minute/vitals-jump-minute-20261116-20261116.json"
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "id": "opt-1026",
+      "label": "10.26-10.27 串行接口优化",
+      "gray": "2026-10-26",
+      "full": "2026-10-27",
+      "pre": "2026-10-25",
+      "post": "2026-10-28",
+      "preCount": 775,
+      "postCount": 1019,
+      "bins": [
+        {
+          "from": 0,
+          "to": 500,
+          "label": "0.0–0.5s",
+          "preCount": 3,
+          "preShare": 0.387,
+          "postCount": 1,
+          "postShare": 0.098
+        },
+        {
+          "from": 500,
+          "to": 1000,
+          "label": "0.5–1.0s",
+          "preCount": 9,
+          "preShare": 1.161,
+          "postCount": 14,
+          "postShare": 1.374
+        },
+        {
+          "from": 1000,
+          "to": 1500,
+          "label": "1.0–1.5s",
+          "preCount": 111,
+          "preShare": 14.323,
+          "postCount": 88,
+          "postShare": 8.636
+        },
+        {
+          "from": 1500,
+          "to": 2000,
+          "label": "1.5–2.0s",
+          "preCount": 151,
+          "preShare": 19.484,
+          "postCount": 151,
+          "postShare": 14.818
+        },
+        {
+          "from": 2000,
+          "to": 2500,
+          "label": "2.0–2.5s",
+          "preCount": 102,
+          "preShare": 13.161,
+          "postCount": 87,
+          "postShare": 8.538
+        },
+        {
+          "from": 2500,
+          "to": 3000,
+          "label": "2.5–3.0s",
+          "preCount": 59,
+          "preShare": 7.613,
+          "postCount": 79,
+          "postShare": 7.753
+        },
+        {
+          "from": 3000,
+          "to": 3500,
+          "label": "3.0–3.5s",
+          "preCount": 45,
+          "preShare": 5.806,
+          "postCount": 52,
+          "postShare": 5.103
+        },
+        {
+          "from": 3500,
+          "to": 4000,
+          "label": "3.5–4.0s",
+          "preCount": 37,
+          "preShare": 4.774,
+          "postCount": 49,
+          "postShare": 4.809
+        },
+        {
+          "from": 4000,
+          "to": 4500,
+          "label": "4.0–4.5s",
+          "preCount": 34,
+          "preShare": 4.387,
+          "postCount": 54,
+          "postShare": 5.299
+        },
+        {
+          "from": 4500,
+          "to": 5000,
+          "label": "4.5–5.0s",
+          "preCount": 22,
+          "preShare": 2.839,
+          "postCount": 53,
+          "postShare": 5.201
+        },
+        {
+          "from": 5000,
+          "to": 5500,
+          "label": "5.0–5.5s",
+          "preCount": 24,
+          "preShare": 3.097,
+          "postCount": 55,
+          "postShare": 5.397
+        },
+        {
+          "from": 5500,
+          "to": 6000,
+          "label": "5.5–6.0s",
+          "preCount": 23,
+          "preShare": 2.968,
+          "postCount": 45,
+          "postShare": 4.416
+        },
+        {
+          "from": 6000,
+          "to": 6500,
+          "label": "6.0–6.5s",
+          "preCount": 26,
+          "preShare": 3.355,
+          "postCount": 46,
+          "postShare": 4.514
+        },
+        {
+          "from": 6500,
+          "to": 7000,
+          "label": "6.5–7.0s",
+          "preCount": 17,
+          "preShare": 2.194,
+          "postCount": 43,
+          "postShare": 4.22
+        },
+        {
+          "from": 7000,
+          "to": 7500,
+          "label": "7.0–7.5s",
+          "preCount": 17,
+          "preShare": 2.194,
+          "postCount": 20,
+          "postShare": 1.963
+        },
+        {
+          "from": 7500,
+          "to": 8000,
+          "label": "7.5–8.0s",
+          "preCount": 14,
+          "preShare": 1.806,
+          "postCount": 44,
+          "postShare": 4.318
+        },
+        {
+          "from": 8000,
+          "to": 8500,
+          "label": "8.0–8.5s",
+          "preCount": 21,
+          "preShare": 2.71,
+          "postCount": 22,
+          "postShare": 2.159
+        },
+        {
+          "from": 8500,
+          "to": 9000,
+          "label": "8.5–9.0s",
+          "preCount": 10,
+          "preShare": 1.29,
+          "postCount": 29,
+          "postShare": 2.846
+        },
+        {
+          "from": 9000,
+          "to": 9500,
+          "label": "9.0–9.5s",
+          "preCount": 10,
+          "preShare": 1.29,
+          "postCount": 19,
+          "postShare": 1.865
+        },
+        {
+          "from": 9500,
+          "to": 10000,
+          "label": "9.5–10.0s",
+          "preCount": 16,
+          "preShare": 2.065,
+          "postCount": 18,
+          "postShare": 1.766
+        },
+        {
+          "from": 10000,
+          "to": 10500,
+          "label": "10.0–10.5s",
+          "preCount": 4,
+          "preShare": 0.516,
+          "postCount": 15,
+          "postShare": 1.472
+        },
+        {
+          "from": 10500,
+          "to": 11000,
+          "label": "10.5–11.0s",
+          "preCount": 2,
+          "preShare": 0.258,
+          "postCount": 10,
+          "postShare": 0.981
+        },
+        {
+          "from": 11000,
+          "to": 11500,
+          "label": "11.0–11.5s",
+          "preCount": 5,
+          "preShare": 0.645,
+          "postCount": 8,
+          "postShare": 0.785
+        },
+        {
+          "from": 11500,
+          "to": 12000,
+          "label": "11.5–12.0s",
+          "preCount": 3,
+          "preShare": 0.387,
+          "postCount": 5,
+          "postShare": 0.491
+        },
+        {
+          "from": 12000,
+          "to": 12500,
+          "label": "12.0–12.5s",
+          "preCount": 1,
+          "preShare": 0.129,
+          "postCount": 1,
+          "postShare": 0.098
+        },
+        {
+          "from": 12500,
+          "to": 13000,
+          "label": "12.5–13.0s",
+          "preCount": 3,
+          "preShare": 0.387,
+          "postCount": 3,
+          "postShare": 0.294
+        },
+        {
+          "from": 13000,
+          "to": 13500,
+          "label": "13.0–13.5s",
+          "preCount": 2,
+          "preShare": 0.258,
+          "postCount": 3,
+          "postShare": 0.294
+        },
+        {
+          "from": 13500,
+          "to": 14000,
+          "label": "13.5–14.0s",
+          "preCount": 1,
+          "preShare": 0.129,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 14000,
+          "to": 14500,
+          "label": "14.0–14.5s",
+          "preCount": 1,
+          "preShare": 0.129,
+          "postCount": 1,
+          "postShare": 0.098
+        },
+        {
+          "from": 14500,
+          "to": 15000,
+          "label": "14.5–15.0s",
+          "preCount": 1,
+          "preShare": 0.129,
+          "postCount": 2,
+          "postShare": 0.196
+        },
+        {
+          "from": 15000,
+          "to": 15500,
+          "label": "15.0–15.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 15500,
+          "to": 16000,
+          "label": "15.5–16.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 1,
+          "postShare": 0.098
+        },
+        {
+          "from": 16000,
+          "to": 16500,
+          "label": "16.0–16.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 16500,
+          "to": 17000,
+          "label": "16.5–17.0s",
+          "preCount": 1,
+          "preShare": 0.129,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 17000,
+          "to": 17500,
+          "label": "17.0–17.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 17500,
+          "to": 18000,
+          "label": "17.5–18.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 18000,
+          "to": 18500,
+          "label": "18.0–18.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 18500,
+          "to": 19000,
+          "label": "18.5–19.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 19000,
+          "to": 19500,
+          "label": "19.0–19.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 19500,
+          "to": 20000,
+          "label": "19.5–20.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 20000,
+          "to": null,
+          "label": "≥20s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 1,
+          "postShare": 0.098
+        }
+      ]
+    },
+    {
+      "id": "opt-1027-merge",
+      "label": "10.29-10.30 接口合并",
+      "gray": "2026-10-29",
+      "full": "2026-10-30",
+      "pre": "2026-10-28",
+      "post": "2026-10-31",
+      "preCount": 1019,
+      "postCount": 515,
+      "bins": [
+        {
+          "from": 0,
+          "to": 500,
+          "label": "0.0–0.5s",
+          "preCount": 1,
+          "preShare": 0.098,
+          "postCount": 1,
+          "postShare": 0.194
+        },
+        {
+          "from": 500,
+          "to": 1000,
+          "label": "0.5–1.0s",
+          "preCount": 14,
+          "preShare": 1.374,
+          "postCount": 17,
+          "postShare": 3.301
+        },
+        {
+          "from": 1000,
+          "to": 1500,
+          "label": "1.0–1.5s",
+          "preCount": 88,
+          "preShare": 8.636,
+          "postCount": 113,
+          "postShare": 21.942
+        },
+        {
+          "from": 1500,
+          "to": 2000,
+          "label": "1.5–2.0s",
+          "preCount": 151,
+          "preShare": 14.818,
+          "postCount": 112,
+          "postShare": 21.748
+        },
+        {
+          "from": 2000,
+          "to": 2500,
+          "label": "2.0–2.5s",
+          "preCount": 87,
+          "preShare": 8.538,
+          "postCount": 51,
+          "postShare": 9.903
+        },
+        {
+          "from": 2500,
+          "to": 3000,
+          "label": "2.5–3.0s",
+          "preCount": 79,
+          "preShare": 7.753,
+          "postCount": 31,
+          "postShare": 6.019
+        },
+        {
+          "from": 3000,
+          "to": 3500,
+          "label": "3.0–3.5s",
+          "preCount": 52,
+          "preShare": 5.103,
+          "postCount": 17,
+          "postShare": 3.301
+        },
+        {
+          "from": 3500,
+          "to": 4000,
+          "label": "3.5–4.0s",
+          "preCount": 49,
+          "preShare": 4.809,
+          "postCount": 17,
+          "postShare": 3.301
+        },
+        {
+          "from": 4000,
+          "to": 4500,
+          "label": "4.0–4.5s",
+          "preCount": 54,
+          "preShare": 5.299,
+          "postCount": 11,
+          "postShare": 2.136
+        },
+        {
+          "from": 4500,
+          "to": 5000,
+          "label": "4.5–5.0s",
+          "preCount": 53,
+          "preShare": 5.201,
+          "postCount": 11,
+          "postShare": 2.136
+        },
+        {
+          "from": 5000,
+          "to": 5500,
+          "label": "5.0–5.5s",
+          "preCount": 55,
+          "preShare": 5.397,
+          "postCount": 19,
+          "postShare": 3.689
+        },
+        {
+          "from": 5500,
+          "to": 6000,
+          "label": "5.5–6.0s",
+          "preCount": 45,
+          "preShare": 4.416,
+          "postCount": 18,
+          "postShare": 3.495
+        },
+        {
+          "from": 6000,
+          "to": 6500,
+          "label": "6.0–6.5s",
+          "preCount": 46,
+          "preShare": 4.514,
+          "postCount": 14,
+          "postShare": 2.718
+        },
+        {
+          "from": 6500,
+          "to": 7000,
+          "label": "6.5–7.0s",
+          "preCount": 43,
+          "preShare": 4.22,
+          "postCount": 10,
+          "postShare": 1.942
+        },
+        {
+          "from": 7000,
+          "to": 7500,
+          "label": "7.0–7.5s",
+          "preCount": 20,
+          "preShare": 1.963,
+          "postCount": 15,
+          "postShare": 2.913
+        },
+        {
+          "from": 7500,
+          "to": 8000,
+          "label": "7.5–8.0s",
+          "preCount": 44,
+          "preShare": 4.318,
+          "postCount": 10,
+          "postShare": 1.942
+        },
+        {
+          "from": 8000,
+          "to": 8500,
+          "label": "8.0–8.5s",
+          "preCount": 22,
+          "preShare": 2.159,
+          "postCount": 12,
+          "postShare": 2.33
+        },
+        {
+          "from": 8500,
+          "to": 9000,
+          "label": "8.5–9.0s",
+          "preCount": 29,
+          "preShare": 2.846,
+          "postCount": 9,
+          "postShare": 1.748
+        },
+        {
+          "from": 9000,
+          "to": 9500,
+          "label": "9.0–9.5s",
+          "preCount": 19,
+          "preShare": 1.865,
+          "postCount": 3,
+          "postShare": 0.583
+        },
+        {
+          "from": 9500,
+          "to": 10000,
+          "label": "9.5–10.0s",
+          "preCount": 18,
+          "preShare": 1.766,
+          "postCount": 6,
+          "postShare": 1.165
+        },
+        {
+          "from": 10000,
+          "to": 10500,
+          "label": "10.0–10.5s",
+          "preCount": 15,
+          "preShare": 1.472,
+          "postCount": 6,
+          "postShare": 1.165
+        },
+        {
+          "from": 10500,
+          "to": 11000,
+          "label": "10.5–11.0s",
+          "preCount": 10,
+          "preShare": 0.981,
+          "postCount": 2,
+          "postShare": 0.388
+        },
+        {
+          "from": 11000,
+          "to": 11500,
+          "label": "11.0–11.5s",
+          "preCount": 8,
+          "preShare": 0.785,
+          "postCount": 3,
+          "postShare": 0.583
+        },
+        {
+          "from": 11500,
+          "to": 12000,
+          "label": "11.5–12.0s",
+          "preCount": 5,
+          "preShare": 0.491,
+          "postCount": 1,
+          "postShare": 0.194
+        },
+        {
+          "from": 12000,
+          "to": 12500,
+          "label": "12.0–12.5s",
+          "preCount": 1,
+          "preShare": 0.098,
+          "postCount": 1,
+          "postShare": 0.194
+        },
+        {
+          "from": 12500,
+          "to": 13000,
+          "label": "12.5–13.0s",
+          "preCount": 3,
+          "preShare": 0.294,
+          "postCount": 3,
+          "postShare": 0.583
+        },
+        {
+          "from": 13000,
+          "to": 13500,
+          "label": "13.0–13.5s",
+          "preCount": 3,
+          "preShare": 0.294,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 13500,
+          "to": 14000,
+          "label": "13.5–14.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 2,
+          "postShare": 0.388
+        },
+        {
+          "from": 14000,
+          "to": 14500,
+          "label": "14.0–14.5s",
+          "preCount": 1,
+          "preShare": 0.098,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 14500,
+          "to": 15000,
+          "label": "14.5–15.0s",
+          "preCount": 2,
+          "preShare": 0.196,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 15000,
+          "to": 15500,
+          "label": "15.0–15.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 15500,
+          "to": 16000,
+          "label": "15.5–16.0s",
+          "preCount": 1,
+          "preShare": 0.098,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 16000,
+          "to": 16500,
+          "label": "16.0–16.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 16500,
+          "to": 17000,
+          "label": "16.5–17.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 17000,
+          "to": 17500,
+          "label": "17.0–17.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 17500,
+          "to": 18000,
+          "label": "17.5–18.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 18000,
+          "to": 18500,
+          "label": "18.0–18.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 18500,
+          "to": 19000,
+          "label": "18.5–19.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 19000,
+          "to": 19500,
+          "label": "19.0–19.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 19500,
+          "to": 20000,
+          "label": "19.5–20.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 20000,
+          "to": null,
+          "label": "≥20s",
+          "preCount": 1,
+          "preShare": 0.098,
+          "postCount": 0,
+          "postShare": 0
+        }
+      ]
+    },
+    {
+      "id": "opt-1112",
+      "label": "11.12-11.13 登录态复用 / 地图懒初始化 / 定位并行",
+      "gray": "2026-11-12",
+      "full": "2026-11-13",
+      "pre": "2026-11-11",
+      "post": "2026-11-14",
+      "preCount": 982,
+      "postCount": 723,
+      "bins": [
+        {
+          "from": 0,
+          "to": 500,
+          "label": "0.0–0.5s",
+          "preCount": 2,
+          "preShare": 0.204,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 500,
+          "to": 1000,
+          "label": "0.5–1.0s",
+          "preCount": 10,
+          "preShare": 1.018,
+          "postCount": 12,
+          "postShare": 1.66
+        },
+        {
+          "from": 1000,
+          "to": 1500,
+          "label": "1.0–1.5s",
+          "preCount": 104,
+          "preShare": 10.591,
+          "postCount": 26,
+          "postShare": 3.596
+        },
+        {
+          "from": 1500,
+          "to": 2000,
+          "label": "1.5–2.0s",
+          "preCount": 182,
+          "preShare": 18.534,
+          "postCount": 41,
+          "postShare": 5.671
+        },
+        {
+          "from": 2000,
+          "to": 2500,
+          "label": "2.0–2.5s",
+          "preCount": 125,
+          "preShare": 12.729,
+          "postCount": 58,
+          "postShare": 8.022
+        },
+        {
+          "from": 2500,
+          "to": 3000,
+          "label": "2.5–3.0s",
+          "preCount": 79,
+          "preShare": 8.045,
+          "postCount": 37,
+          "postShare": 5.118
+        },
+        {
+          "from": 3000,
+          "to": 3500,
+          "label": "3.0–3.5s",
+          "preCount": 48,
+          "preShare": 4.888,
+          "postCount": 35,
+          "postShare": 4.841
+        },
+        {
+          "from": 3500,
+          "to": 4000,
+          "label": "3.5–4.0s",
+          "preCount": 42,
+          "preShare": 4.277,
+          "postCount": 38,
+          "postShare": 5.256
+        },
+        {
+          "from": 4000,
+          "to": 4500,
+          "label": "4.0–4.5s",
+          "preCount": 41,
+          "preShare": 4.175,
+          "postCount": 45,
+          "postShare": 6.224
+        },
+        {
+          "from": 4500,
+          "to": 5000,
+          "label": "4.5–5.0s",
+          "preCount": 36,
+          "preShare": 3.666,
+          "postCount": 56,
+          "postShare": 7.746
+        },
+        {
+          "from": 5000,
+          "to": 5500,
+          "label": "5.0–5.5s",
+          "preCount": 36,
+          "preShare": 3.666,
+          "postCount": 59,
+          "postShare": 8.16
+        },
+        {
+          "from": 5500,
+          "to": 6000,
+          "label": "5.5–6.0s",
+          "preCount": 45,
+          "preShare": 4.582,
+          "postCount": 45,
+          "postShare": 6.224
+        },
+        {
+          "from": 6000,
+          "to": 6500,
+          "label": "6.0–6.5s",
+          "preCount": 31,
+          "preShare": 3.157,
+          "postCount": 59,
+          "postShare": 8.16
+        },
+        {
+          "from": 6500,
+          "to": 7000,
+          "label": "6.5–7.0s",
+          "preCount": 38,
+          "preShare": 3.87,
+          "postCount": 65,
+          "postShare": 8.99
+        },
+        {
+          "from": 7000,
+          "to": 7500,
+          "label": "7.0–7.5s",
+          "preCount": 27,
+          "preShare": 2.749,
+          "postCount": 57,
+          "postShare": 7.884
+        },
+        {
+          "from": 7500,
+          "to": 8000,
+          "label": "7.5–8.0s",
+          "preCount": 19,
+          "preShare": 1.935,
+          "postCount": 42,
+          "postShare": 5.809
+        },
+        {
+          "from": 8000,
+          "to": 8500,
+          "label": "8.0–8.5s",
+          "preCount": 30,
+          "preShare": 3.055,
+          "postCount": 23,
+          "postShare": 3.181
+        },
+        {
+          "from": 8500,
+          "to": 9000,
+          "label": "8.5–9.0s",
+          "preCount": 19,
+          "preShare": 1.935,
+          "postCount": 10,
+          "postShare": 1.383
+        },
+        {
+          "from": 9000,
+          "to": 9500,
+          "label": "9.0–9.5s",
+          "preCount": 19,
+          "preShare": 1.935,
+          "postCount": 9,
+          "postShare": 1.245
+        },
+        {
+          "from": 9500,
+          "to": 10000,
+          "label": "9.5–10.0s",
+          "preCount": 19,
+          "preShare": 1.935,
+          "postCount": 3,
+          "postShare": 0.415
+        },
+        {
+          "from": 10000,
+          "to": 10500,
+          "label": "10.0–10.5s",
+          "preCount": 10,
+          "preShare": 1.018,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 10500,
+          "to": 11000,
+          "label": "10.5–11.0s",
+          "preCount": 2,
+          "preShare": 0.204,
+          "postCount": 1,
+          "postShare": 0.138
+        },
+        {
+          "from": 11000,
+          "to": 11500,
+          "label": "11.0–11.5s",
+          "preCount": 4,
+          "preShare": 0.407,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 11500,
+          "to": 12000,
+          "label": "11.5–12.0s",
+          "preCount": 7,
+          "preShare": 0.713,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 12000,
+          "to": 12500,
+          "label": "12.0–12.5s",
+          "preCount": 3,
+          "preShare": 0.305,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 12500,
+          "to": 13000,
+          "label": "12.5–13.0s",
+          "preCount": 1,
+          "preShare": 0.102,
+          "postCount": 1,
+          "postShare": 0.138
+        },
+        {
+          "from": 13000,
+          "to": 13500,
+          "label": "13.0–13.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 13500,
+          "to": 14000,
+          "label": "13.5–14.0s",
+          "preCount": 1,
+          "preShare": 0.102,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 14000,
+          "to": 14500,
+          "label": "14.0–14.5s",
+          "preCount": 1,
+          "preShare": 0.102,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 14500,
+          "to": 15000,
+          "label": "14.5–15.0s",
+          "preCount": 1,
+          "preShare": 0.102,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 15000,
+          "to": 15500,
+          "label": "15.0–15.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 1,
+          "postShare": 0.138
+        },
+        {
+          "from": 15500,
+          "to": 16000,
+          "label": "15.5–16.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 16000,
+          "to": 16500,
+          "label": "16.0–16.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 16500,
+          "to": 17000,
+          "label": "16.5–17.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 17000,
+          "to": 17500,
+          "label": "17.0–17.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 17500,
+          "to": 18000,
+          "label": "17.5–18.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 18000,
+          "to": 18500,
+          "label": "18.0–18.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 18500,
+          "to": 19000,
+          "label": "18.5–19.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 19000,
+          "to": 19500,
+          "label": "19.0–19.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 19500,
+          "to": 20000,
+          "label": "19.5–20.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 20000,
+          "to": null,
+          "label": "≥20s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        }
+      ]
+    },
+    {
+      "id": "opt-1114",
+      "label": "11.14-11.15 search 接口预取",
+      "gray": "2026-11-14",
+      "full": "2026-11-15",
+      "pre": "2026-11-13",
+      "post": "2026-11-16",
+      "preCount": 850,
+      "postCount": 999,
+      "bins": [
+        {
+          "from": 0,
+          "to": 500,
+          "label": "0.0–0.5s",
+          "preCount": 2,
+          "preShare": 0.235,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 500,
+          "to": 1000,
+          "label": "0.5–1.0s",
+          "preCount": 18,
+          "preShare": 2.118,
+          "postCount": 6,
+          "postShare": 0.601
+        },
+        {
+          "from": 1000,
+          "to": 1500,
+          "label": "1.0–1.5s",
+          "preCount": 82,
+          "preShare": 9.647,
+          "postCount": 10,
+          "postShare": 1.001
+        },
+        {
+          "from": 1500,
+          "to": 2000,
+          "label": "1.5–2.0s",
+          "preCount": 89,
+          "preShare": 10.471,
+          "postCount": 35,
+          "postShare": 3.504
+        },
+        {
+          "from": 2000,
+          "to": 2500,
+          "label": "2.0–2.5s",
+          "preCount": 77,
+          "preShare": 9.059,
+          "postCount": 80,
+          "postShare": 8.008
+        },
+        {
+          "from": 2500,
+          "to": 3000,
+          "label": "2.5–3.0s",
+          "preCount": 40,
+          "preShare": 4.706,
+          "postCount": 139,
+          "postShare": 13.914
+        },
+        {
+          "from": 3000,
+          "to": 3500,
+          "label": "3.0–3.5s",
+          "preCount": 51,
+          "preShare": 6,
+          "postCount": 120,
+          "postShare": 12.012
+        },
+        {
+          "from": 3500,
+          "to": 4000,
+          "label": "3.5–4.0s",
+          "preCount": 47,
+          "preShare": 5.529,
+          "postCount": 115,
+          "postShare": 11.512
+        },
+        {
+          "from": 4000,
+          "to": 4500,
+          "label": "4.0–4.5s",
+          "preCount": 41,
+          "preShare": 4.824,
+          "postCount": 87,
+          "postShare": 8.709
+        },
+        {
+          "from": 4500,
+          "to": 5000,
+          "label": "4.5–5.0s",
+          "preCount": 53,
+          "preShare": 6.235,
+          "postCount": 75,
+          "postShare": 7.508
+        },
+        {
+          "from": 5000,
+          "to": 5500,
+          "label": "5.0–5.5s",
+          "preCount": 48,
+          "preShare": 5.647,
+          "postCount": 63,
+          "postShare": 6.306
+        },
+        {
+          "from": 5500,
+          "to": 6000,
+          "label": "5.5–6.0s",
+          "preCount": 51,
+          "preShare": 6,
+          "postCount": 71,
+          "postShare": 7.107
+        },
+        {
+          "from": 6000,
+          "to": 6500,
+          "label": "6.0–6.5s",
+          "preCount": 37,
+          "preShare": 4.353,
+          "postCount": 52,
+          "postShare": 5.205
+        },
+        {
+          "from": 6500,
+          "to": 7000,
+          "label": "6.5–7.0s",
+          "preCount": 46,
+          "preShare": 5.412,
+          "postCount": 44,
+          "postShare": 4.404
+        },
+        {
+          "from": 7000,
+          "to": 7500,
+          "label": "7.0–7.5s",
+          "preCount": 43,
+          "preShare": 5.059,
+          "postCount": 20,
+          "postShare": 2.002
+        },
+        {
+          "from": 7500,
+          "to": 8000,
+          "label": "7.5–8.0s",
+          "preCount": 32,
+          "preShare": 3.765,
+          "postCount": 22,
+          "postShare": 2.202
+        },
+        {
+          "from": 8000,
+          "to": 8500,
+          "label": "8.0–8.5s",
+          "preCount": 24,
+          "preShare": 2.824,
+          "postCount": 11,
+          "postShare": 1.101
+        },
+        {
+          "from": 8500,
+          "to": 9000,
+          "label": "8.5–9.0s",
+          "preCount": 12,
+          "preShare": 1.412,
+          "postCount": 14,
+          "postShare": 1.401
+        },
+        {
+          "from": 9000,
+          "to": 9500,
+          "label": "9.0–9.5s",
+          "preCount": 10,
+          "preShare": 1.176,
+          "postCount": 6,
+          "postShare": 0.601
+        },
+        {
+          "from": 9500,
+          "to": 10000,
+          "label": "9.5–10.0s",
+          "preCount": 14,
+          "preShare": 1.647,
+          "postCount": 4,
+          "postShare": 0.4
+        },
+        {
+          "from": 10000,
+          "to": 10500,
+          "label": "10.0–10.5s",
+          "preCount": 12,
+          "preShare": 1.412,
+          "postCount": 4,
+          "postShare": 0.4
+        },
+        {
+          "from": 10500,
+          "to": 11000,
+          "label": "10.5–11.0s",
+          "preCount": 5,
+          "preShare": 0.588,
+          "postCount": 1,
+          "postShare": 0.1
+        },
+        {
+          "from": 11000,
+          "to": 11500,
+          "label": "11.0–11.5s",
+          "preCount": 2,
+          "preShare": 0.235,
+          "postCount": 5,
+          "postShare": 0.501
+        },
+        {
+          "from": 11500,
+          "to": 12000,
+          "label": "11.5–12.0s",
+          "preCount": 3,
+          "preShare": 0.353,
+          "postCount": 1,
+          "postShare": 0.1
+        },
+        {
+          "from": 12000,
+          "to": 12500,
+          "label": "12.0–12.5s",
+          "preCount": 3,
+          "preShare": 0.353,
+          "postCount": 2,
+          "postShare": 0.2
+        },
+        {
+          "from": 12500,
+          "to": 13000,
+          "label": "12.5–13.0s",
+          "preCount": 1,
+          "preShare": 0.118,
+          "postCount": 1,
+          "postShare": 0.1
+        },
+        {
+          "from": 13000,
+          "to": 13500,
+          "label": "13.0–13.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 2,
+          "postShare": 0.2
+        },
+        {
+          "from": 13500,
+          "to": 14000,
+          "label": "13.5–14.0s",
+          "preCount": 3,
+          "preShare": 0.353,
+          "postCount": 1,
+          "postShare": 0.1
+        },
+        {
+          "from": 14000,
+          "to": 14500,
+          "label": "14.0–14.5s",
+          "preCount": 1,
+          "preShare": 0.118,
+          "postCount": 1,
+          "postShare": 0.1
+        },
+        {
+          "from": 14500,
+          "to": 15000,
+          "label": "14.5–15.0s",
+          "preCount": 1,
+          "preShare": 0.118,
+          "postCount": 2,
+          "postShare": 0.2
+        },
+        {
+          "from": 15000,
+          "to": 15500,
+          "label": "15.0–15.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 2,
+          "postShare": 0.2
+        },
+        {
+          "from": 15500,
+          "to": 16000,
+          "label": "15.5–16.0s",
+          "preCount": 1,
+          "preShare": 0.118,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 16000,
+          "to": 16500,
+          "label": "16.0–16.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 16500,
+          "to": 17000,
+          "label": "16.5–17.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 17000,
+          "to": 17500,
+          "label": "17.0–17.5s",
+          "preCount": 1,
+          "preShare": 0.118,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 17500,
+          "to": 18000,
+          "label": "17.5–18.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 18000,
+          "to": 18500,
+          "label": "18.0–18.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 1,
+          "postShare": 0.1
+        },
+        {
+          "from": 18500,
+          "to": 19000,
+          "label": "18.5–19.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 19000,
+          "to": 19500,
+          "label": "19.0–19.5s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 19500,
+          "to": 20000,
+          "label": "19.5–20.0s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 0,
+          "postShare": 0
+        },
+        {
+          "from": 20000,
+          "to": null,
+          "label": "≥20s",
+          "preCount": 0,
+          "preShare": 0,
+          "postCount": 2,
+          "postShare": 0.2
+        }
+      ]
+    }
+  ]
+}

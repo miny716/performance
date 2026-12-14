@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "label": "中间页 /whotel/jump LCP 每日真实 P95 / TP95 / 均值 · 场景拆分",
+    "app": "BTripHotel",
+    "url": "https://trip.jd.com/whotel/jump",
+    "window": "2026-11-20 ~ 2026-11-25（UTC+8 自然日）",
+    "categoryRule": "URL query category=0 => 因公场景；category 其他值或缺失 => 因私场景",
+    "source": "SGM log type=6 用户性能指标日志（逐条 LCP 原数）",
+    "generatedBy": "scripts/fetch-hotel-jump-lcp-category.cjs",
+    "fetchedAt": "2026-11-26T05:52:25.748Z",
+    "rawRecords": 143836,
+    "lcpRecords": 12371,
+    "duplicates": 3,
+    "skipped": 131462,
+    "verifiedWindows": 24,
+    "bucketMs": 60000,
+    "realP95Rule": "真实 P95：当天 LCP > 0 且 LCP <= 60000 的全部样本合并后升序排列，按线性插值取第 95 百分位。",
+    "minuteTp95Rule": "每分钟内将 LCP 值升序排列，按最近秩取第 95 百分位；不插值。",
+    "dailyTp95Rule": "每日分钟桶 TP95 为当日所有有样本分钟 TP95 的等权算术平均；不是全天所有样本重新排序。",
+    "hourlyTp95Rule": "每小时先对 LCP > 0 且 <= 60000 的样本升序后线性插值取 P95，再按各小时样本数加权平均。",
+    "unavailableDays": [
+      "2026-11-20"
+    ],
+    "note": "每个时间窗均独立重查验证；接口返回达到 10000 条时递归拆窗。输出仅含按日聚合值，不落盘设备标识、IP、session、token 或逐条样本。真实 P95 排除 LCP > 60000ms 的样本；TP95 保持原有分钟桶口径。11-12 / 11-13 若超出 SGM log 当前保留窗口且原始样本已不可取，两套值均留空，不回填旧结果。"
+  },
+  "days": [
+    "2026-11-20",
+    "2026-11-21",
+    "2026-11-22",
+    "2026-11-23",
+    "2026-11-24",
+    "2026-11-25"
+  ],
+  "series": [
+    {
+      "key": "business",
+      "label": "因公场景",
+      "days": [
+        {
+          "date": "2026-11-20",
+          "realP95": null,
+          "tp95": null,
+          "hourlyTp95": null,
+          "mean": null,
+          "samples": 0,
+          "realP95Samples": 0,
+          "excludedOver60000": 0,
+          "activeMinutes": 0,
+          "hourlyTp95Hours": 0,
+          "hourlyTp95Samples": 0
+        },
+        {
+          "date": "2026-11-21",
+          "realP95": 6835.2,
+          "tp95": 3741,
+          "hourlyTp95": 6527,
+          "mean": 3244.9,
+          "samples": 995,
+          "realP95Samples": 995,
+          "excludedOver60000": 0,
+          "activeMinutes": 595,
+          "hourlyTp95Hours": 16,
+          "hourlyTp95Samples": 995
+        },
+        {
+          "date": "2026-11-22",
+          "realP95": 6919.7,
+          "tp95": 3825,
+          "hourlyTp95": 6737.7,
+          "mean": 3314.2,
+          "samples": 1108,
+          "realP95Samples": 1108,
+          "excludedOver60000": 0,
+          "activeMinutes": 663,
+          "hourlyTp95Hours": 21,
+          "hourlyTp95Samples": 1108
+        },
+        {
+          "date": "2026-11-23",
+          "realP95": 6866.9,
+          "tp95": 4481.1,
+          "hourlyTp95": 6805.5,
+          "mean": 3334.9,
+          "samples": 2645,
+          "realP95Samples": 2645,
+          "excludedOver60000": 0,
+          "activeMinutes": 939,
+          "hourlyTp95Hours": 23,
+          "hourlyTp95Samples": 2645
+        },
+        {
+          "date": "2026-11-24",
+          "realP95": 7110.4,
+          "tp95": 4580.1,
+          "hourlyTp95": 6918,
+          "mean": 3444.4,
+          "samples": 2879,
+          "realP95Samples": 2879,
+          "excludedOver60000": 0,
+          "activeMinutes": 1012,
+          "hourlyTp95Hours": 23,
+          "hourlyTp95Samples": 2879
+        },
+        {
+          "date": "2026-11-25",
+          "realP95": 6788,
+          "tp95": 4685,
+          "hourlyTp95": 6713.1,
+          "mean": 3420.7,
+          "samples": 3169,
+          "realP95Samples": 3169,
+          "excludedOver60000": 0,
+          "activeMinutes": 996,
+          "hourlyTp95Hours": 24,
+          "hourlyTp95Samples": 3169
+        }
+      ]
+    },
+    {
+      "key": "personal",
+      "label": "因私场景",
+      "days": [
+        {
+          "date": "2026-11-20",
+          "realP95": null,
+          "tp95": null,
+          "hourlyTp95": null,
+          "mean": null,
+          "samples": 0,
+          "realP95Samples": 0,
+          "excludedOver60000": 0,
+          "activeMinutes": 0,
+          "hourlyTp95Hours": 0,
+          "hourlyTp95Samples": 0
+        },
+        {
+          "date": "2026-11-21",
+          "realP95": 6592.2,
+          "tp95": 3507.6,
+          "hourlyTp95": 6296.3,
+          "mean": 3087.7,
+          "samples": 444,
+          "realP95Samples": 444,
+          "excludedOver60000": 0,
+          "activeMinutes": 318,
+          "hourlyTp95Hours": 16,
+          "hourlyTp95Samples": 444
+        },
+        {
+          "date": "2026-11-22",
+          "realP95": 7382.8,
+          "tp95": 4016,
+          "hourlyTp95": 6656.5,
+          "mean": 3690.9,
+          "samples": 178,
+          "realP95Samples": 178,
+          "excludedOver60000": 0,
+          "activeMinutes": 148,
+          "hourlyTp95Hours": 20,
+          "hourlyTp95Samples": 178
+        },
+        {
+          "date": "2026-11-23",
+          "realP95": 7176.5,
+          "tp95": 3998.4,
+          "hourlyTp95": 6927.8,
+          "mean": 3602.7,
+          "samples": 417,
+          "realP95Samples": 417,
+          "excludedOver60000": 0,
+          "activeMinutes": 321,
+          "hourlyTp95Hours": 22,
+          "hourlyTp95Samples": 417
+        },
+        {
+          "date": "2026-11-24",
+          "realP95": 7302,
+          "tp95": 3898.8,
+          "hourlyTp95": 7012.3,
+          "mean": 3665.8,
+          "samples": 244,
+          "realP95Samples": 244,
+          "excludedOver60000": 0,
+          "activeMinutes": 207,
+          "hourlyTp95Hours": 20,
+          "hourlyTp95Samples": 244
+        },
+        {
+          "date": "2026-11-25",
+          "realP95": 7212.9,
+          "tp95": 3719,
+          "hourlyTp95": 6628.9,
+          "mean": 3387.7,
+          "samples": 292,
+          "realP95Samples": 292,
+          "excludedOver60000": 0,
+          "activeMinutes": 243,
+          "hourlyTp95Hours": 21,
+          "hourlyTp95Samples": 292
+        }
+      ]
+    }
+  ]
+}

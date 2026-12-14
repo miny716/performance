@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "api": "/api/sgm.console.web/vitals_metric/summary",
+    "app": "BTripHotel",
+    "params": {
+      "app": "BTripHotel",
+      "url": "https://trip.jd.com/whotel",
+      "start_second": "1794758400",
+      "end_second": "1794844800"
+    },
+    "fetchedAt": "2026-11-18T16:30:11.956Z",
+    "fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+    "note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+  },
+  "data": {
+    "fid": 24.67,
+    "ttiTotal": 1,
+    "inpScore": 100,
+    "fcpTotal": 10,
+    "clsTP": {
+      "TP50": 0,
+      "TP90": 0,
+      "TP75": 0,
+      "TP95": 0
+    },
+    "fcpTP": {
+      "TP50": 1150,
+      "TP90": 1236.7,
+      "TP75": 1236.7,
+      "TP95": 1236.7
+    },
+    "tbt": 108,
+    "ttfb": 191.16,
+    "fp": 914,
+    "lcpTotal": 6,
+    "score": 99,
+    "fcp": 1050.3,
+    "tbtTP": {
+      "TP50": 108,
+      "TP90": 108,
+      "TP75": 108,
+      "TP95": 108
+    },
+    "lcp": 1966,
+    "fidScore": 100,
+    "inpTP": {
+      "TP50": 32,
+      "TP90": 32,
+      "TP75": 32,
+      "TP95": 32
+    },
+    "fidTotal": 3,
+    "lcpScore": 97,
+    "fcpScore": 100,
+    "ttiScore": 69,
+    "inpTotal": 3,
+    "tti": 5692,
+    "inp": 29.33,
+    "cls": 0,
+    "tbtTotal": 1,
+    "tbtScore": 98,
+    "fpScore": 93,
+    "fidTP": {
+      "TP50": 24.666666666666668,
+      "TP90": 24.666666666666668,
+      "TP75": 24.666666666666668,
+      "TP95": 24.666666666666668
+    },
+    "fpTotal": 4,
+    "lcpTP": {
+      "TP50": 2051.3333333333335,
+      "TP90": 2051.3333333333335,
+      "TP75": 2051.3333333333335,
+      "TP95": 2051.3333333333335
+    },
+    "fpTP": {
+      "TP50": 914,
+      "TP90": 914,
+      "TP75": 914,
+      "TP95": 914
+    },
+    "ttfbScore": 100,
+    "clsScore": 100,
+    "clsTotal": 3,
+    "ttfbTP": {
+      "TP50": 209.9124984741,
+      "TP90": 209.9124984741,
+      "TP75": 209.9124984741,
+      "TP95": 209.9124984741
+    },
+    "ttfbTotal": 8,
+    "ttiTP": {
+      "TP50": 5692,
+      "TP90": 5692,
+      "TP75": 5692,
+      "TP95": 5692
+    }
+  }
+}

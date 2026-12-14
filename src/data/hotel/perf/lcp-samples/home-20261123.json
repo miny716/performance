@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "api": "/api/sgm.console.web/vitals_metric/summary",
+    "app": "BTripHotel",
+    "params": {
+      "app": "BTripHotel",
+      "url": "https://trip.jd.com/whotel",
+      "start_second": "1795363200",
+      "end_second": "1795449600"
+    },
+    "fetchedAt": "2026-11-26T05:46:55.145Z",
+    "fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+    "note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+  },
+  "data": {
+    "fid": 7.5,
+    "ttiTotal": 4,
+    "inpScore": 100,
+    "fcpTotal": 6,
+    "clsTP": {
+      "TP50": 0.0030000001424925005,
+      "TP90": 0.0030000001424925005,
+      "TP75": 0.0030000001424925005,
+      "TP95": 0.0030000001424925005
+    },
+    "fcpTP": {
+      "TP50": 816.0500081380166,
+      "TP90": 816.0500081380166,
+      "TP75": 816.0500081380166,
+      "TP95": 816.0500081380166
+    },
+    "tbt": 18,
+    "ttfb": 164.93,
+    "fp": 637.06,
+    "lcpTotal": 4,
+    "score": 100,
+    "fcp": 815.38,
+    "tbtTP": {
+      "TP50": 18,
+      "TP90": 18,
+      "TP75": 18,
+      "TP95": 18
+    },
+    "lcp": 1087,
+    "fidScore": 100,
+    "inpTP": {
+      "TP50": 64,
+      "TP90": 64,
+      "TP75": 64,
+      "TP95": 64
+    },
+    "fidTotal": 1,
+    "lcpScore": 100,
+    "fcpScore": 100,
+    "ttiScore": 100,
+    "inpTotal": 2,
+    "tti": 664.83,
+    "inp": 64,
+    "cls": 0,
+    "tbtTotal": 1,
+    "tbtScore": 100,
+    "fpScore": 98,
+    "fidTP": {
+      "TP50": 7.5,
+      "TP90": 7.5,
+      "TP75": 7.5,
+      "TP95": 7.5
+    },
+    "fpTotal": 5,
+    "lcpTP": {
+      "TP50": 1099,
+      "TP90": 1099,
+      "TP75": 1099,
+      "TP95": 1099
+    },
+    "fpTP": {
+      "TP50": 637.86000976562,
+      "TP90": 637.86000976562,
+      "TP75": 637.86000976562,
+      "TP95": 637.86000976562
+    },
+    "ttfbScore": 100,
+    "clsScore": 100,
+    "clsTotal": 4,
+    "ttfbTP": {
+      "TP50": 165.51666641231668,
+      "TP90": 165.51666641231668,
+      "TP75": 165.51666641231668,
+      "TP95": 165.51666641231668
+    },
+    "ttfbTotal": 6,
+    "ttiTP": {
+      "TP50": 667.575012207025,
+      "TP90": 667.575012207025,
+      "TP75": 667.575012207025,
+      "TP95": 667.575012207025
+    }
+  }
+}

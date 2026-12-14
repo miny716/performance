@@ -1,0 +1,17 @@
+{
+  "meta": {
+    "api": "/api/sgm.console.web/api_metric",
+    "app": "BTripHotel",
+    "params": {
+      "app": "BTripHotel",
+      "duration": "86400",
+      "server_path_like": "csc/criteria/hotel/availableSceneByCityAndUser",
+      "start_second": "1791734400",
+      "end_second": "1792339200"
+    },
+    "fetchedAt": "2026-10-30T02:07:29.807Z",
+    "fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+    "note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+  },
+  "data": []
+}

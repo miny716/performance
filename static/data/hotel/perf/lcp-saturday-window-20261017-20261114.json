@@ -1,0 +1,529 @@
+{
+	"meta": {
+		"label": "2026-10-17 起每个周六 00:00–17:30",
+		"app": "BTripHotel",
+		"window": "00:00–17:30（UTC+8）",
+		"source": "vitals_metric/summary：每页每个周六一个窗口，lcpTotal / lcp / lcpTP / lcpScore 原样搬运",
+		"rawFiles": "src/data/hotel/perf/saturday-window/<page>-<YYYYMMDD>.json",
+		"generatedBy": "scripts/build-hotel-lcp-saturday.cjs",
+		"fetchedAt": "2026-11-14T10:03:44.656Z",
+		"note": "每个周六固定取 00:00–17:30（UTC+8）的页面级硬加载样本；P95 由该窗口内全部 LCP 样本重算，不是各日再平均。原始响应逐文件 verify，未做二次聚合、不补点。"
+	},
+	"saturdays": [
+		"2026-10-17",
+		"2026-10-24",
+		"2026-10-31",
+		"2026-11-07",
+		"2026-11-14"
+	],
+	"pages": [
+		{
+			"key": "jump",
+			"label": "中间页",
+			"url": "https://trip.jd.com/whotel/jump",
+			"saturdays": [
+				{
+					"date": "2026-10-17",
+					"samples": 780,
+					"lcp": 3364.57,
+					"tp50": 3623.87512093533,
+					"tp75": 4047.994478156881,
+					"tp90": 4047.994478156881,
+					"tp95": 4047.994478156881,
+					"lcpScore": 68,
+					"score": 86,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel/jump",
+							"start_second": "1792166400",
+							"end_second": "1792229400"
+						},
+						"fetchedAt": "2026-11-14T10:03:44.656Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				},
+				{
+					"date": "2026-10-24",
+					"samples": 919,
+					"lcp": 3469.07,
+					"tp50": 3789.157211419604,
+					"tp75": 4192.288118878891,
+					"tp90": 4294.976909981654,
+					"tp95": 4294.976909981654,
+					"lcpScore": 65,
+					"score": 85,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel/jump",
+							"start_second": "1792771200",
+							"end_second": "1792834200"
+						},
+						"fetchedAt": "2026-11-14T10:03:48.244Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				},
+				{
+					"date": "2026-10-31",
+					"samples": 422,
+					"lcp": 3218.49,
+					"tp50": 3513.660658270954,
+					"tp75": 3650.7023658205985,
+					"tp90": 3650.7023658205985,
+					"tp95": 3650.7023658205985,
+					"lcpScore": 72,
+					"score": 86,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel/jump",
+							"start_second": "1793376000",
+							"end_second": "1793439000"
+						},
+						"fetchedAt": "2026-11-14T10:03:51.406Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				},
+				{
+					"date": "2026-11-07",
+					"samples": 724,
+					"lcp": 3081.39,
+					"tp50": 3451.4758173480336,
+					"tp75": 3642.5089675309473,
+					"tp90": 3645.1408736082954,
+					"tp95": 3645.1408736082954,
+					"lcpScore": 76,
+					"score": 88,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel/jump",
+							"start_second": "1793980800",
+							"end_second": "1794043800"
+						},
+						"fetchedAt": "2026-11-14T10:03:53.465Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				},
+				{
+					"date": "2026-11-14",
+					"samples": 762,
+					"lcp": 4542.36,
+					"tp50": 4954.5128382881085,
+					"tp75": 5171.951284733541,
+					"tp90": 5173.927006518318,
+					"tp95": 5173.927006518318,
+					"lcpScore": 36,
+					"score": 76,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel/jump",
+							"start_second": "1794585600",
+							"end_second": "1794648600"
+						},
+						"fetchedAt": "2026-11-14T10:03:58.403Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				}
+			]
+		},
+		{
+			"key": "home",
+			"label": "首页",
+			"url": "https://trip.jd.com/whotel",
+			"saturdays": [
+				{
+					"date": "2026-10-17",
+					"samples": 49,
+					"lcp": 1569.97,
+					"tp50": 1606.6407968949245,
+					"tp75": 1718.3142662826797,
+					"tp90": 1718.3142662826797,
+					"tp95": 1718.3142662826797,
+					"lcpScore": 99,
+					"score": 95,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel",
+							"start_second": "1792166400",
+							"end_second": "1792229400"
+						},
+						"fetchedAt": "2026-11-14T10:03:05.680Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				},
+				{
+					"date": "2026-10-24",
+					"samples": 69,
+					"lcp": 2525.51,
+					"tp50": 2588.0710157311464,
+					"tp75": 2717.40434906448,
+					"tp90": 2717.40434906448,
+					"tp95": 2717.40434906448,
+					"lcpScore": 90,
+					"score": 93,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel",
+							"start_second": "1792771200",
+							"end_second": "1792834200"
+						},
+						"fetchedAt": "2026-11-14T10:03:31.794Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				},
+				{
+					"date": "2026-10-31",
+					"samples": 6,
+					"lcp": 1028.67,
+					"tp50": 1234.6666666666667,
+					"tp75": 1234.6666666666667,
+					"tp90": 1234.6666666666667,
+					"tp95": 1234.6666666666667,
+					"lcpScore": 100,
+					"score": 99,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel",
+							"start_second": "1793376000",
+							"end_second": "1793439000"
+						},
+						"fetchedAt": "2026-11-14T10:03:33.783Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				},
+				{
+					"date": "2026-11-07",
+					"samples": 1,
+					"lcp": 1236,
+					"tp50": 1236,
+					"tp75": 1236,
+					"tp90": 1236,
+					"tp95": 1236,
+					"lcpScore": 100,
+					"score": 65,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel",
+							"start_second": "1793980800",
+							"end_second": "1794043800"
+						},
+						"fetchedAt": "2026-11-14T10:03:35.770Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				},
+				{
+					"date": "2026-11-14",
+					"samples": 4,
+					"lcp": 1084,
+					"tp50": 1084,
+					"tp75": 1084,
+					"tp90": 1084,
+					"tp95": 1084,
+					"lcpScore": 100,
+					"score": 94,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel",
+							"start_second": "1794585600",
+							"end_second": "1794648600"
+						},
+						"fetchedAt": "2026-11-14T10:03:41.147Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				}
+			]
+		},
+		{
+			"key": "list",
+			"label": "列表",
+			"url": "https://trip.jd.com/whotel/list",
+			"saturdays": [
+				{
+					"date": "2026-10-17",
+					"samples": 9,
+					"lcp": 3033.24,
+					"tp50": 3421.388861761311,
+					"tp75": 3421.388861761311,
+					"tp90": 3421.388861761311,
+					"tp95": 3421.388861761311,
+					"lcpScore": 77,
+					"score": 90,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel/list",
+							"start_second": "1792166400",
+							"end_second": "1792229400"
+						},
+						"fetchedAt": "2026-11-14T10:04:02.111Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				},
+				{
+					"date": "2026-10-24",
+					"samples": 6,
+					"lcp": 2890.17,
+					"tp50": 2890.166646320967,
+					"tp75": 2890.166646320967,
+					"tp90": 2890.166646320967,
+					"tp95": 2890.166646320967,
+					"lcpScore": 81,
+					"score": 94,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel/list",
+							"start_second": "1792771200",
+							"end_second": "1792834200"
+						},
+						"fetchedAt": "2026-11-14T10:04:04.060Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				},
+				{
+					"date": "2026-10-31",
+					"samples": 4,
+					"lcp": 6359.55,
+					"tp50": 6359.5501098625,
+					"tp75": 6359.5501098625,
+					"tp90": 6359.5501098625,
+					"tp95": 6359.5501098625,
+					"lcpScore": 10,
+					"score": 61,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel/list",
+							"start_second": "1793376000",
+							"end_second": "1793439000"
+						},
+						"fetchedAt": "2026-11-14T10:04:06.034Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				},
+				{
+					"date": "2026-11-07",
+					"samples": 15,
+					"lcp": 2522.35,
+					"tp50": 2572.2199666332203,
+					"tp75": 2572.2199666332203,
+					"tp90": 2572.2199666332203,
+					"tp95": 2572.2199666332203,
+					"lcpScore": 90,
+					"score": 97,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel/list",
+							"start_second": "1793980800",
+							"end_second": "1794043800"
+						},
+						"fetchedAt": "2026-11-14T10:04:09.550Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				},
+				{
+					"date": "2026-11-14",
+					"samples": 15,
+					"lcp": 1678.09,
+					"tp50": 1678.086647542447,
+					"tp75": 1678.086647542447,
+					"tp90": 1678.086647542447,
+					"tp95": 1678.086647542447,
+					"lcpScore": 99,
+					"score": 99,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel/list",
+							"start_second": "1794585600",
+							"end_second": "1794648600"
+						},
+						"fetchedAt": "2026-11-14T10:04:11.493Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				}
+			]
+		},
+		{
+			"key": "order",
+			"label": "下单",
+			"url": "https://trip.jd.com/whotel/order",
+			"saturdays": [
+				{
+					"date": "2026-10-17",
+					"samples": 31,
+					"lcp": 1282.99,
+					"tp50": 1282.9870920488645,
+					"tp75": 1282.9870920488645,
+					"tp90": 1282.9870920488645,
+					"tp95": 1282.9870920488645,
+					"lcpScore": 100,
+					"score": 99,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel/order",
+							"start_second": "1792166400",
+							"end_second": "1792229400"
+						},
+						"fetchedAt": "2026-11-14T10:04:13.457Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				},
+				{
+					"date": "2026-10-24",
+					"samples": 65,
+					"lcp": 1150.31,
+					"tp50": 1153.573830003051,
+					"tp75": 1153.573830003051,
+					"tp90": 1153.573830003051,
+					"tp95": 1153.573830003051,
+					"lcpScore": 100,
+					"score": 99,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel/order",
+							"start_second": "1792771200",
+							"end_second": "1792834200"
+						},
+						"fetchedAt": "2026-11-14T10:04:17.237Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				},
+				{
+					"date": "2026-10-31",
+					"samples": 22,
+					"lcp": 1210.27,
+					"tp50": 1249.5727206144045,
+					"tp75": 1249.5727206144045,
+					"tp90": 1249.5727206144045,
+					"tp95": 1249.5727206144045,
+					"lcpScore": 100,
+					"score": 99,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel/order",
+							"start_second": "1793376000",
+							"end_second": "1793439000"
+						},
+						"fetchedAt": "2026-11-14T10:04:20.772Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				},
+				{
+					"date": "2026-11-07",
+					"samples": 41,
+					"lcp": 1171.96,
+					"tp50": 1171.956088926532,
+					"tp75": 1171.956088926532,
+					"tp90": 1171.956088926532,
+					"tp95": 1171.956088926532,
+					"lcpScore": 100,
+					"score": 100,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel/order",
+							"start_second": "1793980800",
+							"end_second": "1794043800"
+						},
+						"fetchedAt": "2026-11-14T10:04:22.786Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				},
+				{
+					"date": "2026-11-14",
+					"samples": 34,
+					"lcp": 1227.86,
+					"tp50": 1232.7647040870706,
+					"tp75": 1232.7647040870706,
+					"tp90": 1232.7647040870706,
+					"tp95": 1232.7647040870706,
+					"lcpScore": 100,
+					"score": 99,
+					"meta": {
+						"api": "/api/sgm.console.web/vitals_metric/summary",
+						"app": "BTripHotel",
+						"params": {
+							"app": "BTripHotel",
+							"url": "https://trip.jd.com/whotel/order",
+							"start_second": "1794585600",
+							"end_second": "1794648600"
+						},
+						"fetchedAt": "2026-11-14T10:04:27.530Z",
+						"fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+						"note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+					}
+				}
+			]
+		}
+	]
+}

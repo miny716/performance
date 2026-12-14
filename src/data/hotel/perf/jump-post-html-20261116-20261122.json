@@ -1,0 +1,988 @@
+{
+  "meta": {
+    "label": "中间页 /whotel/jump · HTML 后阶段分析",
+    "url": "https://trip.jd.com/whotel/jump",
+    "app": "BTripHotel",
+    "range": "2026-11-16 ~ 2026-11-22",
+    "timezone": "UTC+8",
+    "builtBy": "scripts/build-hotel-jump-post-html.cjs",
+    "builtAt": "2026-11-25T08:24:17.709Z",
+    "caliber": {
+      "page": "page_metric 真分钟桶；按分钟 total 加权。ready/res/dom/fpt/cost 是各自独立均值，资源与 DOM 可能重叠，不能相加成串行瀑布。p95 是分钟均值的加权 P95，不是请求级 P95。",
+      "htmlRequest": "HTML 文档网络耗时 = firstByteTimeAvg + transTimeAvg；来自 page_metric 分钟均值，不是单次请求。",
+      "vitals": "vitals 分钟桶；每日均值对有数据的分钟等权。summary 的 TP95 是 7 天样本级分位，与 page_metric 不是同一批样本，不能与 page_metric 的均值直接相减当作单次耗时。",
+      "waterfall": "3 个单用户现场 waterfall，仅代表这 3 次加载；不能外推为全量资源分布。"
+    },
+    "limits": [
+      "SGM page_metric 只有平均值，没有 ready/res/dom 的请求级 P95。",
+      "page_metric 段间在浏览器里并行，资源加载与 DOM 解析可能重叠。",
+      "SGM 不提供单条长任务明细；TBT 是长任务总阻塞时间的近似，函数级归因需要 Performance trace。",
+      "3 个 waterfall 是单用户样本，不是全量资源排行；全量资源归因需继续抽样 log type=5。"
+    ],
+    "sources": {
+      "page": {
+        "file": "src/data/hotel/sgm/first-screen/minute/page-jump-minute-20261116-20261122.json",
+        "caliber": "真分钟桶（2.5h 窗口 duration=60，合并去重，未聚合）。每个窗口均已独立重查对抗验证。SGM end_second 含端点，原数多带结束边界 1 个窗口外分钟，分析时按 [start, end) 过滤。",
+        "dataIntegrity": {
+          "expectedMinutes": 10080,
+          "gotMinutes": 9365,
+          "boundaryPoints": 0,
+          "missingMinutes": 715,
+          "coveragePct": 92.91,
+          "tp99ZeroWithTp90": 0,
+          "missingNote": "SGM 采集缺口，如实断点，不补值不插值。boundaryPoints 为 SGM 端点含入多返回的窗口外分钟数。",
+          "missingSample": [
+            "2026-11-15T18:21:00.000Z",
+            "2026-11-15T18:22:00.000Z",
+            "2026-11-15T18:23:00.000Z",
+            "2026-11-15T18:24:00.000Z",
+            "2026-11-15T18:25:00.000Z"
+          ]
+        }
+      },
+      "vitals": {
+        "file": "src/data/hotel/sgm/first-screen/minute/vitals-jump-minute-20261116-20261122.json",
+        "caliber": "真分钟桶（2.5h 窗口 duration=60，合并去重，未聚合）。每个窗口均已独立重查对抗验证。SGM end_second 含端点，原数多带结束边界 1 个窗口外分钟，分析时按 [start, end) 过滤。",
+        "dataIntegrity": {
+          "expectedMinutes": 10080,
+          "gotMinutes": 9401,
+          "boundaryPoints": 1,
+          "missingMinutes": 679,
+          "coveragePct": 93.26,
+          "tp99ZeroWithTp90": 0,
+          "missingNote": "SGM 采集缺口，如实断点，不补值不插值。boundaryPoints 为 SGM 端点含入多返回的窗口外分钟数。",
+          "missingSample": [
+            "2026-11-15T18:22:00.000Z",
+            "2026-11-15T18:23:00.000Z",
+            "2026-11-15T18:24:00.000Z",
+            "2026-11-15T18:25:00.000Z",
+            "2026-11-15T18:26:00.000Z"
+          ]
+        }
+      },
+      "summary": {
+        "file": "src/data/hotel/sgm/first-screen/vitals-summary-jump-20261116-20261122.json",
+        "fetchedAt": "2026-11-23T02:09:19.599Z",
+        "fetchVersion": "sgm-fetch.cjs v2 (raw + verify)"
+      },
+      "waterfalls": [
+        "src/data/hotel/perf/jump-lcp-waterfall-20261121-232002.json",
+        "src/data/hotel/perf/jump-lcp-waterfall-20261122-151139.json",
+        "src/data/hotel/perf/jump-lcp-waterfall-20261122-231053.json"
+      ]
+    }
+  },
+  "overall": {
+    "loads": 20617,
+    "pageMinutes": 6712,
+    "vitalsMinutes": 6586,
+    "htmlRequest": 150.7,
+    "htmlRequestP95": 386,
+    "ready": 698.2,
+    "readyP95": 1364,
+    "res": 514.8,
+    "resP95": 1146,
+    "dom": 546.3,
+    "domP95": 1048,
+    "fpt": 438.9,
+    "fptP95": 944,
+    "cost": 1219.8,
+    "costP95": 2371,
+    "ttfb": 93.8,
+    "lcp": 3375.3,
+    "tti": 4604.5,
+    "tbt": 186.4,
+    "fcp": 872.8,
+    "vitalsTtfb": 134.6,
+    "summary": {
+      "lcpTP95": 4515.2,
+      "ttiTP95": 5574.1,
+      "tbtTP95": 186.4,
+      "fcpTP95": 1307.1,
+      "ttfbTP95": 235.2,
+      "lcpMean": 3431.2,
+      "ttiMean": 4601.8,
+      "tbtMean": 186.4,
+      "fcpMean": 888,
+      "ttfbMean": 136.5,
+      "lcpTotal": 18625,
+      "ttiTotal": 4290,
+      "tbtTotal": 16
+    }
+  },
+  "daily": [
+    {
+      "day": "2026-11-16",
+      "loads": 3633,
+      "pageMinutes": 1004,
+      "htmlRequest": 147.5,
+      "htmlRequestP95": 330,
+      "ready": 710.7,
+      "readyP95": 1404,
+      "res": 524,
+      "resP95": 1049,
+      "dom": 561.9,
+      "domP95": 1109,
+      "fpt": 416.2,
+      "fptP95": 862,
+      "cost": 1241.5,
+      "costP95": 2364,
+      "lcp": 3590.5,
+      "tti": 4758.3,
+      "tbt": 215.6,
+      "fcp": 888.6,
+      "ttfb": 131,
+      "vitalsMinutes": 1006
+    },
+    {
+      "day": "2026-11-17",
+      "loads": 3731,
+      "pageMinutes": 1028,
+      "htmlRequest": 142.9,
+      "htmlRequestP95": 367,
+      "ready": 681.6,
+      "readyP95": 1255,
+      "res": 520.1,
+      "resP95": 1128,
+      "dom": 537.5,
+      "domP95": 977,
+      "fpt": 418.6,
+      "fptP95": 866,
+      "cost": 1208.9,
+      "costP95": 2257,
+      "lcp": 3404.2,
+      "tti": 4404.9,
+      "tbt": 201.5,
+      "fcp": 854.8,
+      "ttfb": 123.4,
+      "vitalsMinutes": 1019
+    },
+    {
+      "day": "2026-11-18",
+      "loads": 3953,
+      "pageMinutes": 1063,
+      "htmlRequest": 150.8,
+      "htmlRequestP95": 391,
+      "ready": 698.7,
+      "readyP95": 1305,
+      "res": 539,
+      "resP95": 1212,
+      "dom": 546.7,
+      "domP95": 1027,
+      "fpt": 428.2,
+      "fptP95": 863,
+      "cost": 1244.5,
+      "costP95": 2353,
+      "lcp": 3325.5,
+      "tti": 4705.1,
+      "tbt": 162.8,
+      "fcp": 899.2,
+      "ttfb": 130.8,
+      "vitalsMinutes": 1045
+    },
+    {
+      "day": "2026-11-19",
+      "loads": 3482,
+      "pageMinutes": 990,
+      "htmlRequest": 161.1,
+      "htmlRequestP95": 400,
+      "ready": 731.7,
+      "readyP95": 1378,
+      "res": 534.1,
+      "resP95": 1174,
+      "dom": 569.4,
+      "domP95": 1085,
+      "fpt": 449.8,
+      "fptP95": 956,
+      "cost": 1273,
+      "costP95": 2342,
+      "lcp": 3431.8,
+      "tti": 4747.2,
+      "tbt": 101,
+      "fcp": 924.2,
+      "ttfb": 154.8,
+      "vitalsMinutes": 974
+    },
+    {
+      "day": "2026-11-20",
+      "loads": 2430,
+      "pageMinutes": 906,
+      "htmlRequest": 155.7,
+      "htmlRequestP95": 383,
+      "ready": 690.5,
+      "readyP95": 1418,
+      "res": 490.3,
+      "resP95": 1130,
+      "dom": 533.7,
+      "domP95": 1059,
+      "fpt": 441.4,
+      "fptP95": 1081,
+      "cost": 1186.8,
+      "costP95": 2562,
+      "lcp": 3382.8,
+      "tti": 4434,
+      "tbt": 214,
+      "fcp": 896,
+      "ttfb": 143,
+      "vitalsMinutes": 893
+    },
+    {
+      "day": "2026-11-21",
+      "loads": 1948,
+      "pageMinutes": 963,
+      "htmlRequest": 143.9,
+      "htmlRequestP95": 383,
+      "ready": 665.5,
+      "readyP95": 1470,
+      "res": 453.4,
+      "resP95": 944,
+      "dom": 520.6,
+      "domP95": 1119,
+      "fpt": 486.1,
+      "fptP95": 1051,
+      "cost": 1125,
+      "costP95": 2294,
+      "lcp": 3103.6,
+      "tti": 4195.7,
+      "tbt": null,
+      "fcp": 808.6,
+      "ttfb": 128.7,
+      "vitalsMinutes": 919
+    },
+    {
+      "day": "2026-11-22",
+      "loads": 1440,
+      "pageMinutes": 758,
+      "htmlRequest": 154.8,
+      "htmlRequestP95": 481,
+      "ready": 684.7,
+      "readyP95": 1452,
+      "res": 489.5,
+      "resP95": 1292,
+      "dom": 528.9,
+      "domP95": 1035,
+      "fpt": 508.6,
+      "fptP95": 1152,
+      "cost": 1180.8,
+      "costP95": 2732,
+      "lcp": 3365.5,
+      "tti": 4926.5,
+      "tbt": 271,
+      "fcp": 826.1,
+      "ttfb": 131.3,
+      "vitalsMinutes": 730
+    }
+  ],
+  "resourceTop": [
+    {
+      "kind": "api",
+      "type": "fetch",
+      "name": "tmc-flow-director.jd.com/mall-hotel-web/hotel/search",
+      "sampleCount": 3,
+      "requests": 3,
+      "avgCost": 2147.3,
+      "maxCost": 2761,
+      "avgStart": 2210.7,
+      "totalBytes": 7239
+    },
+    {
+      "kind": "api",
+      "type": "fetch",
+      "name": "tmc-flow-director.jd.com/mall-hotel-web/hotel/filter/list",
+      "sampleCount": 2,
+      "requests": 2,
+      "avgCost": 843.5,
+      "maxCost": 1371,
+      "avgStart": 2101,
+      "totalBytes": 3248
+    },
+    {
+      "kind": "api",
+      "type": "fetch",
+      "name": "tmc-flow-director.jd.com/mall-hotel-web/hotel/bim/findLandmarkByCategory",
+      "sampleCount": 2,
+      "requests": 2,
+      "avgCost": 747.5,
+      "maxCost": 1284,
+      "avgStart": 2097,
+      "totalBytes": 649
+    },
+    {
+      "kind": "static",
+      "type": "img",
+      "name": "https://imgs.bestwehotel.com/images/inn/*",
+      "sampleCount": 1,
+      "requests": 2,
+      "avgCost": 744,
+      "maxCost": 1057,
+      "avgStart": 4453,
+      "totalBytes": null
+    },
+    {
+      "kind": "api",
+      "type": "fetch",
+      "name": "tmc-flow-director.jd.com/mall-hotel-web/hotel/bim/locationCategory",
+      "sampleCount": 1,
+      "requests": 1,
+      "avgCost": 978,
+      "maxCost": 978,
+      "avgStart": 3829,
+      "totalBytes": 202
+    },
+    {
+      "kind": "api",
+      "type": "fetch",
+      "name": "tmc-flow-director.jd.com/mall-web/pay/activity/can/useActivity",
+      "sampleCount": 1,
+      "requests": 1,
+      "avgCost": 966,
+      "maxCost": 966,
+      "avgStart": 4348,
+      "totalBytes": 327
+    },
+    {
+      "kind": "api",
+      "type": "fetch",
+      "name": "tmc-flow-director.jd.com/mall-web/csc/jwt",
+      "sampleCount": 1,
+      "requests": 1,
+      "avgCost": 698,
+      "maxCost": 698,
+      "avgStart": 1327,
+      "totalBytes": null
+    },
+    {
+      "kind": "static",
+      "type": "css",
+      "name": "https://trip.jd.com/whotel/font/JDZhengHT-EN-Regular.ttf",
+      "sampleCount": 1,
+      "requests": 1,
+      "avgCost": 692,
+      "maxCost": 692,
+      "avgStart": 4367,
+      "totalBytes": 26876
+    },
+    {
+      "kind": "static",
+      "type": "script",
+      "name": "https://restapi.amap.com/v3/config/district",
+      "sampleCount": 1,
+      "requests": 1,
+      "avgCost": 682,
+      "maxCost": 682,
+      "avgStart": 5719,
+      "totalBytes": null
+    },
+    {
+      "kind": "static",
+      "type": "css",
+      "name": "https://trip.jd.com/whotel/font/jd-font.ttf",
+      "sampleCount": 1,
+      "requests": 1,
+      "avgCost": 671,
+      "maxCost": 671,
+      "avgStart": 4366,
+      "totalBytes": 27212
+    },
+    {
+      "kind": "api",
+      "type": "fetch",
+      "name": "tmc-flow-director.jd.com/mall-web/csc/basics/applicationForm/findByTravelTypeAndUserId",
+      "sampleCount": 2,
+      "requests": 2,
+      "avgCost": 352.5,
+      "maxCost": 453,
+      "avgStart": 1221,
+      "totalBytes": 2061
+    },
+    {
+      "kind": "api",
+      "type": "fetch",
+      "name": "tmc-flow-director.jd.com/mall-web/csc/common/getInitInfo",
+      "sampleCount": 2,
+      "requests": 2,
+      "avgCost": 279.5,
+      "maxCost": 313,
+      "avgStart": 896.5,
+      "totalBytes": 5095
+    },
+    {
+      "kind": "static",
+      "type": "script",
+      "name": "https://webapi.amap.com/maps",
+      "sampleCount": 1,
+      "requests": 1,
+      "avgCost": 270,
+      "maxCost": 270,
+      "avgStart": 1403,
+      "totalBytes": 114097
+    },
+    {
+      "kind": "api",
+      "type": "fetch",
+      "name": "api.m.jd.com/api",
+      "sampleCount": 1,
+      "requests": 1,
+      "avgCost": 270,
+      "maxCost": 270,
+      "avgStart": 2125,
+      "totalBytes": null
+    },
+    {
+      "kind": "api",
+      "type": "fetch",
+      "name": "tmc-flow-director.jd.com/mall-web/csc/criteria/hotel/listByCityCodeWithSceneCascading",
+      "sampleCount": 1,
+      "requests": 2,
+      "avgCost": 257.5,
+      "maxCost": 261,
+      "avgStart": 1318.5,
+      "totalBytes": 1242
+    },
+    {
+      "kind": "api",
+      "type": "fetch",
+      "name": "tmc-flow-director.jd.com/mall-web/csc/basics/user/findCurrentUser",
+      "sampleCount": 1,
+      "requests": 1,
+      "avgCost": 243,
+      "maxCost": 243,
+      "avgStart": 1329,
+      "totalBytes": null
+    }
+  ],
+  "resourceTypes": [
+    {
+      "kind": "api",
+      "type": "fetch",
+      "requests": 18,
+      "avgCost": 808.8,
+      "maxCost": 2761,
+      "bytes": 20063
+    },
+    {
+      "kind": "static",
+      "type": "img",
+      "requests": 2,
+      "avgCost": 744,
+      "maxCost": 1057,
+      "bytes": null
+    },
+    {
+      "kind": "static",
+      "type": "css",
+      "requests": 2,
+      "avgCost": 681.5,
+      "maxCost": 692,
+      "bytes": 54088
+    },
+    {
+      "kind": "static",
+      "type": "script",
+      "requests": 2,
+      "avgCost": 476,
+      "maxCost": 682,
+      "bytes": 114097
+    }
+  ],
+  "waterfallSamples": [
+    {
+      "id": "20261121-232002",
+      "date": "20261121",
+      "time": "23:20:02",
+      "lcp": 4584,
+      "fcp": 416,
+      "ttfb": 156.1,
+      "loadEnd": 606,
+      "navType": "navigate",
+      "navigation": [
+        {
+          "key": "ttfb",
+          "label": "TTFB / HTML 首字节",
+          "start": 0,
+          "end": 158,
+          "ms": 158
+        },
+        {
+          "key": "dom",
+          "label": "DOM 解析执行",
+          "start": 158,
+          "end": 390,
+          "ms": 232
+        },
+        {
+          "key": "subres",
+          "label": "子资源加载",
+          "start": 390,
+          "end": 603,
+          "ms": 213
+        },
+        {
+          "key": "load",
+          "label": "load 事件",
+          "start": 603,
+          "end": 606,
+          "ms": 3
+        }
+      ],
+      "phases4": [
+        {
+          "key": "req",
+          "label": "① 请求资源",
+          "ms": 369,
+          "share": 8
+        },
+        {
+          "key": "exec",
+          "label": "② 代码执行&准备参数",
+          "ms": 233,
+          "share": 5.1
+        },
+        {
+          "key": "api",
+          "label": "③ 接口耗时",
+          "ms": 3658,
+          "share": 79.8
+        },
+        {
+          "key": "render",
+          "label": "④ 逻辑处理&渲染",
+          "ms": 324,
+          "share": 7.1
+        }
+      ],
+      "phases4Detail": [
+        {
+          "label": "getCurrentUser",
+          "ms": 183
+        },
+        {
+          "label": "max(findCompanyById, getApplyConfig, findByTravelTypeAndUserId)",
+          "ms": 453
+        },
+        {
+          "label": "差标 listByCityCodeWithSceneCascading",
+          "ms": 261
+        },
+        {
+          "label": "max(hotel/search, filter/list, locationCategory, findLandmarkByCategory)",
+          "ms": 2761
+        }
+      ],
+      "topResources": [
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "tmc-flow-director.jd.com/mall-hotel-web/hotel/search",
+          "start": 1662,
+          "end": 4423,
+          "cost": 2761,
+          "size": 3663,
+          "status": 200
+        },
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "tmc-flow-director.jd.com/mall-web/csc/basics/applicationForm/findByTravelTypeAndUserId",
+          "start": 737,
+          "end": 1190,
+          "cost": 453,
+          "size": 2061,
+          "status": 200
+        },
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "tmc-flow-director.jd.com/mall-hotel-web/hotel/filter/list",
+          "start": 1662,
+          "end": 1979,
+          "cost": 316,
+          "size": 1624,
+          "status": 200
+        },
+        {
+          "kind": "static",
+          "type": "script",
+          "name": "https://webapi.amap.com/maps",
+          "start": 1403,
+          "end": 1673,
+          "cost": 270,
+          "size": 114097,
+          "status": 200
+        },
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "tmc-flow-director.jd.com/mall-web/csc/criteria/hotel/listByCityCodeWithSceneCascading",
+          "start": 1233,
+          "end": 1493,
+          "cost": 261,
+          "size": 621,
+          "status": 200
+        },
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "tmc-flow-director.jd.com/mall-web/csc/criteria/hotel/listByCityCodeWithSceneCascading",
+          "start": 1404,
+          "end": 1657,
+          "cost": 254,
+          "size": 621,
+          "status": 200
+        },
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "tmc-flow-director.jd.com/mall-web/csc/common/getInitInfo",
+          "start": 468,
+          "end": 714,
+          "cost": 246,
+          "size": 5095,
+          "status": 200
+        },
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "tmc-flow-director.jd.com/mall-hotel-web/hotel/bim/findLandmarkByCategory",
+          "start": 1660,
+          "end": 1871,
+          "cost": 211,
+          "size": 413,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "20261122-151139",
+      "date": "20261122",
+      "time": "15:11:39",
+      "lcp": 4576,
+      "fcp": 1586,
+      "ttfb": 0,
+      "loadEnd": 1563,
+      "navType": "navigate",
+      "navigation": [
+        {
+          "key": "ttfb",
+          "label": "TTFB / HTML 首字节",
+          "start": 0,
+          "end": 847,
+          "ms": 847
+        },
+        {
+          "key": "dom",
+          "label": "DOM 解析执行",
+          "start": 847,
+          "end": 1108,
+          "ms": 261
+        },
+        {
+          "key": "subres",
+          "label": "子资源加载",
+          "start": 1108,
+          "end": 1560,
+          "ms": 452
+        },
+        {
+          "key": "load",
+          "label": "load 事件",
+          "start": 1560,
+          "end": 1563,
+          "ms": 3
+        }
+      ],
+      "phases4": [
+        {
+          "key": "req",
+          "label": "① 请求资源",
+          "ms": 1299,
+          "share": 28.4
+        },
+        {
+          "key": "exec",
+          "label": "② 代码执行&准备参数",
+          "ms": 261,
+          "share": 5.7
+        },
+        {
+          "key": "api",
+          "label": "③ 接口耗时",
+          "ms": 2652,
+          "share": 58
+        },
+        {
+          "key": "render",
+          "label": "④ 逻辑处理&渲染",
+          "ms": 364,
+          "share": 8
+        }
+      ],
+      "phases4Detail": [
+        {
+          "label": "getCurrentUser",
+          "ms": 243
+        },
+        {
+          "label": "max(findCompanyById, getApplyConfig, findByTravelTypeAndUserId)",
+          "ms": 252
+        },
+        {
+          "label": "差标 listByCityCodeWithSceneCascading",
+          "ms": 165
+        },
+        {
+          "label": "max(hotel/search, filter/list, locationCategory, findLandmarkByCategory)",
+          "ms": 1992
+        }
+      ],
+      "topResources": [
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "tmc-flow-director.jd.com/mall-hotel-web/hotel/search",
+          "start": 2431,
+          "end": 4423,
+          "cost": 1992,
+          "size": 0,
+          "status": 200
+        },
+        {
+          "kind": "static",
+          "type": "img",
+          "name": "https://imgs.bestwehotel.com/images/inn/*",
+          "start": 4452,
+          "end": 5509,
+          "cost": 1057,
+          "size": 0,
+          "status": 200
+        },
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "tmc-flow-director.jd.com/mall-web/csc/jwt",
+          "start": 1327,
+          "end": 2025,
+          "cost": 698,
+          "size": 0,
+          "status": 200
+        },
+        {
+          "kind": "static",
+          "type": "img",
+          "name": "https://imgs.bestwehotel.com/images/inn/*",
+          "start": 4454,
+          "end": 4885,
+          "cost": 431,
+          "size": 0,
+          "status": 200
+        },
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "tmc-flow-director.jd.com/mall-web/csc/common/getInitInfo",
+          "start": 1325,
+          "end": 1638,
+          "cost": 313,
+          "size": 0,
+          "status": 200
+        },
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "api.m.jd.com/api",
+          "start": 2125,
+          "end": 2395,
+          "cost": 270,
+          "size": 0,
+          "status": 200
+        },
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "tmc-flow-director.jd.com/mall-web/csc/basics/applicationForm/findByTravelTypeAndUserId",
+          "start": 1705,
+          "end": 1957,
+          "cost": 252,
+          "size": 0,
+          "status": 200
+        },
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "tmc-flow-director.jd.com/mall-web/csc/basics/user/findCurrentUser",
+          "start": 1329,
+          "end": 1572,
+          "cost": 243,
+          "size": 0,
+          "status": 200
+        }
+      ]
+    },
+    {
+      "id": "20261122-231053",
+      "date": "20261122",
+      "time": "23:10:53",
+      "lcp": 4470.3,
+      "fcp": 531,
+      "ttfb": 118.4,
+      "loadEnd": 844,
+      "navType": "navigate",
+      "navigation": [
+        {
+          "key": "ttfb",
+          "label": "TTFB / HTML 首字节",
+          "start": 0,
+          "end": 122,
+          "ms": 122
+        },
+        {
+          "key": "dom",
+          "label": "DOM 解析执行",
+          "start": 122,
+          "end": 514,
+          "ms": 392
+        },
+        {
+          "key": "subres",
+          "label": "子资源加载",
+          "start": 514,
+          "end": 837,
+          "ms": 323
+        },
+        {
+          "key": "load",
+          "label": "load 事件",
+          "start": 837,
+          "end": 844,
+          "ms": 7
+        }
+      ],
+      "phases4": [
+        {
+          "key": "req",
+          "label": "① 请求资源",
+          "ms": 436,
+          "share": 9.8
+        },
+        {
+          "key": "exec",
+          "label": "② 代码执行&准备参数",
+          "ms": 392,
+          "share": 8.8
+        },
+        {
+          "key": "api",
+          "label": "③ 接口耗时",
+          "ms": 3039,
+          "share": 68
+        },
+        {
+          "key": "render",
+          "label": "④ 逻辑处理&渲染",
+          "ms": 603.3,
+          "share": 13.5
+        }
+      ],
+      "phases4Detail": [
+        {
+          "label": "getCurrentUser",
+          "ms": 242
+        },
+        {
+          "label": "max(findCompanyById, getApplyConfig, findByTravelTypeAndUserId)",
+          "ms": 528
+        },
+        {
+          "label": "差标 listByCityCodeWithSceneCascading",
+          "ms": 580
+        },
+        {
+          "label": "max(hotel/search, filter/list, locationCategory, findLandmarkByCategory)",
+          "ms": 1689
+        }
+      ],
+      "topResources": [
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "tmc-flow-director.jd.com/mall-hotel-web/hotel/search",
+          "start": 2539,
+          "end": 4228,
+          "cost": 1689,
+          "size": 3576,
+          "status": 200
+        },
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "tmc-flow-director.jd.com/mall-hotel-web/hotel/filter/list",
+          "start": 2540,
+          "end": 3910,
+          "cost": 1371,
+          "size": 1624,
+          "status": 200
+        },
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "tmc-flow-director.jd.com/mall-hotel-web/hotel/bim/findLandmarkByCategory",
+          "start": 2534,
+          "end": 3818,
+          "cost": 1284,
+          "size": 236,
+          "status": 200
+        },
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "tmc-flow-director.jd.com/mall-hotel-web/hotel/bim/locationCategory",
+          "start": 3829,
+          "end": 4807,
+          "cost": 978,
+          "size": 202,
+          "status": 200
+        },
+        {
+          "kind": "api",
+          "type": "fetch",
+          "name": "tmc-flow-director.jd.com/mall-web/pay/activity/can/useActivity",
+          "start": 4348,
+          "end": 5315,
+          "cost": 966,
+          "size": 327,
+          "status": 200
+        },
+        {
+          "kind": "static",
+          "type": "css",
+          "name": "https://trip.jd.com/whotel/font/JDZhengHT-EN-Regular.ttf",
+          "start": 4367,
+          "end": 5059,
+          "cost": 692,
+          "size": 26876,
+          "status": 200
+        },
+        {
+          "kind": "static",
+          "type": "script",
+          "name": "https://restapi.amap.com/v3/config/district",
+          "start": 5719,
+          "end": 6402,
+          "cost": 682,
+          "size": 0,
+          "status": 200
+        },
+        {
+          "kind": "static",
+          "type": "css",
+          "name": "https://trip.jd.com/whotel/font/jd-font.ttf",
+          "start": 4366,
+          "end": 5038,
+          "cost": 671,
+          "size": 27212,
+          "status": 200
+        }
+      ]
+    }
+  ]
+}

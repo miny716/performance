@@ -1,0 +1,881 @@
+{
+	"meta": {
+		"app": "BTripHotel",
+		"range": "2026-11-15 ~ 2026-11-15 (UTC+8)",
+		"caliberName": "尾部均值口径",
+		"builtBy": "scripts/build-hotel-first-screen.cjs",
+		"builtAt": "2026-11-16",
+		"minuteSource": "src/data/hotel/sgm/first-screen/minute（2.5h 窗口 duration=60，真分钟桶，逐窗口重查验证）",
+		"summarySource": "src/data/hotel/sgm/first-screen/vitals-summary-<page>（SGM 样本级 TP95）",
+		"chartPage": "jump-flow",
+		"chartNote": "页面只画「中间页进入列表」主链路：样本来自 jump URL 的 LCP，不使用列表硬导航 LCP 样本，也不与 /list 合并；接口链补至 replace 后列表运行期请求。列表硬导航页面仅保留在 pages / invalidPages 里备查。",
+		"notCaptured": [
+			{
+				"key": "detail",
+				"label": "详情",
+				"reason": "vitals 只按精确 URL 采集，/whotel/detail/:id 带路径参数且多为 SPA 软导航，SGM 无路由级 LCP 序列，无法按分钟筛尾部"
+			}
+		],
+		"invalidCaliber": [
+			{
+				"key": "home",
+				"label": "首页",
+				"reason": "减法口径不成立：①+②+③ 已超过尾部均值 LCP，残差 -1743ms"
+			},
+			{
+				"key": "list",
+				"label": "列表",
+				"reason": "减法口径不成立：①+②+③ 已超过尾部均值 LCP，残差 -2001ms"
+			},
+			{
+				"key": "order",
+				"label": "下单",
+				"reason": "减法口径不成立：①+②+③ 已超过尾部均值 LCP，残差 -1572ms"
+			}
+		],
+		"skipRule": "残差为负说明 page_metric 的段间重叠 / 接口链晚于 LCP，减法口径不成立；该页仍留在 invalidPages 并照常出条（只画前三段实测），页面上注明残差为负，不按 0 处理。"
+	},
+	"primary": {
+		"key": "jump",
+		"label": "中间页",
+		"url": "https://trip.jd.com/whotel/jump",
+		"apiStep": "每分钟按「getCurrentUser → [findCompanyById / getApplyConfig / findByTravelTypeAndUserId] 取最大 → [差标 / jwt 换票] 取最大 → saveBizDataInfo → [酒店搜索 / 列表筛选项 / 位置类目 / 地标分类] 取最大」把串行组相加、并行组取最大（api_metric），再对尾部分钟平均；未采集组不计入，接口段是下限",
+		"invalid": false,
+		"meta": {
+			"scope": "中间页 https://trip.jd.com/whotel/jump（jump URL 的 LCP 样本；LCP 元素落列表页，接口链补至 replace 后列表运行期请求）",
+			"range": "2026-11-15 ~ 2026-11-15 (UTC+8)",
+			"caliberName": "尾部均值口径",
+			"caliber": "样本单位 = 分钟桶。TP95 阈值 = SGM 样本级 LCP TP95（vitals_metric/summary，对外汇报口径）；取 LCP≥阈值的尾部分钟求均值 = 轴总长；对同一批尾部分钟逐段求均值得各段；末段为残差。每分钟等权（不按样本量加权）。SGM 没有「超过阈值的样本均值」聚合，尾部均值只能按分钟桶自算。",
+			"caliberDoc": "docs/hotel-first-screen-caliber.md",
+			"builtBy": "scripts/build-hotel-first-screen.cjs",
+			"builtAt": "2026-11-16",
+			"warnings": [
+				"接口链未采集：可用场景（SGM 无 availableSceneByCityAndUser）。该组不计入，接口段是下限。",
+				"171/229 个尾部分钟存在必选组无数据，接口段偏小。"
+			]
+		},
+		"headline": {
+			"caliberLabel": "尾部均值口径",
+			"tp95ThresholdMs": 4465.5,
+			"tailMeanMs": 6249.5,
+			"totalMs": 6249.5,
+			"tailMinutes": 231,
+			"lcpMinutes": 711,
+			"expectedMinutes": 1440,
+			"tailPageSamples": 400
+		},
+		"segments": [
+			{
+				"label": "请求资源耗时",
+				"ms": 829.1,
+				"pct": 13.3,
+				"color": "#6597d3",
+				"detail": "page_metric 尾部分钟均值：DNS+TCP+TTFB+传输+静态资源（n=212 分钟）"
+			},
+			{
+				"label": "代码执行&准备参数",
+				"ms": 516.7,
+				"pct": 8.3,
+				"color": "#b48e2c",
+				"detail": "page_metric domTime 尾部分钟均值（HTML 解析 + 入口 JS 执行 / 初始化 / 组装参数，n=212 分钟）"
+			},
+			{
+				"label": "接口耗时",
+				"ms": 3459.6,
+				"pct": 55.4,
+				"color": "#ad563d",
+				"detail": "逐分钟按串行组相加、并行组取最大，再对尾部分钟求均值（n=229 分钟）"
+			},
+			{
+				"label": "逻辑处理&渲染耗时",
+				"ms": 1444.1,
+				"pct": 23.1,
+				"color": "#3f6eac",
+				"detail": "残差 = 尾部均值 LCP 6250ms − 前三段；jump 的 ①② 只算硬加载，接口段补到列表运行期请求。这里包含 SPA replace 后的 route chunk、高德定位 / 逆地理 / 坐标转换、卡片图片加载与绘制、列表渲染，以及「应用级分钟均值 vs 尾部单次」的口径差"
+			}
+		],
+		"apis": [
+			{
+				"label": "getCurrentUser",
+				"path": "csc/basics/user/getCurrentUser",
+				"role": "串行第 1 组",
+				"avgMs": 211,
+				"calls": 499
+			},
+			{
+				"label": "findCompanyById",
+				"path": "csc/basics/company/findCompanyById",
+				"role": "串行第 2 组（并行 ×3，在 4/229 个尾部分钟里是该组最慢）",
+				"avgMs": 165,
+				"calls": 71
+			},
+			{
+				"label": "getApplyConfig",
+				"path": "csc/companyConfig/getApplyConfig",
+				"role": "串行第 2 组（并行 ×3，在 14/229 个尾部分钟里是该组最慢）",
+				"avgMs": 180,
+				"calls": 569
+			},
+			{
+				"label": "findByTravelTypeAndUserId",
+				"path": "csc/basics/applicationForm/findByTravelTypeAndUserId",
+				"role": "串行第 2 组（并行 ×3，在 205/229 个尾部分钟里是该组最慢）",
+				"avgMs": 424,
+				"calls": 404
+			},
+			{
+				"label": "差标",
+				"path": "csc/criteria/hotel/listByCityCodeWithSceneCascading",
+				"role": "串行第 4 组（并行 ×2，在 0/229 个尾部分钟里是该组最慢）",
+				"avgMs": 0,
+				"calls": 0
+			},
+			{
+				"label": "jwt 换票",
+				"path": "csc/jwt",
+				"role": "串行第 4 组（并行 ×2，在 68/229 个尾部分钟里是该组最慢）",
+				"avgMs": 694,
+				"calls": 110
+			},
+			{
+				"label": "saveBizDataInfo",
+				"path": "csc/saveBizDataInfo",
+				"role": "串行第 5 组",
+				"avgMs": 263,
+				"calls": 81
+			},
+			{
+				"label": "酒店搜索",
+				"path": "hotel/search",
+				"role": "串行第 6 组（并行 ×4，在 226/229 个尾部分钟里是该组最慢）",
+				"avgMs": 2599,
+				"calls": 1453
+			},
+			{
+				"label": "列表筛选项",
+				"path": "hotel/filter/list",
+				"role": "串行第 6 组（并行 ×4，在 1/229 个尾部分钟里是该组最慢）",
+				"avgMs": 321,
+				"calls": 440
+			},
+			{
+				"label": "位置类目",
+				"path": "hotel/bim/locationCategory",
+				"role": "串行第 6 组（并行 ×4，在 1/229 个尾部分钟里是该组最慢）",
+				"avgMs": 208,
+				"calls": 645
+			},
+			{
+				"label": "地标分类",
+				"path": "hotel/bim/findLandmarkByCategory",
+				"role": "串行第 6 组（并行 ×4，在 0/229 个尾部分钟里是该组最慢）",
+				"avgMs": 233,
+				"calls": 649
+			}
+		],
+		"missingNodes": [
+			{
+				"label": "可用场景",
+				"reason": "SGM 无 availableSceneByCityAndUser"
+			}
+		],
+		"representativeMinute": {
+			"minute": "2026-11-14T16:19:00.000Z",
+			"minuteLocal": "2026-11-15 00:19 (UTC+8)",
+			"lcpMs": 6246.5,
+			"pageSamples": 1,
+			"resourceMs": 249,
+			"scriptMs": 276,
+			"apiMs": 1726,
+			"apiDetail": "getCurrentUser 122ms + findByTravelTypeAndUserId 335ms + jwt 换票 15ms + saveBizDataInfo 91ms + 酒店搜索 1163ms",
+			"renderMs": 3995.5
+		},
+		"coverage": {
+			"note": "尾部分钟里各序列的数据覆盖率。SGM 采集缺口如实剔除，不补点。",
+			"tailMinutes": 231,
+			"withPageMetric": 212,
+			"withFullApi": 229,
+			"completeApiMinutes": 58,
+			"noApiMinutes": 2,
+			"lcpMinuteCoveragePct": 49.4,
+			"boundaryPointsExcluded": 9,
+			"boundaryNote": "SGM end_second 含端点，原数文件多带结束边界分钟（属窗口外），分析时已过滤，原数未动。"
+		},
+		"consistency": {
+			"note": "①+② 只取 jump 页自身的 page_metric，应≈ 同一批尾部分钟的 costAvg 均值（load 事件口径），用于验证分段没有错位；列表页软导航没有可比的 page_metric，不代入硬导航分段，相关成本留在残差。",
+			"sumResourceAndScript": 1345.8,
+			"costAvg": 1425.6,
+			"driftPct": 5.6,
+			"weightedTailMeanMs": 6057.8,
+			"weightedNote": "按分钟样本量加权的尾部均值，仅作对照；轴用的是每分钟等权的值。"
+		}
+	},
+	"pages": [
+		{
+			"key": "jump",
+			"label": "中间页",
+			"url": "https://trip.jd.com/whotel/jump",
+			"apiStep": "每分钟按「getCurrentUser → [findCompanyById / getApplyConfig / findByTravelTypeAndUserId] 取最大 → [差标 / jwt 换票] 取最大 → saveBizDataInfo → [酒店搜索 / 列表筛选项 / 位置类目 / 地标分类] 取最大」把串行组相加、并行组取最大（api_metric），再对尾部分钟平均；未采集组不计入，接口段是下限",
+			"invalid": false,
+			"meta": {
+				"scope": "中间页 https://trip.jd.com/whotel/jump（jump URL 的 LCP 样本；LCP 元素落列表页，接口链补至 replace 后列表运行期请求）",
+				"range": "2026-11-15 ~ 2026-11-15 (UTC+8)",
+				"caliberName": "尾部均值口径",
+				"caliber": "样本单位 = 分钟桶。TP95 阈值 = SGM 样本级 LCP TP95（vitals_metric/summary，对外汇报口径）；取 LCP≥阈值的尾部分钟求均值 = 轴总长；对同一批尾部分钟逐段求均值得各段；末段为残差。每分钟等权（不按样本量加权）。SGM 没有「超过阈值的样本均值」聚合，尾部均值只能按分钟桶自算。",
+				"caliberDoc": "docs/hotel-first-screen-caliber.md",
+				"builtBy": "scripts/build-hotel-first-screen.cjs",
+				"builtAt": "2026-11-16",
+				"warnings": [
+					"接口链未采集：可用场景（SGM 无 availableSceneByCityAndUser）。该组不计入，接口段是下限。",
+					"171/229 个尾部分钟存在必选组无数据，接口段偏小。"
+				]
+			},
+			"headline": {
+				"caliberLabel": "尾部均值口径",
+				"tp95ThresholdMs": 4465.5,
+				"tailMeanMs": 6249.5,
+				"totalMs": 6249.5,
+				"tailMinutes": 231,
+				"lcpMinutes": 711,
+				"expectedMinutes": 1440,
+				"tailPageSamples": 400
+			},
+			"segments": [
+				{
+					"label": "请求资源耗时",
+					"ms": 829.1,
+					"pct": 13.3,
+					"color": "#6597d3",
+					"detail": "page_metric 尾部分钟均值：DNS+TCP+TTFB+传输+静态资源（n=212 分钟）"
+				},
+				{
+					"label": "代码执行&准备参数",
+					"ms": 516.7,
+					"pct": 8.3,
+					"color": "#b48e2c",
+					"detail": "page_metric domTime 尾部分钟均值（HTML 解析 + 入口 JS 执行 / 初始化 / 组装参数，n=212 分钟）"
+				},
+				{
+					"label": "接口耗时",
+					"ms": 3459.6,
+					"pct": 55.4,
+					"color": "#ad563d",
+					"detail": "逐分钟按串行组相加、并行组取最大，再对尾部分钟求均值（n=229 分钟）"
+				},
+				{
+					"label": "逻辑处理&渲染耗时",
+					"ms": 1444.1,
+					"pct": 23.1,
+					"color": "#3f6eac",
+					"detail": "残差 = 尾部均值 LCP 6250ms − 前三段；jump 的 ①② 只算硬加载，接口段补到列表运行期请求。这里包含 SPA replace 后的 route chunk、高德定位 / 逆地理 / 坐标转换、卡片图片加载与绘制、列表渲染，以及「应用级分钟均值 vs 尾部单次」的口径差"
+				}
+			],
+			"apis": [
+				{
+					"label": "getCurrentUser",
+					"path": "csc/basics/user/getCurrentUser",
+					"role": "串行第 1 组",
+					"avgMs": 211,
+					"calls": 499
+				},
+				{
+					"label": "findCompanyById",
+					"path": "csc/basics/company/findCompanyById",
+					"role": "串行第 2 组（并行 ×3，在 4/229 个尾部分钟里是该组最慢）",
+					"avgMs": 165,
+					"calls": 71
+				},
+				{
+					"label": "getApplyConfig",
+					"path": "csc/companyConfig/getApplyConfig",
+					"role": "串行第 2 组（并行 ×3，在 14/229 个尾部分钟里是该组最慢）",
+					"avgMs": 180,
+					"calls": 569
+				},
+				{
+					"label": "findByTravelTypeAndUserId",
+					"path": "csc/basics/applicationForm/findByTravelTypeAndUserId",
+					"role": "串行第 2 组（并行 ×3，在 205/229 个尾部分钟里是该组最慢）",
+					"avgMs": 424,
+					"calls": 404
+				},
+				{
+					"label": "差标",
+					"path": "csc/criteria/hotel/listByCityCodeWithSceneCascading",
+					"role": "串行第 4 组（并行 ×2，在 0/229 个尾部分钟里是该组最慢）",
+					"avgMs": 0,
+					"calls": 0
+				},
+				{
+					"label": "jwt 换票",
+					"path": "csc/jwt",
+					"role": "串行第 4 组（并行 ×2，在 68/229 个尾部分钟里是该组最慢）",
+					"avgMs": 694,
+					"calls": 110
+				},
+				{
+					"label": "saveBizDataInfo",
+					"path": "csc/saveBizDataInfo",
+					"role": "串行第 5 组",
+					"avgMs": 263,
+					"calls": 81
+				},
+				{
+					"label": "酒店搜索",
+					"path": "hotel/search",
+					"role": "串行第 6 组（并行 ×4，在 226/229 个尾部分钟里是该组最慢）",
+					"avgMs": 2599,
+					"calls": 1453
+				},
+				{
+					"label": "列表筛选项",
+					"path": "hotel/filter/list",
+					"role": "串行第 6 组（并行 ×4，在 1/229 个尾部分钟里是该组最慢）",
+					"avgMs": 321,
+					"calls": 440
+				},
+				{
+					"label": "位置类目",
+					"path": "hotel/bim/locationCategory",
+					"role": "串行第 6 组（并行 ×4，在 1/229 个尾部分钟里是该组最慢）",
+					"avgMs": 208,
+					"calls": 645
+				},
+				{
+					"label": "地标分类",
+					"path": "hotel/bim/findLandmarkByCategory",
+					"role": "串行第 6 组（并行 ×4，在 0/229 个尾部分钟里是该组最慢）",
+					"avgMs": 233,
+					"calls": 649
+				}
+			],
+			"missingNodes": [
+				{
+					"label": "可用场景",
+					"reason": "SGM 无 availableSceneByCityAndUser"
+				}
+			],
+			"representativeMinute": {
+				"minute": "2026-11-14T16:19:00.000Z",
+				"minuteLocal": "2026-11-15 00:19 (UTC+8)",
+				"lcpMs": 6246.5,
+				"pageSamples": 1,
+				"resourceMs": 249,
+				"scriptMs": 276,
+				"apiMs": 1726,
+				"apiDetail": "getCurrentUser 122ms + findByTravelTypeAndUserId 335ms + jwt 换票 15ms + saveBizDataInfo 91ms + 酒店搜索 1163ms",
+				"renderMs": 3995.5
+			},
+			"coverage": {
+				"note": "尾部分钟里各序列的数据覆盖率。SGM 采集缺口如实剔除，不补点。",
+				"tailMinutes": 231,
+				"withPageMetric": 212,
+				"withFullApi": 229,
+				"completeApiMinutes": 58,
+				"noApiMinutes": 2,
+				"lcpMinuteCoveragePct": 49.4,
+				"boundaryPointsExcluded": 9,
+				"boundaryNote": "SGM end_second 含端点，原数文件多带结束边界分钟（属窗口外），分析时已过滤，原数未动。"
+			},
+			"consistency": {
+				"note": "①+② 只取 jump 页自身的 page_metric，应≈ 同一批尾部分钟的 costAvg 均值（load 事件口径），用于验证分段没有错位；列表页软导航没有可比的 page_metric，不代入硬导航分段，相关成本留在残差。",
+				"sumResourceAndScript": 1345.8,
+				"costAvg": 1425.6,
+				"driftPct": 5.6,
+				"weightedTailMeanMs": 6057.8,
+				"weightedNote": "按分钟样本量加权的尾部均值，仅作对照；轴用的是每分钟等权的值。"
+			}
+		}
+	],
+	"invalidPages": [
+		{
+			"key": "home",
+			"label": "首页",
+			"url": "https://trip.jd.com/whotel",
+			"apiStep": "每分钟按「getCurrentUser → findCompanyById → [getApplyConfig / findByTravelTypeAndUserId / getWhiteUserIdList / findUserInfoByNew / findRankApprove] 取最大 → canPay → 差标」把串行组相加、并行组取最大（api_metric），再对尾部分钟平均；未采集组不计入，接口段是下限",
+			"invalid": true,
+			"skipped": "减法口径不成立：①+②+③ 已超过尾部均值 LCP，残差 -1743ms",
+			"meta": {
+				"scope": "首页 https://trip.jd.com/whotel（硬加载；仅作参考，不参与中间页主图）",
+				"range": "2026-11-15 ~ 2026-11-15 (UTC+8)",
+				"caliberName": "尾部均值口径",
+				"caliber": "样本单位 = 分钟桶。TP95 阈值 = SGM 样本级 LCP TP95（vitals_metric/summary，对外汇报口径）；取 LCP≥阈值的尾部分钟求均值 = 轴总长；对同一批尾部分钟逐段求均值得各段；末段为残差。每分钟等权（不按样本量加权）。SGM 没有「超过阈值的样本均值」聚合，尾部均值只能按分钟桶自算。",
+				"caliberDoc": "docs/hotel-first-screen-caliber.md",
+				"builtBy": "scripts/build-hotel-first-screen.cjs",
+				"builtAt": "2026-11-16",
+				"warnings": [
+					"残差段 ④ 为负 (-1743.0ms)：前三段之和已超过尾部均值 LCP，说明尾部分钟里接口与资源加载重叠严重，减法口径不成立。页面照常出条，但只画前三段实测并标注残差为负，不得按 0 处理。",
+					"接口链未采集：可用场景（SGM 无 availableSceneByCityAndUser）。该组不计入，接口段是下限。",
+					"1/1 个尾部分钟存在必选组无数据，接口段偏小。"
+				]
+			},
+			"headline": {
+				"caliberLabel": "尾部均值口径",
+				"tp95ThresholdMs": 1178.5,
+				"tailMeanMs": 1272,
+				"totalMs": 1272,
+				"tailMinutes": 1,
+				"lcpMinutes": 3,
+				"expectedMinutes": 1440,
+				"tailPageSamples": 3
+			},
+			"segments": [
+				{
+					"label": "请求资源耗时",
+					"ms": 1724,
+					"pct": 135.5,
+					"color": "#6597d3",
+					"detail": "page_metric 尾部分钟均值：DNS+TCP+TTFB+传输+静态资源（n=1 分钟）"
+				},
+				{
+					"label": "代码执行&准备参数",
+					"ms": 372,
+					"pct": 29.2,
+					"color": "#b48e2c",
+					"detail": "page_metric domTime 尾部分钟均值（HTML 解析 + 入口 JS 执行 / 初始化 / 组装参数，n=1 分钟）"
+				},
+				{
+					"label": "接口耗时",
+					"ms": 919,
+					"pct": 72.2,
+					"color": "#ad563d",
+					"detail": "逐分钟按串行组相加、并行组取最大，再对尾部分钟求均值（n=1 分钟）"
+				},
+				{
+					"label": "逻辑处理&渲染耗时",
+					"ms": -1743,
+					"pct": -137,
+					"color": "#3f6eac",
+					"detail": "残差 = 尾部均值 LCP 1272ms − 前三段；jump 的 ①② 只算硬加载，接口段补到列表运行期请求。这里包含 SPA replace 后的 route chunk、高德定位 / 逆地理 / 坐标转换、卡片图片加载与绘制、列表渲染，以及「应用级分钟均值 vs 尾部单次」的口径差"
+				}
+			],
+			"apis": [
+				{
+					"label": "getCurrentUser",
+					"path": "csc/basics/user/getCurrentUser",
+					"role": "串行第 1 组",
+					"avgMs": 392,
+					"calls": 5
+				},
+				{
+					"label": "findCompanyById",
+					"path": "csc/basics/company/findCompanyById",
+					"role": "串行第 2 组",
+					"avgMs": 0,
+					"calls": 0
+				},
+				{
+					"label": "getApplyConfig",
+					"path": "csc/companyConfig/getApplyConfig",
+					"role": "串行第 3 组（并行 ×5，在 0/1 个尾部分钟里是该组最慢）",
+					"avgMs": 322,
+					"calls": 7
+				},
+				{
+					"label": "findByTravelTypeAndUserId",
+					"path": "csc/basics/applicationForm/findByTravelTypeAndUserId",
+					"role": "串行第 3 组（并行 ×5，在 1/1 个尾部分钟里是该组最慢）",
+					"avgMs": 393,
+					"calls": 3
+				},
+				{
+					"label": "getWhiteUserIdList",
+					"path": "csc/companyConfig/getWhiteUserIdList",
+					"role": "串行第 3 组（并行 ×5，在 0/1 个尾部分钟里是该组最慢）",
+					"avgMs": 0,
+					"calls": 2
+				},
+				{
+					"label": "findUserInfoByNew",
+					"path": "csc/standard/secretaryRule/findUserInfoByNew",
+					"role": "串行第 3 组（并行 ×5，在 0/1 个尾部分钟里是该组最慢）",
+					"avgMs": 0,
+					"calls": 2
+				},
+				{
+					"label": "findRankApprove",
+					"path": "csc/basics/rank/findRankApprove",
+					"role": "串行第 3 组（并行 ×5，在 0/1 个尾部分钟里是该组最慢）",
+					"avgMs": 148,
+					"calls": 3
+				},
+				{
+					"label": "canPay",
+					"path": "csc/basics/company/new/canPay",
+					"role": "串行第 4 组",
+					"avgMs": 134,
+					"calls": 3
+				},
+				{
+					"label": "差标",
+					"path": "csc/criteria/hotel/listByCityCodeWithSceneCascading",
+					"role": "串行第 6 组",
+					"avgMs": 0,
+					"calls": 0
+				}
+			],
+			"missingNodes": [
+				{
+					"label": "可用场景",
+					"reason": "SGM 无 availableSceneByCityAndUser"
+				}
+			],
+			"representativeMinute": {
+				"minute": "2026-11-15T06:46:00.000Z",
+				"minuteLocal": "2026-11-15 14:46 (UTC+8)",
+				"lcpMs": 1272,
+				"pageSamples": 3,
+				"resourceMs": 1724,
+				"scriptMs": 372,
+				"apiMs": 919,
+				"apiDetail": "getCurrentUser 392ms + findByTravelTypeAndUserId 393ms + canPay 134ms",
+				"renderMs": -1743
+			},
+			"coverage": {
+				"note": "尾部分钟里各序列的数据覆盖率。SGM 采集缺口如实剔除，不补点。",
+				"tailMinutes": 1,
+				"withPageMetric": 1,
+				"withFullApi": 1,
+				"completeApiMinutes": 0,
+				"noApiMinutes": 0,
+				"lcpMinuteCoveragePct": 0.2,
+				"boundaryPointsExcluded": 7,
+				"boundaryNote": "SGM end_second 含端点，原数文件多带结束边界分钟（属窗口外），分析时已过滤，原数未动。"
+			},
+			"consistency": {
+				"note": "①+② 只取 jump 页自身的 page_metric，应≈ 同一批尾部分钟的 costAvg 均值（load 事件口径），用于验证分段没有错位；列表页软导航没有可比的 page_metric，不代入硬导航分段，相关成本留在残差。",
+				"sumResourceAndScript": 2096,
+				"costAvg": 1569,
+				"driftPct": 33.6,
+				"weightedTailMeanMs": 1272,
+				"weightedNote": "按分钟样本量加权的尾部均值，仅作对照；轴用的是每分钟等权的值。"
+			}
+		},
+		{
+			"key": "list",
+			"label": "列表",
+			"url": "https://trip.jd.com/whotel/list",
+			"apiStep": "每分钟按「[差标 / jwt 换票] 取最大 → saveBizDataInfo → 酒店搜索」把串行组相加、并行组取最大（api_metric），再对尾部分钟平均",
+			"invalid": true,
+			"skipped": "减法口径不成立：①+②+③ 已超过尾部均值 LCP，残差 -2001ms",
+			"meta": {
+				"scope": "列表 https://trip.jd.com/whotel/list（硬加载；仅作参考，不参与中间页主图）",
+				"range": "2026-11-15 ~ 2026-11-15 (UTC+8)",
+				"caliberName": "尾部均值口径",
+				"caliber": "样本单位 = 分钟桶。TP95 阈值 = SGM 样本级 LCP TP95（vitals_metric/summary，对外汇报口径）；取 LCP≥阈值的尾部分钟求均值 = 轴总长；对同一批尾部分钟逐段求均值得各段；末段为残差。每分钟等权（不按样本量加权）。SGM 没有「超过阈值的样本均值」聚合，尾部均值只能按分钟桶自算。",
+				"caliberDoc": "docs/hotel-first-screen-caliber.md",
+				"builtBy": "scripts/build-hotel-first-screen.cjs",
+				"builtAt": "2026-11-16",
+				"warnings": [
+					"残差段 ④ 为负 (-2001.3ms)：前三段之和已超过尾部均值 LCP，说明尾部分钟里接口与资源加载重叠严重，减法口径不成立。页面照常出条，但只画前三段实测并标注残差为负，不得按 0 处理。"
+				]
+			},
+			"headline": {
+				"caliberLabel": "尾部均值口径",
+				"tp95ThresholdMs": 9945.6,
+				"tailMeanMs": 23833.2,
+				"totalMs": 23833.2,
+				"tailMinutes": 4,
+				"lcpMinutes": 21,
+				"expectedMinutes": 1440,
+				"tailPageSamples": 17
+			},
+			"segments": [
+				{
+					"label": "请求资源耗时",
+					"ms": 716,
+					"pct": 3,
+					"color": "#6597d3",
+					"detail": "page_metric 尾部分钟均值：DNS+TCP+TTFB+传输+静态资源（n=4 分钟）"
+				},
+				{
+					"label": "代码执行&准备参数",
+					"ms": 22505.5,
+					"pct": 94.4,
+					"color": "#b48e2c",
+					"detail": "page_metric domTime 尾部分钟均值（HTML 解析 + 入口 JS 执行 / 初始化 / 组装参数，n=4 分钟）"
+				},
+				{
+					"label": "接口耗时",
+					"ms": 2613,
+					"pct": 11,
+					"color": "#ad563d",
+					"detail": "逐分钟按串行组相加、并行组取最大，再对尾部分钟求均值（n=4 分钟）"
+				},
+				{
+					"label": "逻辑处理&渲染耗时",
+					"ms": -2001.3,
+					"pct": -8.4,
+					"color": "#3f6eac",
+					"detail": "残差 = 尾部均值 LCP 23833ms − 前三段；jump 的 ①② 只算硬加载，接口段补到列表运行期请求。这里包含 SPA replace 后的 route chunk、高德定位 / 逆地理 / 坐标转换、卡片图片加载与绘制、列表渲染，以及「应用级分钟均值 vs 尾部单次」的口径差"
+				}
+			],
+			"apis": [
+				{
+					"label": "差标",
+					"path": "csc/criteria/hotel/listByCityCodeWithSceneCascading",
+					"role": "串行第 1 组（并行 ×2，在 0/4 个尾部分钟里是该组最慢）",
+					"avgMs": 0,
+					"calls": 0
+				},
+				{
+					"label": "jwt 换票",
+					"path": "csc/jwt",
+					"role": "串行第 1 组（并行 ×2，在 4/4 个尾部分钟里是该组最慢）",
+					"avgMs": 585,
+					"calls": 7
+				},
+				{
+					"label": "saveBizDataInfo",
+					"path": "csc/saveBizDataInfo",
+					"role": "串行第 2 组",
+					"avgMs": 172,
+					"calls": 7
+				},
+				{
+					"label": "酒店搜索",
+					"path": "hotel/search",
+					"role": "串行第 3 组",
+					"avgMs": 1856,
+					"calls": 51
+				}
+			],
+			"missingNodes": [],
+			"representativeMinute": {
+				"minute": "2026-11-15T13:16:00.000Z",
+				"minuteLocal": "2026-11-15 21:16 (UTC+8)",
+				"lcpMs": 20200.9,
+				"pageSamples": 2,
+				"resourceMs": 436,
+				"scriptMs": 19863,
+				"apiMs": 2326,
+				"apiDetail": "jwt 换票 361ms + saveBizDataInfo 162ms + 酒店搜索 1803ms",
+				"renderMs": -2424.1
+			},
+			"coverage": {
+				"note": "尾部分钟里各序列的数据覆盖率。SGM 采集缺口如实剔除，不补点。",
+				"tailMinutes": 4,
+				"withPageMetric": 4,
+				"withFullApi": 4,
+				"completeApiMinutes": 4,
+				"noApiMinutes": 0,
+				"lcpMinuteCoveragePct": 1.5,
+				"boundaryPointsExcluded": 3,
+				"boundaryNote": "SGM end_second 含端点，原数文件多带结束边界分钟（属窗口外），分析时已过滤，原数未动。"
+			},
+			"consistency": {
+				"note": "①+② 只取 jump 页自身的 page_metric，应≈ 同一批尾部分钟的 costAvg 均值（load 事件口径），用于验证分段没有错位；列表页软导航没有可比的 page_metric，不代入硬导航分段，相关成本留在残差。",
+				"sumResourceAndScript": 23221.5,
+				"costAvg": 23261,
+				"driftPct": 0.2,
+				"weightedTailMeanMs": 24999.6,
+				"weightedNote": "按分钟样本量加权的尾部均值，仅作对照；轴用的是每分钟等权的值。"
+			}
+		},
+		{
+			"key": "order",
+			"label": "下单",
+			"url": "https://trip.jd.com/whotel/order",
+			"apiStep": "每分钟按「渠道配置 → 算价 → 校验订单 → 支付方式 → 验价 → [当前用户 / 会员状态 / 性别管控 / 差标 V1 / getApplyConfig / findRankApprove / getWhiteUserIdList / findUserInfoByNew] 取最大 → [findByIdsIsRank / canPay] 取最大」把串行组相加、并行组取最大（api_metric），再对尾部分钟平均；未采集组不计入，接口段是下限",
+			"invalid": true,
+			"skipped": "减法口径不成立：①+②+③ 已超过尾部均值 LCP，残差 -1572ms",
+			"meta": {
+				"scope": "下单 https://trip.jd.com/whotel/order（硬加载；仅作参考，不参与中间页主图）",
+				"range": "2026-11-15 ~ 2026-11-15 (UTC+8)",
+				"caliberName": "尾部均值口径",
+				"caliber": "样本单位 = 分钟桶。TP95 阈值 = SGM 样本级 LCP TP95（vitals_metric/summary，对外汇报口径）；取 LCP≥阈值的尾部分钟求均值 = 轴总长；对同一批尾部分钟逐段求均值得各段；末段为残差。每分钟等权（不按样本量加权）。SGM 没有「超过阈值的样本均值」聚合，尾部均值只能按分钟桶自算。",
+				"caliberDoc": "docs/hotel-first-screen-caliber.md",
+				"builtBy": "scripts/build-hotel-first-screen.cjs",
+				"builtAt": "2026-11-16",
+				"warnings": [
+					"残差段 ④ 为负 (-1572.3ms)：前三段之和已超过尾部均值 LCP，说明尾部分钟里接口与资源加载重叠严重，减法口径不成立。页面照常出条，但只画前三段实测并标注残差为负，不得按 0 处理。",
+					"接口链未采集：成本中心初始化（组合接口（getCompareData/getCostCenter/getFeeType）无单一耗时）。该组不计入，接口段是下限。",
+					"28/28 个尾部分钟存在必选组无数据，接口段偏小。"
+				]
+			},
+			"headline": {
+				"caliberLabel": "尾部均值口径",
+				"tp95ThresholdMs": 1051.3,
+				"tailMeanMs": 1464,
+				"totalMs": 1464,
+				"tailMinutes": 28,
+				"lcpMinutes": 63,
+				"expectedMinutes": 1440,
+				"tailPageSamples": 63
+			},
+			"segments": [
+				{
+					"label": "请求资源耗时",
+					"ms": 845.9,
+					"pct": 57.8,
+					"color": "#6597d3",
+					"detail": "page_metric 尾部分钟均值：DNS+TCP+TTFB+传输+静态资源（n=28 分钟）"
+				},
+				{
+					"label": "代码执行&准备参数",
+					"ms": 449.8,
+					"pct": 30.7,
+					"color": "#b48e2c",
+					"detail": "page_metric domTime 尾部分钟均值（HTML 解析 + 入口 JS 执行 / 初始化 / 组装参数，n=28 分钟）"
+				},
+				{
+					"label": "接口耗时",
+					"ms": 1740.6,
+					"pct": 118.9,
+					"color": "#ad563d",
+					"detail": "逐分钟按串行组相加、并行组取最大，再对尾部分钟求均值（n=28 分钟）"
+				},
+				{
+					"label": "逻辑处理&渲染耗时",
+					"ms": -1572.3,
+					"pct": -107.4,
+					"color": "#3f6eac",
+					"detail": "残差 = 尾部均值 LCP 1464ms − 前三段；jump 的 ①② 只算硬加载，接口段补到列表运行期请求。这里包含 SPA replace 后的 route chunk、高德定位 / 逆地理 / 坐标转换、卡片图片加载与绘制、列表渲染，以及「应用级分钟均值 vs 尾部单次」的口径差"
+				}
+			],
+			"apis": [
+				{
+					"label": "渠道配置",
+					"path": "csc/basics/channelConfig/getByChannelId",
+					"role": "串行第 1 组",
+					"avgMs": 0,
+					"calls": 0
+				},
+				{
+					"label": "算价",
+					"path": "mallHotelOrderWeb/calculateAmount",
+					"role": "串行第 3 组",
+					"avgMs": 338,
+					"calls": 215
+				},
+				{
+					"label": "校验订单",
+					"path": "mallHotelOrderWeb/checkOrderInfo",
+					"role": "串行第 4 组",
+					"avgMs": 249,
+					"calls": 88
+				},
+				{
+					"label": "支付方式",
+					"path": "mallHotelOrderWeb/getPayTypeList",
+					"role": "串行第 5 组",
+					"avgMs": 213,
+					"calls": 60
+				},
+				{
+					"label": "验价",
+					"path": "mallHotelOrderWeb/validateOrder",
+					"role": "串行第 6 组",
+					"avgMs": 616,
+					"calls": 62
+				},
+				{
+					"label": "当前用户",
+					"path": "csc/basics/user/getCurrentUser",
+					"role": "串行第 7 组（并行 ×8，在 0/28 个尾部分钟里是该组最慢）",
+					"avgMs": 157,
+					"calls": 102
+				},
+				{
+					"label": "会员状态",
+					"path": "hotel/basics/platformAccountApply/status",
+					"role": "串行第 7 组（并行 ×8，在 0/28 个尾部分钟里是该组最慢）",
+					"avgMs": 160,
+					"calls": 61
+				},
+				{
+					"label": "性别管控",
+					"path": "csc/companyConfig/getHotelSexControlConfig",
+					"role": "串行第 7 组（并行 ×8，在 1/28 个尾部分钟里是该组最慢）",
+					"avgMs": 159,
+					"calls": 62
+				},
+				{
+					"label": "差标 V1",
+					"path": "csc/criteria/hotel/listByCityCodeWithScene",
+					"role": "串行第 7 组（并行 ×8，在 23/28 个尾部分钟里是该组最慢）",
+					"avgMs": 261,
+					"calls": 63
+				},
+				{
+					"label": "getApplyConfig",
+					"path": "csc/companyConfig/getApplyConfig",
+					"role": "串行第 7 组（并行 ×8，在 1/28 个尾部分钟里是该组最慢）",
+					"avgMs": 142,
+					"calls": 135
+				},
+				{
+					"label": "findRankApprove",
+					"path": "csc/basics/rank/findRankApprove",
+					"role": "串行第 7 组（并行 ×8，在 3/28 个尾部分钟里是该组最慢）",
+					"avgMs": 180,
+					"calls": 114
+				},
+				{
+					"label": "getWhiteUserIdList",
+					"path": "csc/companyConfig/getWhiteUserIdList",
+					"role": "串行第 7 组（并行 ×8，在 0/28 个尾部分钟里是该组最慢）",
+					"avgMs": 167,
+					"calls": 62
+				},
+				{
+					"label": "findUserInfoByNew",
+					"path": "csc/standard/secretaryRule/findUserInfoByNew",
+					"role": "串行第 7 组（并行 ×8，在 0/28 个尾部分钟里是该组最慢）",
+					"avgMs": 162,
+					"calls": 63
+				},
+				{
+					"label": "findByIdsIsRank",
+					"path": "csc/basics/user/findByIdsIsRank",
+					"role": "串行第 8 组（并行 ×2，在 21/28 个尾部分钟里是该组最慢）",
+					"avgMs": 161,
+					"calls": 92
+				},
+				{
+					"label": "canPay",
+					"path": "csc/basics/company/new/canPay",
+					"role": "串行第 8 组（并行 ×2，在 7/28 个尾部分钟里是该组最慢）",
+					"avgMs": 148,
+					"calls": 116
+				}
+			],
+			"missingNodes": [
+				{
+					"label": "成本中心初始化",
+					"reason": "组合接口（getCompareData/getCostCenter/getFeeType）无单一耗时"
+				}
+			],
+			"representativeMinute": {
+				"minute": "2026-11-15T01:58:00.000Z",
+				"minuteLocal": "2026-11-15 09:58 (UTC+8)",
+				"lcpMs": 1445,
+				"pageSamples": 1,
+				"resourceMs": 833,
+				"scriptMs": 430,
+				"apiMs": 1510,
+				"apiDetail": "算价 133ms + 支付方式 498ms + 验价 115ms + 性别管控 640ms + findByIdsIsRank 124ms",
+				"renderMs": -1328
+			},
+			"coverage": {
+				"note": "尾部分钟里各序列的数据覆盖率。SGM 采集缺口如实剔除，不补点。",
+				"tailMinutes": 28,
+				"withPageMetric": 28,
+				"withFullApi": 28,
+				"completeApiMinutes": 0,
+				"noApiMinutes": 0,
+				"lcpMinuteCoveragePct": 4.4,
+				"boundaryPointsExcluded": 15,
+				"boundaryNote": "SGM end_second 含端点，原数文件多带结束边界分钟（属窗口外），分析时已过滤，原数未动。"
+			},
+			"consistency": {
+				"note": "①+② 只取 jump 页自身的 page_metric，应≈ 同一批尾部分钟的 costAvg 均值（load 事件口径），用于验证分段没有错位；列表页软导航没有可比的 page_metric，不代入硬导航分段，相关成本留在残差。",
+				"sumResourceAndScript": 1295.7,
+				"costAvg": 1312.9,
+				"driftPct": 1.3,
+				"weightedTailMeanMs": 1448.4,
+				"weightedNote": "按分钟样本量加权的尾部均值，仅作对照；轴用的是每分钟等权的值。"
+			}
+		}
+	]
+}

@@ -1,0 +1,1 @@
+export { default as component } from "../../../../node_modules/.pnpm/@sveltejs+kit@2.70.3_@opentelemetry+api@1.10.0_@sveltejs+vite-plugin-svelte@3.1.2_svelte@4.2._fydjlykvogafyobioj5svkjm2u/node_modules/@sveltejs/kit/src/runtime/components/svelte-4/error.svelte";

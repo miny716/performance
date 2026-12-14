@@ -1,0 +1,183 @@
+{
+  "meta": {
+    "api": "/api/sgm.console.web/api_metric",
+    "app": "BTripHotel",
+    "params": {
+      "app": "BTripHotel",
+      "duration": "3600",
+      "server_path_like": "csc/common/getInitInfo",
+      "start_second": "1793203200",
+      "end_second": "1793462400"
+    },
+    "fetchedAt": "2026-10-30T05:30:14.864Z",
+    "fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+    "note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+  },
+  "data": [
+    {
+      "fail": 1,
+      "total": 49,
+      "avg": 157,
+      "tp90": 0,
+      "failRate": 2.0408,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793325600000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 49,
+      "avg": 235,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793329200000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 27,
+      "avg": 186,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793332800000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 17,
+      "avg": 262,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793286000000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 15,
+      "avg": 309,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793282400000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 4,
+      "avg": 119,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793293200000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 2,
+      "avg": 80,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793289600000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 0,
+      "avg": 0,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793296800000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 0,
+      "avg": 0,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793300400000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 0,
+      "avg": 0,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793304000000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 0,
+      "avg": 0,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793307600000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 0,
+      "avg": 0,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793311200000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 0,
+      "avg": 0,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793314800000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 0,
+      "avg": 0,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793318400000,
+      "bizFailRate": 0
+    },
+    {
+      "fail": 0,
+      "total": 0,
+      "avg": 0,
+      "tp90": 0,
+      "failRate": 0,
+      "bizFail": 0,
+      "tp99": 0,
+      "time": 1793322000000,
+      "bizFailRate": 0
+    }
+  ]
+}

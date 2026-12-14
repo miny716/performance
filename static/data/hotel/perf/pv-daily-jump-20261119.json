@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "api": "/api/sgm.console.web/page_metric",
+    "app": "BTripHotel",
+    "params": {
+      "app": "BTripHotel",
+      "duration": "86400",
+      "url": "https://trip.jd.com/whotel/jump",
+      "start_second": "1795017600",
+      "end_second": "1795104000"
+    },
+    "fetchedAt": "2026-11-20T02:06:03.484Z",
+    "fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+    "note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+  },
+  "data": [
+    {
+      "domTimeAvg": 566,
+      "total": 3483,
+      "connectTimeAvg": 14,
+      "firstByteTimeAvg": 149,
+      "resTimeAvg": 533,
+      "costAvg": 1269,
+      "fptTimeAvg": 408,
+      "readyTimeAvg": 728,
+      "dnsTimeAvg": 5,
+      "time": 1795017600000,
+      "transTimeAvg": 12,
+      "ttfbTimeAvg": 94
+    },
+    {
+      "domTimeAvg": 474,
+      "total": 270,
+      "connectTimeAvg": 15,
+      "firstByteTimeAvg": 145,
+      "resTimeAvg": 466,
+      "costAvg": 1114,
+      "fptTimeAvg": 394,
+      "readyTimeAvg": 640,
+      "dnsTimeAvg": 6,
+      "time": 1795104000000,
+      "transTimeAvg": 19,
+      "ttfbTimeAvg": 90
+    }
+  ]
+}

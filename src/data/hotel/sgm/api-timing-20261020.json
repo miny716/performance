@@ -1,0 +1,727 @@
+{
+  "app": "BTripHotel",
+  "date": "20261020",
+  "caliber": "全天 10 分钟桶 tp99 的 P99（duration=60 全天查，单接口用 server_path_like 过滤）",
+  "interfaces": [
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/mallHotelOrderWeb/bookingOrder",
+      "avg": 2634,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 1655,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/hotel/search",
+      "avg": 1814,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 18909,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/mallHotelOrderWeb/cancelOrder",
+      "avg": 1609,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 132,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/mallHotelOrderWeb/validateOrder",
+      "avg": 1055,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 2899,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/hotel/hotelRatePlans",
+      "avg": 929,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 9104,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/user/findSecretaryByDepartmentIdV2",
+      "avg": 828,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 3,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/department/findDeptWithUserCountByPage",
+      "avg": 583,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 5,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/mallHotelOrderWeb/advanceLeaveHotel",
+      "avg": 555,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 13,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/mallHotelOrderWeb/calculateAmount",
+      "avg": 520,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 10158,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/user/getAllCategoryUserCount",
+      "avg": 503,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 239,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/mallHotelOrderWeb/calcLeaveRefund",
+      "avg": 494,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 26,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/applicationForm/findByTravelTypeAndUserId",
+      "avg": 484,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 3714,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/jwt",
+      "avg": 468,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 17162,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/mallHotelOrderWeb/detail",
+      "avg": 436,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 2466,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/topContacts/listV2",
+      "avg": 384,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 13,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/hotel/keyWordSearch",
+      "avg": 372,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 4563,
+      "buckets": 0
+    },
+    {
+      "path": "o4.amap.com/style/2.0.2.45/v1/pbf/1_0_s_migrate",
+      "avg": 345,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 60,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/hotel/bim/getHotSearchKey",
+      "avg": 331,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 2258,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/user/updateUserNew",
+      "avg": 320,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 1,
+      "buckets": 0
+    },
+    {
+      "path": "jsapi.amap.com/web/init",
+      "avg": 313,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 112,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/mallHotelOrderWeb/urgeDealOrder",
+      "avg": 306,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 17,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/criteria/hotel/listByCityCodeWithScene",
+      "avg": 305,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 2858,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/user/selectOutsiderListV2",
+      "avg": 293,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 5,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/user/listSecretaryV2",
+      "avg": 291,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 243,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/hotel/images",
+      "avg": 285,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 3916,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/criteria/hotel/listByCityCodeWithSceneCascading",
+      "avg": 278,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 3906,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/mallHotelOrderWeb/checkOrderInfo",
+      "avg": 271,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 6460,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/hotel/filter/list",
+      "avg": 270,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 7712,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/applyForm/getCompareData",
+      "avg": 262,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 773,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/user/sendVerificationCode",
+      "avg": 260,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 2,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/travelInfo/getTravelUserInfo",
+      "avg": 256,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 597,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/company/findProducts",
+      "avg": 256,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 74,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/identity/batchSaveIdentity",
+      "avg": 254,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 2,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/mallHotelOrderWeb/getPayTypeList",
+      "avg": 247,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 2893,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/user/updateUserForApp",
+      "avg": 247,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 2,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/hotel/basics/service/fee/getServiceFeeList",
+      "avg": 244,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 3134,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/user/getCurrentUser",
+      "avg": 243,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 9400,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/department/findByUserIds",
+      "avg": 241,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 3154,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/hotel/detail",
+      "avg": 240,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 8759,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/orderfeetype/getFeeType",
+      "avg": 239,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 3156,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/mallHotelOrderWeb/unPayOrderCount",
+      "avg": 235,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 3154,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/baseCalendar/findPeriod",
+      "avg": 235,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 435,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/companyConfig/getWhiteUserIdList",
+      "avg": 234,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 6584,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/standard/misdeeds/listAll",
+      "avg": 228,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 284,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basic/getJsAuthorization",
+      "avg": 223,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 234,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/user/findByIds",
+      "avg": 220,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 16,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/hotel/basics/platformAccountApply/status",
+      "avg": 217,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 2856,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/order/trade/controlSetting",
+      "avg": 214,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 8140,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/company/findCompanyById",
+      "avg": 213,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 12179,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/companyConfig/getHotelSexControlConfig",
+      "avg": 212,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 2856,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/hotel/basics/userCollection/update",
+      "avg": 212,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 14,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/companyConfig/getApplyConfig",
+      "avg": 209,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 9680,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/company/getHotelRateDisplayRule",
+      "avg": 209,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 8666,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/rank/findRankApprove",
+      "avg": 209,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 6579,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/businessConfig/getGeneralConfig",
+      "avg": 206,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 8667,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/standard/secretaryRule/findUserInfoByNew",
+      "avg": 206,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 6819,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/applicationForm/getCombinationCostCenter",
+      "avg": 205,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 3302,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/user/findCurrentUser",
+      "avg": 204,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 3795,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/company/getBusinessMallBanner",
+      "avg": 204,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 3793,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/saveBizDataInfo",
+      "avg": 201,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 16991,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/rank/findByPk",
+      "avg": 200,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 238,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/businessConfig/getCriteriaServiceFeeConfig",
+      "avg": 199,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 6664,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/applicationForm/getLinkUrlV2",
+      "avg": 196,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 3297,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/pay/activity/can/useActivity",
+      "avg": 195,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 29324,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/companyConfig/getApplyChargeRelation",
+      "avg": 195,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 239,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/channelConfig/getByChannelId",
+      "avg": 195,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 73,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/businessConfig/selectBusinessConfigList",
+      "avg": 191,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 2645,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/hotel/basics/platformAccountApply/get",
+      "avg": 190,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 16181,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/identity/getCertificateByUserIds",
+      "avg": 188,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 2971,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/hotel/bim/findLandmarkByCategory",
+      "avg": 187,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 8751,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/outsider/getOutsideTravellerRule",
+      "avg": 186,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 19977,
+      "buckets": 0
+    },
+    {
+      "path": "uranus.jd.com/log/m/v3",
+      "avg": 183,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 9859,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/applicationForm/getCostCenter",
+      "avg": 183,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 2629,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/hotel/bim/locationCategory",
+      "avg": 182,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 8727,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/common/server/time",
+      "avg": 181,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 3821,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/mallHotelOrderWeb/getVpUserIds",
+      "avg": 181,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 3092,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/hotel/geo/search",
+      "avg": 181,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 17,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/mallHotelOrderWeb/getCancelReason",
+      "avg": 180,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 149,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/user/getPrivateAgreement",
+      "avg": 178,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 252,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/hotel/geo/hotCityList",
+      "avg": 176,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 14,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/company/new/canPay",
+      "avg": 175,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 6787,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-hotel-web/mallHotelOrderWeb/fuzzySearch",
+      "avg": 175,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 102,
+      "buckets": 0
+    },
+    {
+      "path": "miao.baidu.com/abdr",
+      "avg": 167,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 6040,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/basics/user/findByIdsIsRank",
+      "avg": 163,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 5552,
+      "buckets": 0
+    },
+    {
+      "path": "api.m.jd.com/api",
+      "avg": 130,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 3871,
+      "buckets": 0
+    },
+    {
+      "path": "tmc-flow-director.jd.com/mall-web/csc/queryUserAccountByCpin",
+      "avg": 124,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 2,
+      "buckets": 0
+    },
+    {
+      "path": "aegis.qq.com/collect",
+      "avg": 113,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 169,
+      "buckets": 0
+    },
+    {
+      "path": "uranus.jd.com/log/m",
+      "avg": 108,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 605126,
+      "buckets": 0
+    },
+    {
+      "path": "trip.jd.com/wmstaff/",
+      "avg": 102,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 4040,
+      "buckets": 0
+    },
+    {
+      "path": "jsapi.amap.com/web_map/get_tile",
+      "avg": 98,
+      "tp90": 0,
+      "tp99": 0,
+      "total": 121,
+      "buckets": 0
+    }
+  ]
+}

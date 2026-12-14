@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "api": "/api/sgm.console.web/vitals_metric",
+    "app": "BTripHotel",
+    "params": {
+      "app": "BTripHotel",
+      "duration": "86400",
+      "url": "https://trip.jd.com/whotel/jump",
+      "start_second": "1795017600",
+      "end_second": "1795104000"
+    },
+    "fetchedAt": "2026-11-20T02:06:02.047Z",
+    "fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+    "note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+  },
+  "data": [
+    {
+      "fid": 20.97,
+      "lcpExcellentRate": "32.96%",
+      "clsTP": {
+        "TP50": 0.19366178097121342,
+        "TP90": 0.26479988741730537,
+        "TP75": 0.2433731683194541,
+        "TP95": 0.26479988741730537
+      },
+      "clsGoodRate": "59.98%",
+      "fidExcellentRate": "99.57%",
+      "ttfb": 152.61,
+      "fidGoodRate": "0.43%",
+      "ttfbExcellentRate": "98.1%",
+      "score": 85,
+      "ttiGoodRate": "26.57%",
+      "tbtExcellentRate": "100.0%",
+      "fidScore": 100,
+      "lcpGoodRate": "41.88%",
+      "inpExcellentRate": "78.11%",
+      "clsExcellentRate": "27.4%",
+      "ttiExcellentRate": "56.95%",
+      "ttiPoorRate": "16.49%",
+      "cls": 0.18,
+      "fpGoodRate": "15.86%",
+      "fpPoorRate": "2.78%",
+      "tbtScore": 98,
+      "lcpTP": {
+        "TP50": 3603.86574960887,
+        "TP90": 4532.861642781207,
+        "TP75": 4342.8062432305005,
+        "TP95": 4532.861642781207
+      },
+      "clsScore": 68,
+      "tbtGoodRate": "0.0%",
+      "ttfbTP": {
+        "TP50": 150.44904868839134,
+        "TP90": 279.2967523804173,
+        "TP75": 235.6511848367005,
+        "TP95": 279.2967523804173
+      },
+      "ttiTP": {
+        "TP50": 5345.4448426789595,
+        "TP90": 5851.364759232091,
+        "TP75": 5842.883832801574,
+        "TP95": 5851.364759232091
+      },
+      "lcpPoorRate": "25.16%",
+      "inpScore": 79,
+      "fidPoorRate": "0.0%",
+      "tbtPoorRate": "0.0%",
+      "fcpTP": {
+        "TP50": 969.8585948237668,
+        "TP90": 1369.8014150548863,
+        "TP75": 1256.8506093908238,
+        "TP95": 1369.8014150548863
+      },
+      "tbt": 101,
+      "fp": 813.13,
+      "fcpExcellentRate": "93.17%",
+      "fcp": 928.19,
+      "tbtTP": {
+        "TP50": 101,
+        "TP90": 101,
+        "TP75": 101,
+        "TP95": 101
+      },
+      "lcp": 3432.83,
+      "inpTP": {
+        "TP50": 306.82300556586273,
+        "TP90": 548.6931354359925,
+        "TP75": 452.4764378478664,
+        "TP95": 548.6931354359925
+      },
+      "lcpScore": 66,
+      "clsPoorRate": "12.63%",
+      "fcpScore": 100,
+      "ttfbPoorRate": "0.5%",
+      "ttiScore": 80,
+      "tti": 4726.28,
+      "fcpPoorRate": "2.43%",
+      "inp": 282.03,
+      "fpExcellentRate": "81.36%",
+      "inpGoodRate": "18.63%",
+      "logTime": 1795017600000,
+      "fpScore": 95,
+      "fidTP": {
+        "TP50": 22.55505949411168,
+        "TP90": 26.991285514351365,
+        "TP75": 26.161325283689035,
+        "TP95": 26.991285514351365
+      },
+      "fpTP": {
+        "TP50": 842.3100730968196,
+        "TP90": 1132.8840918607316,
+        "TP75": 1064.2629524617332,
+        "TP95": 1132.8840918607316
+      },
+      "ttfbScore": 100,
+      "ttfbGoodRate": "1.4%",
+      "inpPoorRate": "3.27%",
+      "fcpGoodRate": "4.4%"
+    },
+    {
+      "fid": 19.39,
+      "lcpExcellentRate": "32.43%",
+      "clsTP": {
+        "TP50": 0.18322222566022223,
+        "TP90": 0.18654166793240975,
+        "TP75": 0.18577778142770832,
+        "TP95": 0.18654166793240975
+      },
+      "clsGoodRate": "68.75%",
+      "fidExcellentRate": "100.0%",
+      "ttfb": 149.91,
+      "fidGoodRate": "0.0%",
+      "ttfbExcellentRate": "98.47%",
+      "score": 86,
+      "ttiGoodRate": "20.37%",
+      "tbtExcellentRate": "0.0%",
+      "fidScore": 100,
+      "lcpGoodRate": "41.7%",
+      "inpExcellentRate": "76.57%",
+      "clsExcellentRate": "22.22%",
+      "ttiExcellentRate": "66.67%",
+      "ttiPoorRate": "12.96%",
+      "cls": 0.17,
+      "fpGoodRate": "25.69%",
+      "fpPoorRate": "0.0%",
+      "tbtScore": 89,
+      "lcpTP": {
+        "TP50": 3596.5521782244787,
+        "TP90": 3763.657993861544,
+        "TP75": 3763.657993861544,
+        "TP95": 3763.657993861544
+      },
+      "clsScore": 71,
+      "tbtGoodRate": "100.0%",
+      "ttfbTP": {
+        "TP50": 179.04160305925075,
+        "TP90": 201.6339702169225,
+        "TP75": 201.6339702169225,
+        "TP95": 201.63397021692253
+      },
+      "ttiTP": {
+        "TP50": 4425.970336913889,
+        "TP90": 4425.970336913889,
+        "TP75": 4425.970336913889,
+        "TP95": 4425.970336913889
+      },
+      "lcpPoorRate": "25.87%",
+      "inpScore": 64,
+      "fidPoorRate": "0.0%",
+      "tbtPoorRate": "0.0%",
+      "fcpTP": {
+        "TP50": 918.424264571236,
+        "TP90": 953.9025791392507,
+        "TP75": 953.9025791392507,
+        "TP95": 953.9025791392507
+      },
+      "tbt": 214,
+      "fp": 763.93,
+      "fcpExcellentRate": "95.96%",
+      "fcp": 838.19,
+      "tbtTP": {
+        "TP50": 214,
+        "TP90": 214,
+        "TP75": 214,
+        "TP95": 214
+      },
+      "lcp": 3380.18,
+      "inpTP": {
+        "TP50": 455.23012552301253,
+        "TP90": 458.9121338912134,
+        "TP75": 458.744769874477,
+        "TP95": 458.9121338912134
+      },
+      "lcpScore": 68,
+      "clsPoorRate": "9.03%",
+      "fcpScore": 100,
+      "ttfbPoorRate": "0.0%",
+      "ttiScore": 86,
+      "tti": 4232.6,
+      "fcpPoorRate": "1.1%",
+      "inp": 383.9,
+      "fpExcellentRate": "74.31%",
+      "inpGoodRate": "19.25%",
+      "logTime": 1795104000000,
+      "fpScore": 96,
+      "fidTP": {
+        "TP50": 20.80619856148595,
+        "TP90": 21.51818198211818,
+        "TP75": 21.51818198211818,
+        "TP95": 21.51818198211818
+      },
+      "fpTP": {
+        "TP50": 807.3777766757089,
+        "TP90": 850.5173572964035,
+        "TP75": 850.5173572964035,
+        "TP95": 850.5173572964035
+      },
+      "ttfbScore": 100,
+      "ttfbGoodRate": "1.53%",
+      "inpPoorRate": "4.18%",
+      "fcpGoodRate": "2.94%"
+    }
+  ]
+}

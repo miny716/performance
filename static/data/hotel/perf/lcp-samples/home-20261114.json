@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "api": "/api/sgm.console.web/vitals_metric/summary",
+    "app": "BTripHotel",
+    "params": {
+      "app": "BTripHotel",
+      "url": "https://trip.jd.com/whotel",
+      "start_second": "1794585600",
+      "end_second": "1794672000"
+    },
+    "fetchedAt": "2026-11-15T10:06:29.172Z",
+    "fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+    "note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+  },
+  "data": {
+    "fid": 1.35,
+    "ttiTotal": 3,
+    "inpScore": 100,
+    "fcpTotal": 4,
+    "clsTP": {
+      "TP50": 0.176199996471454,
+      "TP90": 0.176199996471454,
+      "TP75": 0.176199996471454,
+      "TP95": 0.176199996471454
+    },
+    "fcpTP": {
+      "TP50": 366,
+      "TP90": 366,
+      "TP75": 366,
+      "TP95": 366
+    },
+    "tbt": 62,
+    "ttfb": 72.17,
+    "fp": 195,
+    "lcpTotal": 5,
+    "score": 95,
+    "fcp": 366,
+    "tbtTP": {
+      "TP50": 62,
+      "TP90": 62,
+      "TP75": 62,
+      "TP95": 62
+    },
+    "lcp": 994.4,
+    "fidScore": 100,
+    "inpTP": {
+      "TP50": 48,
+      "TP90": 48,
+      "TP75": 48,
+      "TP95": 48
+    },
+    "fidTotal": 4,
+    "lcpScore": 100,
+    "fcpScore": 100,
+    "ttiScore": 99,
+    "inpTotal": 3,
+    "tti": 2052.77,
+    "inp": 48,
+    "cls": 0.18,
+    "tbtTotal": 1,
+    "tbtScore": 100,
+    "fpScore": 100,
+    "fidTP": {
+      "TP50": 1.35000000894025,
+      "TP90": 1.35000000894025,
+      "TP75": 1.35000000894025,
+      "TP95": 1.35000000894025
+    },
+    "fpTotal": 4,
+    "lcpTP": {
+      "TP50": 994.4,
+      "TP90": 994.4,
+      "TP75": 994.4,
+      "TP95": 994.4
+    },
+    "fpTP": {
+      "TP50": 195,
+      "TP90": 195,
+      "TP75": 195,
+      "TP95": 195
+    },
+    "ttfbScore": 100,
+    "clsScore": 68,
+    "clsTotal": 5,
+    "ttfbTP": {
+      "TP50": 72.17499923705,
+      "TP90": 72.17499923705,
+      "TP75": 72.17499923705,
+      "TP95": 72.17499923705
+    },
+    "ttfbTotal": 4,
+    "ttiTP": {
+      "TP50": 2425.0999959309665,
+      "TP90": 2425.0999959309665,
+      "TP75": 2425.0999959309665,
+      "TP95": 2425.0999959309665
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+	"/": [
+		"src/routes/+page.ts",
+		"src/routes/+layout.ts",
+		"src/routes/+layout.ts"
+	],
+	"/hotel-perf": [
+		"src/routes/+layout.ts"
+	],
+	"/hotel": [
+		"src/routes/+layout.ts"
+	]
+}

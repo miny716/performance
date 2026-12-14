@@ -1,0 +1,41 @@
+{
+  "name": "tmc-perf",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync-data": "node scripts/sync-data.cjs",
+    "fetch-hotel-first-screen": "node scripts/fetch-hotel-first-screen-minute.cjs",
+    "build-hotel-first-screen": "node scripts/build-hotel-first-screen.cjs",
+    "fetch-hotel-lcp-samples": "node scripts/fetch-hotel-lcp-samples.cjs",
+    "build-hotel-jump-post-html": "node scripts/build-hotel-jump-post-html.cjs",
+    "build-hotel-search-sgm-tp90-tp99": "node scripts/build-hotel-search-sgm-tp90-tp99.cjs",
+    "build-hotel-lcp-samples": "node scripts/build-hotel-lcp-samples.cjs",
+    "dev": "node scripts/sync-data.cjs && vite dev",
+    "build": "node scripts/build.cjs",
+    "preview": "vite preview",
+    "check": "svelte-kit sync && node --max-old-space-size=8192 ./node_modules/svelte-check/bin/svelte-check --tsconfig ./tsconfig.json"
+  },
+  "devDependencies": {
+    "@jd/sgm-web": "^4.3.0",
+    "@sveltejs/adapter-static": "^3.0.5",
+    "@sveltejs/kit": "^2.5.27",
+    "@sveltejs/vite-plugin-svelte": "^3.1.2",
+    "svelte": "^4.2.19",
+    "svelte-check": "^3.8.6",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.8"
+  },
+  "dependencies": {
+    "echarts": "^5.5.1",
+    "xlsx": "^0.18.5"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "@parcel/watcher",
+      "esbuild",
+      "svelte-preprocess"
+    ]
+  },
+  "packageManager": "pnpm@9.15.0+sha512.76e2379760a4328ec4415815bcd6628dee727af3779aaa4c914e3944156c4299921a89f976381ee107d41f12cfa4b66681ca9c718f0668fa0831ed4c6d8ba56c"
+}

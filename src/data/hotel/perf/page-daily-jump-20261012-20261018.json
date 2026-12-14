@@ -1,0 +1,130 @@
+{
+  "meta": {
+    "api": "/api/sgm.console.web/page_metric",
+    "app": "BTripHotel",
+    "params": {
+      "app": "BTripHotel",
+      "duration": "86400",
+      "url": "https://trip.jd.com/whotel/jump",
+      "start_second": "1791734400",
+      "end_second": "1792339200"
+    },
+    "fetchedAt": "2026-10-30T02:04:26.017Z",
+    "fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+    "note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+  },
+  "data": [
+    {
+      "domTimeAvg": 390,
+      "total": 4457,
+      "connectTimeAvg": 14,
+      "firstByteTimeAvg": 138,
+      "resTimeAvg": 304,
+      "costAvg": 851,
+      "fptTimeAvg": 347,
+      "readyTimeAvg": 540,
+      "dnsTimeAvg": 7,
+      "time": 1791820800000,
+      "transTimeAvg": 10,
+      "ttfbTimeAvg": 97
+    },
+    {
+      "domTimeAvg": 378,
+      "total": 4266,
+      "connectTimeAvg": 12,
+      "firstByteTimeAvg": 131,
+      "resTimeAvg": 286,
+      "costAvg": 812,
+      "fptTimeAvg": 330,
+      "readyTimeAvg": 519,
+      "dnsTimeAvg": 5,
+      "time": 1792339200000,
+      "transTimeAvg": 9,
+      "ttfbTimeAvg": 93
+    },
+    {
+      "domTimeAvg": 399,
+      "total": 4264,
+      "connectTimeAvg": 11,
+      "firstByteTimeAvg": 142,
+      "resTimeAvg": 294,
+      "costAvg": 851,
+      "fptTimeAvg": 355,
+      "readyTimeAvg": 550,
+      "dnsTimeAvg": 5,
+      "time": 1791907200000,
+      "transTimeAvg": 8,
+      "ttfbTimeAvg": 96
+    },
+    {
+      "domTimeAvg": 376,
+      "total": 3783,
+      "connectTimeAvg": 11,
+      "firstByteTimeAvg": 130,
+      "resTimeAvg": 316,
+      "costAvg": 840,
+      "fptTimeAvg": 332,
+      "readyTimeAvg": 518,
+      "dnsTimeAvg": 5,
+      "time": 1791734400000,
+      "transTimeAvg": 11,
+      "ttfbTimeAvg": 93
+    },
+    {
+      "domTimeAvg": 386,
+      "total": 3576,
+      "connectTimeAvg": 11,
+      "firstByteTimeAvg": 128,
+      "resTimeAvg": 325,
+      "costAvg": 863,
+      "fptTimeAvg": 322,
+      "readyTimeAvg": 531,
+      "dnsTimeAvg": 4,
+      "time": 1791993600000,
+      "transTimeAvg": 16,
+      "ttfbTimeAvg": 99
+    },
+    {
+      "domTimeAvg": 385,
+      "total": 2054,
+      "connectTimeAvg": 11,
+      "firstByteTimeAvg": 135,
+      "resTimeAvg": 287,
+      "costAvg": 829,
+      "fptTimeAvg": 338,
+      "readyTimeAvg": 535,
+      "dnsTimeAvg": 5,
+      "time": 1792080000000,
+      "transTimeAvg": 13,
+      "ttfbTimeAvg": 91
+    },
+    {
+      "domTimeAvg": 382,
+      "total": 1984,
+      "connectTimeAvg": 12,
+      "firstByteTimeAvg": 125,
+      "resTimeAvg": 266,
+      "costAvg": 803,
+      "fptTimeAvg": 329,
+      "readyTimeAvg": 530,
+      "dnsTimeAvg": 3,
+      "time": 1792252800000,
+      "transTimeAvg": 21,
+      "ttfbTimeAvg": 99
+    },
+    {
+      "domTimeAvg": 398,
+      "total": 1349,
+      "connectTimeAvg": 15,
+      "firstByteTimeAvg": 136,
+      "resTimeAvg": 272,
+      "costAvg": 829,
+      "fptTimeAvg": 344,
+      "readyTimeAvg": 550,
+      "dnsTimeAvg": 4,
+      "time": 1792166400000,
+      "transTimeAvg": 15,
+      "ttfbTimeAvg": 96
+    }
+  ]
+}

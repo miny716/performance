@@ -1,0 +1,5 @@
+/* 全局基础样式，主题色变量在 +layout.svelte 定义 */
+html,
+body {
+	min-height: 100vh;
+}

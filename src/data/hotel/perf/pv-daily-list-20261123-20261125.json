@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "api": "/api/sgm.console.web/page_metric",
+    "app": "BTripHotel",
+    "params": {
+      "app": "BTripHotel",
+      "duration": "86400",
+      "url": "https://trip.jd.com/whotel/list",
+      "start_second": "1795363200",
+      "end_second": "1795622400"
+    },
+    "fetchedAt": "2026-11-26T05:46:29.013Z",
+    "fetchVersion": "sgm-fetch.cjs v2 (raw + verify)",
+    "note": "SGM OpenAPI 原始返回，未做任何聚合 / 分位数计算。聚合口径见 references/sgm-api.md，由使用时模型判断。"
+  },
+  "data": [
+    {
+      "domTimeAvg": 667,
+      "total": 3872,
+      "connectTimeAvg": 64,
+      "firstByteTimeAvg": 476,
+      "resTimeAvg": 2171,
+      "costAvg": 3783,
+      "fptTimeAvg": 350,
+      "readyTimeAvg": 1170,
+      "dnsTimeAvg": 290,
+      "time": 1795536000000,
+      "transTimeAvg": 17,
+      "ttfbTimeAvg": 96
+    },
+    {
+      "domTimeAvg": 467,
+      "total": 3535,
+      "connectTimeAvg": 50,
+      "firstByteTimeAvg": 150,
+      "resTimeAvg": 1541,
+      "costAvg": 2211,
+      "fptTimeAvg": 290,
+      "readyTimeAvg": 663,
+      "dnsTimeAvg": 30,
+      "time": 1795449600000,
+      "transTimeAvg": 43,
+      "ttfbTimeAvg": 88
+    },
+    {
+      "domTimeAvg": 449,
+      "total": 3364,
+      "connectTimeAvg": 75,
+      "firstByteTimeAvg": 451,
+      "resTimeAvg": 322,
+      "costAvg": 1267,
+      "fptTimeAvg": 292,
+      "readyTimeAvg": 940,
+      "dnsTimeAvg": 153,
+      "time": 1795363200000,
+      "transTimeAvg": 39,
+      "ttfbTimeAvg": 115
+    },
+    {
+      "domTimeAvg": 536,
+      "total": 919,
+      "connectTimeAvg": 100,
+      "firstByteTimeAvg": 491,
+      "resTimeAvg": 756,
+      "costAvg": 2333,
+      "fptTimeAvg": 663,
+      "readyTimeAvg": 1574,
+      "dnsTimeAvg": 285,
+      "time": 1795622400000,
+      "transTimeAvg": 544,
+      "ttfbTimeAvg": 601
+    }
+  ]
+}

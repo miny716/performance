@@ -1,0 +1,4586 @@
+{
+	"meta": {
+		"label": "中间页 /whotel/jump · LCP PV/UV",
+		"url": "https://trip.jd.com/whotel/jump",
+		"window": "2026-11-16 00:00 ~ 2026-11-20（截至最近完整入库分钟，UTC+8）",
+		"actualOriginRange": "2026-11-16 00:00:32 ~ 2026-11-20 18:38:44（UTC+8）",
+		"source": "SGM log(type=6) 用户性能指标日志（逐条 LCP 原数）",
+		"rows": 167380,
+		"samples": 14660,
+		"duplicates": 1,
+		"skipped": 152719,
+		"binMs": 500,
+		"pv": 14660,
+		"uv": 4170,
+		"deviceUv": 4256,
+		"mean": 3482,
+		"p50": 2992,
+		"p95": 7224,
+		"min": 156,
+		"max": 42697,
+		"dedupe": "按 uniqueId 去重，同一 uniqueId 只保留首条",
+		"uvDefinition": "桶内 userId 去重；userId 为空时回退 deviceId。跨桶 UV 会重复计数。",
+		"privacy": "输出只含聚合桶；userId/deviceId/ip/session/token 不落盘。",
+		"verifiedWindows": 22,
+		"generatedBy": "scripts/fetch-hotel-jump-lcp-pv-uv-log.cjs"
+	},
+	"buckets": [
+		{
+			"from": 0,
+			"to": 500,
+			"label": "0–0.5s",
+			"pv": 51,
+			"pvShare": 0.3,
+			"uv": 48,
+			"uvShare": 1.2,
+			"deviceUv": 48
+		},
+		{
+			"from": 500,
+			"to": 1000,
+			"label": "0.5–1s",
+			"pv": 296,
+			"pvShare": 2,
+			"uv": 239,
+			"uvShare": 5.7,
+			"deviceUv": 246
+		},
+		{
+			"from": 1000,
+			"to": 1500,
+			"label": "1–1.5s",
+			"pv": 542,
+			"pvShare": 3.7,
+			"uv": 418,
+			"uvShare": 10,
+			"deviceUv": 425
+		},
+		{
+			"from": 1500,
+			"to": 2000,
+			"label": "1.5–2s",
+			"pv": 1423,
+			"pvShare": 9.7,
+			"uv": 867,
+			"uvShare": 20.8,
+			"deviceUv": 873
+		},
+		{
+			"from": 2000,
+			"to": 2500,
+			"label": "2–2.5s",
+			"pv": 2455,
+			"pvShare": 16.7,
+			"uv": 1413,
+			"uvShare": 33.9,
+			"deviceUv": 1421
+		},
+		{
+			"from": 2500,
+			"to": 3000,
+			"label": "2.5–3s",
+			"pv": 2591,
+			"pvShare": 17.7,
+			"uv": 1605,
+			"uvShare": 38.5,
+			"deviceUv": 1617
+		},
+		{
+			"from": 3000,
+			"to": 3500,
+			"label": "3–3.5s",
+			"pv": 2055,
+			"pvShare": 14,
+			"uv": 1373,
+			"uvShare": 32.9,
+			"deviceUv": 1381
+		},
+		{
+			"from": 3500,
+			"to": 4000,
+			"label": "3.5–4s",
+			"pv": 1402,
+			"pvShare": 9.6,
+			"uv": 1040,
+			"uvShare": 24.9,
+			"deviceUv": 1043
+		},
+		{
+			"from": 4000,
+			"to": 4500,
+			"label": "4–4.5s",
+			"pv": 877,
+			"pvShare": 6,
+			"uv": 678,
+			"uvShare": 16.3,
+			"deviceUv": 676
+		},
+		{
+			"from": 4500,
+			"to": 5000,
+			"label": "4.5–5s",
+			"pv": 640,
+			"pvShare": 4.4,
+			"uv": 548,
+			"uvShare": 13.1,
+			"deviceUv": 548
+		},
+		{
+			"from": 5000,
+			"to": 5500,
+			"label": "5–5.5s",
+			"pv": 485,
+			"pvShare": 3.3,
+			"uv": 431,
+			"uvShare": 10.3,
+			"deviceUv": 431
+		},
+		{
+			"from": 5500,
+			"to": 6000,
+			"label": "5.5–6s",
+			"pv": 392,
+			"pvShare": 2.7,
+			"uv": 359,
+			"uvShare": 8.6,
+			"deviceUv": 359
+		},
+		{
+			"from": 6000,
+			"to": 6500,
+			"label": "6–6.5s",
+			"pv": 322,
+			"pvShare": 2.2,
+			"uv": 296,
+			"uvShare": 7.1,
+			"deviceUv": 301
+		},
+		{
+			"from": 6500,
+			"to": 7000,
+			"label": "6.5–7s",
+			"pv": 290,
+			"pvShare": 2,
+			"uv": 256,
+			"uvShare": 6.1,
+			"deviceUv": 259
+		},
+		{
+			"from": 7000,
+			"to": 7500,
+			"label": "7–7.5s",
+			"pv": 237,
+			"pvShare": 1.6,
+			"uv": 222,
+			"uvShare": 5.3,
+			"deviceUv": 222
+		},
+		{
+			"from": 7500,
+			"to": 8000,
+			"label": "7.5–8s",
+			"pv": 178,
+			"pvShare": 1.2,
+			"uv": 164,
+			"uvShare": 3.9,
+			"deviceUv": 164
+		},
+		{
+			"from": 8000,
+			"to": 8500,
+			"label": "8–8.5s",
+			"pv": 130,
+			"pvShare": 0.9,
+			"uv": 125,
+			"uvShare": 3,
+			"deviceUv": 125
+		},
+		{
+			"from": 8500,
+			"to": 9000,
+			"label": "8.5–9s",
+			"pv": 81,
+			"pvShare": 0.6,
+			"uv": 76,
+			"uvShare": 1.8,
+			"deviceUv": 76
+		},
+		{
+			"from": 9000,
+			"to": 9500,
+			"label": "9–9.5s",
+			"pv": 48,
+			"pvShare": 0.3,
+			"uv": 47,
+			"uvShare": 1.1,
+			"deviceUv": 47
+		},
+		{
+			"from": 9500,
+			"to": 10000,
+			"label": "9.5–10s",
+			"pv": 34,
+			"pvShare": 0.2,
+			"uv": 34,
+			"uvShare": 0.8,
+			"deviceUv": 34
+		},
+		{
+			"from": 10000,
+			"to": 10500,
+			"label": "10–10.5s",
+			"pv": 23,
+			"pvShare": 0.2,
+			"uv": 23,
+			"uvShare": 0.6,
+			"deviceUv": 23
+		},
+		{
+			"from": 10500,
+			"to": 11000,
+			"label": "10.5–11s",
+			"pv": 11,
+			"pvShare": 0.1,
+			"uv": 11,
+			"uvShare": 0.3,
+			"deviceUv": 11
+		},
+		{
+			"from": 11000,
+			"to": 11500,
+			"label": "11–11.5s",
+			"pv": 10,
+			"pvShare": 0.1,
+			"uv": 10,
+			"uvShare": 0.2,
+			"deviceUv": 10
+		},
+		{
+			"from": 11500,
+			"to": 12000,
+			"label": "11.5–12s",
+			"pv": 10,
+			"pvShare": 0.1,
+			"uv": 10,
+			"uvShare": 0.2,
+			"deviceUv": 10
+		},
+		{
+			"from": 12000,
+			"to": 12500,
+			"label": "12–12.5s",
+			"pv": 10,
+			"pvShare": 0.1,
+			"uv": 9,
+			"uvShare": 0.2,
+			"deviceUv": 9
+		},
+		{
+			"from": 12500,
+			"to": 13000,
+			"label": "12.5–13s",
+			"pv": 6,
+			"pvShare": 0,
+			"uv": 6,
+			"uvShare": 0.1,
+			"deviceUv": 6
+		},
+		{
+			"from": 13000,
+			"to": 13500,
+			"label": "13–13.5s",
+			"pv": 11,
+			"pvShare": 0.1,
+			"uv": 11,
+			"uvShare": 0.3,
+			"deviceUv": 11
+		},
+		{
+			"from": 13500,
+			"to": 14000,
+			"label": "13.5–14s",
+			"pv": 4,
+			"pvShare": 0,
+			"uv": 4,
+			"uvShare": 0.1,
+			"deviceUv": 4
+		},
+		{
+			"from": 14000,
+			"to": 14500,
+			"label": "14–14.5s",
+			"pv": 10,
+			"pvShare": 0.1,
+			"uv": 9,
+			"uvShare": 0.2,
+			"deviceUv": 9
+		},
+		{
+			"from": 14500,
+			"to": 15000,
+			"label": "14.5–15s",
+			"pv": 4,
+			"pvShare": 0,
+			"uv": 4,
+			"uvShare": 0.1,
+			"deviceUv": 4
+		},
+		{
+			"from": 15000,
+			"to": 15500,
+			"label": "15–15.5s",
+			"pv": 5,
+			"pvShare": 0,
+			"uv": 5,
+			"uvShare": 0.1,
+			"deviceUv": 5
+		},
+		{
+			"from": 15500,
+			"to": 16000,
+			"label": "15.5–16s",
+			"pv": 3,
+			"pvShare": 0,
+			"uv": 3,
+			"uvShare": 0.1,
+			"deviceUv": 3
+		},
+		{
+			"from": 16000,
+			"to": 16500,
+			"label": "16–16.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 16500,
+			"to": 17000,
+			"label": "16.5–17s",
+			"pv": 5,
+			"pvShare": 0,
+			"uv": 5,
+			"uvShare": 0.1,
+			"deviceUv": 5
+		},
+		{
+			"from": 17000,
+			"to": 17500,
+			"label": "17–17.5s",
+			"pv": 1,
+			"pvShare": 0,
+			"uv": 1,
+			"uvShare": 0,
+			"deviceUv": 1
+		},
+		{
+			"from": 17500,
+			"to": 18000,
+			"label": "17.5–18s",
+			"pv": 3,
+			"pvShare": 0,
+			"uv": 3,
+			"uvShare": 0.1,
+			"deviceUv": 3
+		},
+		{
+			"from": 18000,
+			"to": 18500,
+			"label": "18–18.5s",
+			"pv": 2,
+			"pvShare": 0,
+			"uv": 2,
+			"uvShare": 0,
+			"deviceUv": 2
+		},
+		{
+			"from": 18500,
+			"to": 19000,
+			"label": "18.5–19s",
+			"pv": 1,
+			"pvShare": 0,
+			"uv": 1,
+			"uvShare": 0,
+			"deviceUv": 1
+		},
+		{
+			"from": 19000,
+			"to": 19500,
+			"label": "19–19.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 19500,
+			"to": 20000,
+			"label": "19.5–20s",
+			"pv": 1,
+			"pvShare": 0,
+			"uv": 1,
+			"uvShare": 0,
+			"deviceUv": 1
+		},
+		{
+			"from": 20000,
+			"to": 20500,
+			"label": "20–20.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 20500,
+			"to": 21000,
+			"label": "20.5–21s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 21000,
+			"to": 21500,
+			"label": "21–21.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 21500,
+			"to": 22000,
+			"label": "21.5–22s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 22000,
+			"to": 22500,
+			"label": "22–22.5s",
+			"pv": 2,
+			"pvShare": 0,
+			"uv": 2,
+			"uvShare": 0,
+			"deviceUv": 2
+		},
+		{
+			"from": 22500,
+			"to": 23000,
+			"label": "22.5–23s",
+			"pv": 1,
+			"pvShare": 0,
+			"uv": 1,
+			"uvShare": 0,
+			"deviceUv": 1
+		},
+		{
+			"from": 23000,
+			"to": 23500,
+			"label": "23–23.5s",
+			"pv": 1,
+			"pvShare": 0,
+			"uv": 1,
+			"uvShare": 0,
+			"deviceUv": 1
+		},
+		{
+			"from": 23500,
+			"to": 24000,
+			"label": "23.5–24s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 24000,
+			"to": 24500,
+			"label": "24–24.5s",
+			"pv": 1,
+			"pvShare": 0,
+			"uv": 1,
+			"uvShare": 0,
+			"deviceUv": 1
+		},
+		{
+			"from": 24500,
+			"to": 25000,
+			"label": "24.5–25s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 25000,
+			"to": 25500,
+			"label": "25–25.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 25500,
+			"to": 26000,
+			"label": "25.5–26s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 26000,
+			"to": 26500,
+			"label": "26–26.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 26500,
+			"to": 27000,
+			"label": "26.5–27s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 27000,
+			"to": 27500,
+			"label": "27–27.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 27500,
+			"to": 28000,
+			"label": "27.5–28s",
+			"pv": 1,
+			"pvShare": 0,
+			"uv": 1,
+			"uvShare": 0,
+			"deviceUv": 1
+		},
+		{
+			"from": 28000,
+			"to": 28500,
+			"label": "28–28.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 28500,
+			"to": 29000,
+			"label": "28.5–29s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 29000,
+			"to": 29500,
+			"label": "29–29.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 29500,
+			"to": 30000,
+			"label": "29.5–30s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 30000,
+			"to": 30500,
+			"label": "30–30.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 30500,
+			"to": 31000,
+			"label": "30.5–31s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 31000,
+			"to": 31500,
+			"label": "31–31.5s",
+			"pv": 1,
+			"pvShare": 0,
+			"uv": 1,
+			"uvShare": 0,
+			"deviceUv": 1
+		},
+		{
+			"from": 31500,
+			"to": 32000,
+			"label": "31.5–32s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 32000,
+			"to": 32500,
+			"label": "32–32.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 32500,
+			"to": 33000,
+			"label": "32.5–33s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 33000,
+			"to": 33500,
+			"label": "33–33.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 33500,
+			"to": 34000,
+			"label": "33.5–34s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 34000,
+			"to": 34500,
+			"label": "34–34.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 34500,
+			"to": 35000,
+			"label": "34.5–35s",
+			"pv": 2,
+			"pvShare": 0,
+			"uv": 2,
+			"uvShare": 0,
+			"deviceUv": 2
+		},
+		{
+			"from": 35000,
+			"to": 35500,
+			"label": "35–35.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 35500,
+			"to": 36000,
+			"label": "35.5–36s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 36000,
+			"to": 36500,
+			"label": "36–36.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 36500,
+			"to": 37000,
+			"label": "36.5–37s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 37000,
+			"to": 37500,
+			"label": "37–37.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 37500,
+			"to": 38000,
+			"label": "37.5–38s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 38000,
+			"to": 38500,
+			"label": "38–38.5s",
+			"pv": 1,
+			"pvShare": 0,
+			"uv": 1,
+			"uvShare": 0,
+			"deviceUv": 1
+		},
+		{
+			"from": 38500,
+			"to": 39000,
+			"label": "38.5–39s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 39000,
+			"to": 39500,
+			"label": "39–39.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 39500,
+			"to": 40000,
+			"label": "39.5–40s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 40000,
+			"to": 40500,
+			"label": "40–40.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 40500,
+			"to": 41000,
+			"label": "40.5–41s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 41000,
+			"to": 41500,
+			"label": "41–41.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 41500,
+			"to": 42000,
+			"label": "41.5–42s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 42000,
+			"to": 42500,
+			"label": "42–42.5s",
+			"pv": 0,
+			"pvShare": 0,
+			"uv": 0,
+			"uvShare": 0,
+			"deviceUv": 0
+		},
+		{
+			"from": 42500,
+			"to": 43000,
+			"label": "42.5–43s",
+			"pv": 1,
+			"pvShare": 0,
+			"uv": 1,
+			"uvShare": 0,
+			"deviceUv": 1
+		}
+	],
+	"intervals": [
+		{
+			"key": "0-1s",
+			"label": "0–1s",
+			"from": 0,
+			"to": 1000,
+			"pv": 347,
+			"pvShare": 2.4,
+			"uv": 275,
+			"uvShare": 6.6,
+			"deviceUv": 282
+		},
+		{
+			"key": "1-2s",
+			"label": "1–2s",
+			"from": 1000,
+			"to": 2000,
+			"pv": 1965,
+			"pvShare": 13.4,
+			"uv": 1108,
+			"uvShare": 26.6,
+			"deviceUv": 1123
+		},
+		{
+			"key": "2-2.5s",
+			"label": "2–2.5s",
+			"from": 2000,
+			"to": 2500,
+			"pv": 2455,
+			"pvShare": 16.7,
+			"uv": 1413,
+			"uvShare": 33.9,
+			"deviceUv": 1421
+		},
+		{
+			"key": "2.5-4s",
+			"label": "2.5–4s",
+			"from": 2500,
+			"to": 4000,
+			"pv": 6048,
+			"pvShare": 41.3,
+			"uv": 2777,
+			"uvShare": 66.6,
+			"deviceUv": 2799
+		},
+		{
+			"key": "4-6s",
+			"label": "4–6s",
+			"from": 4000,
+			"to": 6000,
+			"pv": 2394,
+			"pvShare": 16.3,
+			"uv": 1557,
+			"uvShare": 37.3,
+			"deviceUv": 1565
+		},
+		{
+			"key": "6-10s",
+			"label": "6–10s",
+			"from": 6000,
+			"to": 10000,
+			"pv": 1320,
+			"pvShare": 9,
+			"uv": 960,
+			"uvShare": 23,
+			"deviceUv": 976
+		},
+		{
+			"key": "10s+",
+			"label": "10s+",
+			"from": 10000,
+			"to": null,
+			"pv": 131,
+			"pvShare": 0.9,
+			"uv": 119,
+			"uvShare": 2.9,
+			"deviceUv": 119
+		}
+	],
+	"tail": {
+		"key": "8s+",
+		"label": "8s+",
+		"from": 8000,
+		"to": null,
+		"pv": 424,
+		"pvShare": 2.9,
+		"uv": 363,
+		"uvShare": 8.7,
+		"deviceUv": 365
+	},
+	"days": [
+		{
+			"date": "2026-11-16",
+			"pv": 3302,
+			"uv": 1409,
+			"deviceUv": 1421,
+			"mean": 3654.8,
+			"p50": 3084,
+			"p95": 7556.1,
+			"min": 280,
+			"max": 38000,
+			"buckets": [
+				{
+					"from": 0,
+					"to": 500,
+					"label": "0–0.5s",
+					"pv": 14,
+					"pvShare": 0.4,
+					"uv": 14,
+					"uvShare": 1,
+					"deviceUv": 14
+				},
+				{
+					"from": 500,
+					"to": 1000,
+					"label": "0.5–1s",
+					"pv": 64,
+					"pvShare": 1.9,
+					"uv": 55,
+					"uvShare": 3.9,
+					"deviceUv": 55
+				},
+				{
+					"from": 1000,
+					"to": 1500,
+					"label": "1–1.5s",
+					"pv": 129,
+					"pvShare": 3.9,
+					"uv": 109,
+					"uvShare": 7.7,
+					"deviceUv": 110
+				},
+				{
+					"from": 1500,
+					"to": 2000,
+					"label": "1.5–2s",
+					"pv": 328,
+					"pvShare": 9.9,
+					"uv": 227,
+					"uvShare": 16.1,
+					"deviceUv": 232
+				},
+				{
+					"from": 2000,
+					"to": 2500,
+					"label": "2–2.5s",
+					"pv": 497,
+					"pvShare": 15.1,
+					"uv": 354,
+					"uvShare": 25.1,
+					"deviceUv": 354
+				},
+				{
+					"from": 2500,
+					"to": 3000,
+					"label": "2.5–3s",
+					"pv": 546,
+					"pvShare": 16.5,
+					"uv": 418,
+					"uvShare": 29.7,
+					"deviceUv": 418
+				},
+				{
+					"from": 3000,
+					"to": 3500,
+					"label": "3–3.5s",
+					"pv": 433,
+					"pvShare": 13.1,
+					"uv": 339,
+					"uvShare": 24.1,
+					"deviceUv": 339
+				},
+				{
+					"from": 3500,
+					"to": 4000,
+					"label": "3.5–4s",
+					"pv": 308,
+					"pvShare": 9.3,
+					"uv": 264,
+					"uvShare": 18.7,
+					"deviceUv": 265
+				},
+				{
+					"from": 4000,
+					"to": 4500,
+					"label": "4–4.5s",
+					"pv": 201,
+					"pvShare": 6.1,
+					"uv": 170,
+					"uvShare": 12.1,
+					"deviceUv": 170
+				},
+				{
+					"from": 4500,
+					"to": 5000,
+					"label": "4.5–5s",
+					"pv": 136,
+					"pvShare": 4.1,
+					"uv": 123,
+					"uvShare": 8.7,
+					"deviceUv": 123
+				},
+				{
+					"from": 5000,
+					"to": 5500,
+					"label": "5–5.5s",
+					"pv": 134,
+					"pvShare": 4.1,
+					"uv": 120,
+					"uvShare": 8.5,
+					"deviceUv": 120
+				},
+				{
+					"from": 5500,
+					"to": 6000,
+					"label": "5.5–6s",
+					"pv": 95,
+					"pvShare": 2.9,
+					"uv": 90,
+					"uvShare": 6.4,
+					"deviceUv": 90
+				},
+				{
+					"from": 6000,
+					"to": 6500,
+					"label": "6–6.5s",
+					"pv": 88,
+					"pvShare": 2.7,
+					"uv": 83,
+					"uvShare": 5.9,
+					"deviceUv": 84
+				},
+				{
+					"from": 6500,
+					"to": 7000,
+					"label": "6.5–7s",
+					"pv": 87,
+					"pvShare": 2.6,
+					"uv": 77,
+					"uvShare": 5.5,
+					"deviceUv": 77
+				},
+				{
+					"from": 7000,
+					"to": 7500,
+					"label": "7–7.5s",
+					"pv": 67,
+					"pvShare": 2,
+					"uv": 66,
+					"uvShare": 4.7,
+					"deviceUv": 66
+				},
+				{
+					"from": 7500,
+					"to": 8000,
+					"label": "7.5–8s",
+					"pv": 55,
+					"pvShare": 1.7,
+					"uv": 50,
+					"uvShare": 3.5,
+					"deviceUv": 50
+				},
+				{
+					"from": 8000,
+					"to": 8500,
+					"label": "8–8.5s",
+					"pv": 40,
+					"pvShare": 1.2,
+					"uv": 38,
+					"uvShare": 2.7,
+					"deviceUv": 38
+				},
+				{
+					"from": 8500,
+					"to": 9000,
+					"label": "8.5–9s",
+					"pv": 24,
+					"pvShare": 0.7,
+					"uv": 23,
+					"uvShare": 1.6,
+					"deviceUv": 23
+				},
+				{
+					"from": 9000,
+					"to": 9500,
+					"label": "9–9.5s",
+					"pv": 10,
+					"pvShare": 0.3,
+					"uv": 10,
+					"uvShare": 0.7,
+					"deviceUv": 10
+				},
+				{
+					"from": 9500,
+					"to": 10000,
+					"label": "9.5–10s",
+					"pv": 9,
+					"pvShare": 0.3,
+					"uv": 9,
+					"uvShare": 0.6,
+					"deviceUv": 9
+				},
+				{
+					"from": 10000,
+					"to": 10500,
+					"label": "10–10.5s",
+					"pv": 6,
+					"pvShare": 0.2,
+					"uv": 6,
+					"uvShare": 0.4,
+					"deviceUv": 6
+				},
+				{
+					"from": 10500,
+					"to": 11000,
+					"label": "10.5–11s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 11000,
+					"to": 11500,
+					"label": "11–11.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 11500,
+					"to": 12000,
+					"label": "11.5–12s",
+					"pv": 2,
+					"pvShare": 0.1,
+					"uv": 2,
+					"uvShare": 0.1,
+					"deviceUv": 2
+				},
+				{
+					"from": 12000,
+					"to": 12500,
+					"label": "12–12.5s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 12500,
+					"to": 13000,
+					"label": "12.5–13s",
+					"pv": 3,
+					"pvShare": 0.1,
+					"uv": 3,
+					"uvShare": 0.2,
+					"deviceUv": 3
+				},
+				{
+					"from": 13000,
+					"to": 13500,
+					"label": "13–13.5s",
+					"pv": 7,
+					"pvShare": 0.2,
+					"uv": 7,
+					"uvShare": 0.5,
+					"deviceUv": 7
+				},
+				{
+					"from": 13500,
+					"to": 14000,
+					"label": "13.5–14s",
+					"pv": 2,
+					"pvShare": 0.1,
+					"uv": 2,
+					"uvShare": 0.1,
+					"deviceUv": 2
+				},
+				{
+					"from": 14000,
+					"to": 14500,
+					"label": "14–14.5s",
+					"pv": 2,
+					"pvShare": 0.1,
+					"uv": 2,
+					"uvShare": 0.1,
+					"deviceUv": 2
+				},
+				{
+					"from": 14500,
+					"to": 15000,
+					"label": "14.5–15s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 15000,
+					"to": 15500,
+					"label": "15–15.5s",
+					"pv": 2,
+					"pvShare": 0.1,
+					"uv": 2,
+					"uvShare": 0.1,
+					"deviceUv": 2
+				},
+				{
+					"from": 15500,
+					"to": 16000,
+					"label": "15.5–16s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 16000,
+					"to": 16500,
+					"label": "16–16.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 16500,
+					"to": 17000,
+					"label": "16.5–17s",
+					"pv": 2,
+					"pvShare": 0.1,
+					"uv": 2,
+					"uvShare": 0.1,
+					"deviceUv": 2
+				},
+				{
+					"from": 17000,
+					"to": 17500,
+					"label": "17–17.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 17500,
+					"to": 18000,
+					"label": "17.5–18s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 18000,
+					"to": 18500,
+					"label": "18–18.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 18500,
+					"to": 19000,
+					"label": "18.5–19s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 19000,
+					"to": 19500,
+					"label": "19–19.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 19500,
+					"to": 20000,
+					"label": "19.5–20s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 20000,
+					"to": 20500,
+					"label": "20–20.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 20500,
+					"to": 21000,
+					"label": "20.5–21s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 21000,
+					"to": 21500,
+					"label": "21–21.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 21500,
+					"to": 22000,
+					"label": "21.5–22s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 22000,
+					"to": 22500,
+					"label": "22–22.5s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 22500,
+					"to": 23000,
+					"label": "22.5–23s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 23000,
+					"to": 23500,
+					"label": "23–23.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 23500,
+					"to": 24000,
+					"label": "23.5–24s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 24000,
+					"to": 24500,
+					"label": "24–24.5s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 24500,
+					"to": 25000,
+					"label": "24.5–25s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 25000,
+					"to": 25500,
+					"label": "25–25.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 25500,
+					"to": 26000,
+					"label": "25.5–26s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 26000,
+					"to": 26500,
+					"label": "26–26.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 26500,
+					"to": 27000,
+					"label": "26.5–27s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 27000,
+					"to": 27500,
+					"label": "27–27.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 27500,
+					"to": 28000,
+					"label": "27.5–28s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 28000,
+					"to": 28500,
+					"label": "28–28.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 28500,
+					"to": 29000,
+					"label": "28.5–29s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 29000,
+					"to": 29500,
+					"label": "29–29.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 29500,
+					"to": 30000,
+					"label": "29.5–30s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 30000,
+					"to": 30500,
+					"label": "30–30.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 30500,
+					"to": 31000,
+					"label": "30.5–31s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 31000,
+					"to": 31500,
+					"label": "31–31.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 31500,
+					"to": 32000,
+					"label": "31.5–32s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 32000,
+					"to": 32500,
+					"label": "32–32.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 32500,
+					"to": 33000,
+					"label": "32.5–33s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 33000,
+					"to": 33500,
+					"label": "33–33.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 33500,
+					"to": 34000,
+					"label": "33.5–34s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 34000,
+					"to": 34500,
+					"label": "34–34.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 34500,
+					"to": 35000,
+					"label": "34.5–35s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 35000,
+					"to": 35500,
+					"label": "35–35.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 35500,
+					"to": 36000,
+					"label": "35.5–36s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 36000,
+					"to": 36500,
+					"label": "36–36.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 36500,
+					"to": 37000,
+					"label": "36.5–37s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 37000,
+					"to": 37500,
+					"label": "37–37.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 37500,
+					"to": 38000,
+					"label": "37.5–38s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 38000,
+					"to": 38500,
+					"label": "38–38.5s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				}
+			],
+			"intervals": [
+				{
+					"key": "0-1s",
+					"label": "0–1s",
+					"from": 0,
+					"to": 1000,
+					"pv": 78,
+					"pvShare": 2.4,
+					"uv": 68,
+					"uvShare": 4.8,
+					"deviceUv": 68
+				},
+				{
+					"key": "1-2s",
+					"label": "1–2s",
+					"from": 1000,
+					"to": 2000,
+					"pv": 457,
+					"pvShare": 13.8,
+					"uv": 303,
+					"uvShare": 21.5,
+					"deviceUv": 308
+				},
+				{
+					"key": "2-2.5s",
+					"label": "2–2.5s",
+					"from": 2000,
+					"to": 2500,
+					"pv": 497,
+					"pvShare": 15.1,
+					"uv": 354,
+					"uvShare": 25.1,
+					"deviceUv": 354
+				},
+				{
+					"key": "2.5-4s",
+					"label": "2.5–4s",
+					"from": 2500,
+					"to": 4000,
+					"pv": 1287,
+					"pvShare": 39,
+					"uv": 778,
+					"uvShare": 55.2,
+					"deviceUv": 780
+				},
+				{
+					"key": "4-6s",
+					"label": "4–6s",
+					"from": 4000,
+					"to": 6000,
+					"pv": 566,
+					"pvShare": 17.1,
+					"uv": 420,
+					"uvShare": 29.8,
+					"deviceUv": 422
+				},
+				{
+					"key": "6-10s",
+					"label": "6–10s",
+					"from": 6000,
+					"to": 10000,
+					"pv": 380,
+					"pvShare": 11.5,
+					"uv": 310,
+					"uvShare": 22,
+					"deviceUv": 312
+				},
+				{
+					"key": "10s+",
+					"label": "10s+",
+					"from": 10000,
+					"to": null,
+					"pv": 37,
+					"pvShare": 1.1,
+					"uv": 35,
+					"uvShare": 2.5,
+					"deviceUv": 35
+				}
+			],
+			"tail": {
+				"key": "8s+",
+				"label": "8s+",
+				"from": 8000,
+				"to": null,
+				"pv": 120,
+				"pvShare": 3.6,
+				"uv": 109,
+				"uvShare": 7.7,
+				"deviceUv": 109
+			}
+		},
+		{
+			"date": "2026-11-17",
+			"pv": 3411,
+			"uv": 1539,
+			"deviceUv": 1546,
+			"mean": 3490.8,
+			"p50": 3022,
+			"p95": 7288,
+			"min": 156,
+			"max": 34800.598,
+			"buckets": [
+				{
+					"from": 0,
+					"to": 500,
+					"label": "0–0.5s",
+					"pv": 11,
+					"pvShare": 0.3,
+					"uv": 11,
+					"uvShare": 0.7,
+					"deviceUv": 11
+				},
+				{
+					"from": 500,
+					"to": 1000,
+					"label": "0.5–1s",
+					"pv": 73,
+					"pvShare": 2.1,
+					"uv": 63,
+					"uvShare": 4.1,
+					"deviceUv": 65
+				},
+				{
+					"from": 1000,
+					"to": 1500,
+					"label": "1–1.5s",
+					"pv": 131,
+					"pvShare": 3.8,
+					"uv": 108,
+					"uvShare": 7,
+					"deviceUv": 109
+				},
+				{
+					"from": 1500,
+					"to": 2000,
+					"label": "1.5–2s",
+					"pv": 298,
+					"pvShare": 8.7,
+					"uv": 216,
+					"uvShare": 14,
+					"deviceUv": 215
+				},
+				{
+					"from": 2000,
+					"to": 2500,
+					"label": "2–2.5s",
+					"pv": 559,
+					"pvShare": 16.4,
+					"uv": 390,
+					"uvShare": 25.3,
+					"deviceUv": 389
+				},
+				{
+					"from": 2500,
+					"to": 3000,
+					"label": "2.5–3s",
+					"pv": 616,
+					"pvShare": 18.1,
+					"uv": 449,
+					"uvShare": 29.2,
+					"deviceUv": 449
+				},
+				{
+					"from": 3000,
+					"to": 3500,
+					"label": "3–3.5s",
+					"pv": 499,
+					"pvShare": 14.6,
+					"uv": 390,
+					"uvShare": 25.3,
+					"deviceUv": 390
+				},
+				{
+					"from": 3500,
+					"to": 4000,
+					"label": "3.5–4s",
+					"pv": 341,
+					"pvShare": 10,
+					"uv": 288,
+					"uvShare": 18.7,
+					"deviceUv": 286
+				},
+				{
+					"from": 4000,
+					"to": 4500,
+					"label": "4–4.5s",
+					"pv": 199,
+					"pvShare": 5.8,
+					"uv": 174,
+					"uvShare": 11.3,
+					"deviceUv": 174
+				},
+				{
+					"from": 4500,
+					"to": 5000,
+					"label": "4.5–5s",
+					"pv": 163,
+					"pvShare": 4.8,
+					"uv": 150,
+					"uvShare": 9.7,
+					"deviceUv": 150
+				},
+				{
+					"from": 5000,
+					"to": 5500,
+					"label": "5–5.5s",
+					"pv": 94,
+					"pvShare": 2.8,
+					"uv": 91,
+					"uvShare": 5.9,
+					"deviceUv": 92
+				},
+				{
+					"from": 5500,
+					"to": 6000,
+					"label": "5.5–6s",
+					"pv": 91,
+					"pvShare": 2.7,
+					"uv": 89,
+					"uvShare": 5.8,
+					"deviceUv": 89
+				},
+				{
+					"from": 6000,
+					"to": 6500,
+					"label": "6–6.5s",
+					"pv": 68,
+					"pvShare": 2,
+					"uv": 66,
+					"uvShare": 4.3,
+					"deviceUv": 66
+				},
+				{
+					"from": 6500,
+					"to": 7000,
+					"label": "6.5–7s",
+					"pv": 65,
+					"pvShare": 1.9,
+					"uv": 64,
+					"uvShare": 4.2,
+					"deviceUv": 64
+				},
+				{
+					"from": 7000,
+					"to": 7500,
+					"label": "7–7.5s",
+					"pv": 55,
+					"pvShare": 1.6,
+					"uv": 52,
+					"uvShare": 3.4,
+					"deviceUv": 52
+				},
+				{
+					"from": 7500,
+					"to": 8000,
+					"label": "7.5–8s",
+					"pv": 44,
+					"pvShare": 1.3,
+					"uv": 44,
+					"uvShare": 2.9,
+					"deviceUv": 44
+				},
+				{
+					"from": 8000,
+					"to": 8500,
+					"label": "8–8.5s",
+					"pv": 31,
+					"pvShare": 0.9,
+					"uv": 31,
+					"uvShare": 2,
+					"deviceUv": 31
+				},
+				{
+					"from": 8500,
+					"to": 9000,
+					"label": "8.5–9s",
+					"pv": 20,
+					"pvShare": 0.6,
+					"uv": 20,
+					"uvShare": 1.3,
+					"deviceUv": 20
+				},
+				{
+					"from": 9000,
+					"to": 9500,
+					"label": "9–9.5s",
+					"pv": 12,
+					"pvShare": 0.4,
+					"uv": 12,
+					"uvShare": 0.8,
+					"deviceUv": 12
+				},
+				{
+					"from": 9500,
+					"to": 10000,
+					"label": "9.5–10s",
+					"pv": 6,
+					"pvShare": 0.2,
+					"uv": 6,
+					"uvShare": 0.4,
+					"deviceUv": 6
+				},
+				{
+					"from": 10000,
+					"to": 10500,
+					"label": "10–10.5s",
+					"pv": 4,
+					"pvShare": 0.1,
+					"uv": 4,
+					"uvShare": 0.3,
+					"deviceUv": 4
+				},
+				{
+					"from": 10500,
+					"to": 11000,
+					"label": "10.5–11s",
+					"pv": 6,
+					"pvShare": 0.2,
+					"uv": 6,
+					"uvShare": 0.4,
+					"deviceUv": 6
+				},
+				{
+					"from": 11000,
+					"to": 11500,
+					"label": "11–11.5s",
+					"pv": 4,
+					"pvShare": 0.1,
+					"uv": 4,
+					"uvShare": 0.3,
+					"deviceUv": 4
+				},
+				{
+					"from": 11500,
+					"to": 12000,
+					"label": "11.5–12s",
+					"pv": 3,
+					"pvShare": 0.1,
+					"uv": 3,
+					"uvShare": 0.2,
+					"deviceUv": 3
+				},
+				{
+					"from": 12000,
+					"to": 12500,
+					"label": "12–12.5s",
+					"pv": 4,
+					"pvShare": 0.1,
+					"uv": 4,
+					"uvShare": 0.3,
+					"deviceUv": 4
+				},
+				{
+					"from": 12500,
+					"to": 13000,
+					"label": "12.5–13s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 13000,
+					"to": 13500,
+					"label": "13–13.5s",
+					"pv": 3,
+					"pvShare": 0.1,
+					"uv": 3,
+					"uvShare": 0.2,
+					"deviceUv": 3
+				},
+				{
+					"from": 13500,
+					"to": 14000,
+					"label": "13.5–14s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 14000,
+					"to": 14500,
+					"label": "14–14.5s",
+					"pv": 5,
+					"pvShare": 0.1,
+					"uv": 5,
+					"uvShare": 0.3,
+					"deviceUv": 5
+				},
+				{
+					"from": 14500,
+					"to": 15000,
+					"label": "14.5–15s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 15000,
+					"to": 15500,
+					"label": "15–15.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 15500,
+					"to": 16000,
+					"label": "15.5–16s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 16000,
+					"to": 16500,
+					"label": "16–16.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 16500,
+					"to": 17000,
+					"label": "16.5–17s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 17000,
+					"to": 17500,
+					"label": "17–17.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 17500,
+					"to": 18000,
+					"label": "17.5–18s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 18000,
+					"to": 18500,
+					"label": "18–18.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 18500,
+					"to": 19000,
+					"label": "18.5–19s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 19000,
+					"to": 19500,
+					"label": "19–19.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 19500,
+					"to": 20000,
+					"label": "19.5–20s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 20000,
+					"to": 20500,
+					"label": "20–20.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 20500,
+					"to": 21000,
+					"label": "20.5–21s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 21000,
+					"to": 21500,
+					"label": "21–21.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 21500,
+					"to": 22000,
+					"label": "21.5–22s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 22000,
+					"to": 22500,
+					"label": "22–22.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 22500,
+					"to": 23000,
+					"label": "22.5–23s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 23000,
+					"to": 23500,
+					"label": "23–23.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 23500,
+					"to": 24000,
+					"label": "23.5–24s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 24000,
+					"to": 24500,
+					"label": "24–24.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 24500,
+					"to": 25000,
+					"label": "24.5–25s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 25000,
+					"to": 25500,
+					"label": "25–25.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 25500,
+					"to": 26000,
+					"label": "25.5–26s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 26000,
+					"to": 26500,
+					"label": "26–26.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 26500,
+					"to": 27000,
+					"label": "26.5–27s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 27000,
+					"to": 27500,
+					"label": "27–27.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 27500,
+					"to": 28000,
+					"label": "27.5–28s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 28000,
+					"to": 28500,
+					"label": "28–28.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 28500,
+					"to": 29000,
+					"label": "28.5–29s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 29000,
+					"to": 29500,
+					"label": "29–29.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 29500,
+					"to": 30000,
+					"label": "29.5–30s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 30000,
+					"to": 30500,
+					"label": "30–30.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 30500,
+					"to": 31000,
+					"label": "30.5–31s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 31000,
+					"to": 31500,
+					"label": "31–31.5s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 31500,
+					"to": 32000,
+					"label": "31.5–32s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 32000,
+					"to": 32500,
+					"label": "32–32.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 32500,
+					"to": 33000,
+					"label": "32.5–33s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 33000,
+					"to": 33500,
+					"label": "33–33.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 33500,
+					"to": 34000,
+					"label": "33.5–34s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 34000,
+					"to": 34500,
+					"label": "34–34.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 34500,
+					"to": 35000,
+					"label": "34.5–35s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				}
+			],
+			"intervals": [
+				{
+					"key": "0-1s",
+					"label": "0–1s",
+					"from": 0,
+					"to": 1000,
+					"pv": 84,
+					"pvShare": 2.5,
+					"uv": 72,
+					"uvShare": 4.7,
+					"deviceUv": 74
+				},
+				{
+					"key": "1-2s",
+					"label": "1–2s",
+					"from": 1000,
+					"to": 2000,
+					"pv": 429,
+					"pvShare": 12.6,
+					"uv": 299,
+					"uvShare": 19.4,
+					"deviceUv": 299
+				},
+				{
+					"key": "2-2.5s",
+					"label": "2–2.5s",
+					"from": 2000,
+					"to": 2500,
+					"pv": 559,
+					"pvShare": 16.4,
+					"uv": 390,
+					"uvShare": 25.3,
+					"deviceUv": 389
+				},
+				{
+					"key": "2.5-4s",
+					"label": "2.5–4s",
+					"from": 2500,
+					"to": 4000,
+					"pv": 1456,
+					"pvShare": 42.7,
+					"uv": 895,
+					"uvShare": 58.2,
+					"deviceUv": 894
+				},
+				{
+					"key": "4-6s",
+					"label": "4–6s",
+					"from": 4000,
+					"to": 6000,
+					"pv": 547,
+					"pvShare": 16,
+					"uv": 440,
+					"uvShare": 28.6,
+					"deviceUv": 443
+				},
+				{
+					"key": "6-10s",
+					"label": "6–10s",
+					"from": 6000,
+					"to": 10000,
+					"pv": 301,
+					"pvShare": 8.8,
+					"uv": 276,
+					"uvShare": 17.9,
+					"deviceUv": 276
+				},
+				{
+					"key": "10s+",
+					"label": "10s+",
+					"from": 10000,
+					"to": null,
+					"pv": 35,
+					"pvShare": 1,
+					"uv": 34,
+					"uvShare": 2.2,
+					"deviceUv": 34
+				}
+			],
+			"tail": {
+				"key": "8s+",
+				"label": "8s+",
+				"from": 8000,
+				"to": null,
+				"pv": 104,
+				"pvShare": 3,
+				"uv": 98,
+				"uvShare": 6.4,
+				"deviceUv": 99
+			}
+		},
+		{
+			"date": "2026-11-18",
+			"pv": 3577,
+			"uv": 1566,
+			"deviceUv": 1578,
+			"mean": 3389,
+			"p50": 2952,
+			"p95": 6809.1,
+			"min": 288,
+			"max": 19960.398,
+			"buckets": [
+				{
+					"from": 0,
+					"to": 500,
+					"label": "0–0.5s",
+					"pv": 10,
+					"pvShare": 0.3,
+					"uv": 10,
+					"uvShare": 0.6,
+					"deviceUv": 10
+				},
+				{
+					"from": 500,
+					"to": 1000,
+					"label": "0.5–1s",
+					"pv": 64,
+					"pvShare": 1.8,
+					"uv": 59,
+					"uvShare": 3.8,
+					"deviceUv": 59
+				},
+				{
+					"from": 1000,
+					"to": 1500,
+					"label": "1–1.5s",
+					"pv": 119,
+					"pvShare": 3.3,
+					"uv": 102,
+					"uvShare": 6.5,
+					"deviceUv": 101
+				},
+				{
+					"from": 1500,
+					"to": 2000,
+					"label": "1.5–2s",
+					"pv": 363,
+					"pvShare": 10.1,
+					"uv": 242,
+					"uvShare": 15.5,
+					"deviceUv": 241
+				},
+				{
+					"from": 2000,
+					"to": 2500,
+					"label": "2–2.5s",
+					"pv": 641,
+					"pvShare": 17.9,
+					"uv": 435,
+					"uvShare": 27.8,
+					"deviceUv": 436
+				},
+				{
+					"from": 2500,
+					"to": 3000,
+					"label": "2.5–3s",
+					"pv": 653,
+					"pvShare": 18.3,
+					"uv": 482,
+					"uvShare": 30.8,
+					"deviceUv": 484
+				},
+				{
+					"from": 3000,
+					"to": 3500,
+					"label": "3–3.5s",
+					"pv": 522,
+					"pvShare": 14.6,
+					"uv": 421,
+					"uvShare": 26.9,
+					"deviceUv": 424
+				},
+				{
+					"from": 3500,
+					"to": 4000,
+					"label": "3.5–4s",
+					"pv": 339,
+					"pvShare": 9.5,
+					"uv": 286,
+					"uvShare": 18.3,
+					"deviceUv": 286
+				},
+				{
+					"from": 4000,
+					"to": 4500,
+					"label": "4–4.5s",
+					"pv": 203,
+					"pvShare": 5.7,
+					"uv": 179,
+					"uvShare": 11.4,
+					"deviceUv": 181
+				},
+				{
+					"from": 4500,
+					"to": 5000,
+					"label": "4.5–5s",
+					"pv": 148,
+					"pvShare": 4.1,
+					"uv": 137,
+					"uvShare": 8.7,
+					"deviceUv": 137
+				},
+				{
+					"from": 5000,
+					"to": 5500,
+					"label": "5–5.5s",
+					"pv": 115,
+					"pvShare": 3.2,
+					"uv": 109,
+					"uvShare": 7,
+					"deviceUv": 109
+				},
+				{
+					"from": 5500,
+					"to": 6000,
+					"label": "5.5–6s",
+					"pv": 94,
+					"pvShare": 2.6,
+					"uv": 92,
+					"uvShare": 5.9,
+					"deviceUv": 92
+				},
+				{
+					"from": 6000,
+					"to": 6500,
+					"label": "6–6.5s",
+					"pv": 77,
+					"pvShare": 2.2,
+					"uv": 75,
+					"uvShare": 4.8,
+					"deviceUv": 75
+				},
+				{
+					"from": 6500,
+					"to": 7000,
+					"label": "6.5–7s",
+					"pv": 66,
+					"pvShare": 1.8,
+					"uv": 66,
+					"uvShare": 4.2,
+					"deviceUv": 66
+				},
+				{
+					"from": 7000,
+					"to": 7500,
+					"label": "7–7.5s",
+					"pv": 48,
+					"pvShare": 1.3,
+					"uv": 47,
+					"uvShare": 3,
+					"deviceUv": 47
+				},
+				{
+					"from": 7500,
+					"to": 8000,
+					"label": "7.5–8s",
+					"pv": 25,
+					"pvShare": 0.7,
+					"uv": 24,
+					"uvShare": 1.5,
+					"deviceUv": 24
+				},
+				{
+					"from": 8000,
+					"to": 8500,
+					"label": "8–8.5s",
+					"pv": 23,
+					"pvShare": 0.6,
+					"uv": 22,
+					"uvShare": 1.4,
+					"deviceUv": 22
+				},
+				{
+					"from": 8500,
+					"to": 9000,
+					"label": "8.5–9s",
+					"pv": 23,
+					"pvShare": 0.6,
+					"uv": 22,
+					"uvShare": 1.4,
+					"deviceUv": 22
+				},
+				{
+					"from": 9000,
+					"to": 9500,
+					"label": "9–9.5s",
+					"pv": 11,
+					"pvShare": 0.3,
+					"uv": 11,
+					"uvShare": 0.7,
+					"deviceUv": 11
+				},
+				{
+					"from": 9500,
+					"to": 10000,
+					"label": "9.5–10s",
+					"pv": 6,
+					"pvShare": 0.2,
+					"uv": 6,
+					"uvShare": 0.4,
+					"deviceUv": 6
+				},
+				{
+					"from": 10000,
+					"to": 10500,
+					"label": "10–10.5s",
+					"pv": 6,
+					"pvShare": 0.2,
+					"uv": 6,
+					"uvShare": 0.4,
+					"deviceUv": 6
+				},
+				{
+					"from": 10500,
+					"to": 11000,
+					"label": "10.5–11s",
+					"pv": 3,
+					"pvShare": 0.1,
+					"uv": 3,
+					"uvShare": 0.2,
+					"deviceUv": 3
+				},
+				{
+					"from": 11000,
+					"to": 11500,
+					"label": "11–11.5s",
+					"pv": 5,
+					"pvShare": 0.1,
+					"uv": 5,
+					"uvShare": 0.3,
+					"deviceUv": 5
+				},
+				{
+					"from": 11500,
+					"to": 12000,
+					"label": "11.5–12s",
+					"pv": 2,
+					"pvShare": 0.1,
+					"uv": 2,
+					"uvShare": 0.1,
+					"deviceUv": 2
+				},
+				{
+					"from": 12000,
+					"to": 12500,
+					"label": "12–12.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 12500,
+					"to": 13000,
+					"label": "12.5–13s",
+					"pv": 2,
+					"pvShare": 0.1,
+					"uv": 2,
+					"uvShare": 0.1,
+					"deviceUv": 2
+				},
+				{
+					"from": 13000,
+					"to": 13500,
+					"label": "13–13.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 13500,
+					"to": 14000,
+					"label": "13.5–14s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 14000,
+					"to": 14500,
+					"label": "14–14.5s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 14500,
+					"to": 15000,
+					"label": "14.5–15s",
+					"pv": 3,
+					"pvShare": 0.1,
+					"uv": 3,
+					"uvShare": 0.2,
+					"deviceUv": 3
+				},
+				{
+					"from": 15000,
+					"to": 15500,
+					"label": "15–15.5s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 15500,
+					"to": 16000,
+					"label": "15.5–16s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 16000,
+					"to": 16500,
+					"label": "16–16.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 16500,
+					"to": 17000,
+					"label": "16.5–17s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 17000,
+					"to": 17500,
+					"label": "17–17.5s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 17500,
+					"to": 18000,
+					"label": "17.5–18s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 18000,
+					"to": 18500,
+					"label": "18–18.5s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 18500,
+					"to": 19000,
+					"label": "18.5–19s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 19000,
+					"to": 19500,
+					"label": "19–19.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 19500,
+					"to": 20000,
+					"label": "19.5–20s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				}
+			],
+			"intervals": [
+				{
+					"key": "0-1s",
+					"label": "0–1s",
+					"from": 0,
+					"to": 1000,
+					"pv": 74,
+					"pvShare": 2.1,
+					"uv": 66,
+					"uvShare": 4.2,
+					"deviceUv": 66
+				},
+				{
+					"key": "1-2s",
+					"label": "1–2s",
+					"from": 1000,
+					"to": 2000,
+					"pv": 482,
+					"pvShare": 13.5,
+					"uv": 310,
+					"uvShare": 19.8,
+					"deviceUv": 309
+				},
+				{
+					"key": "2-2.5s",
+					"label": "2–2.5s",
+					"from": 2000,
+					"to": 2500,
+					"pv": 641,
+					"pvShare": 17.9,
+					"uv": 435,
+					"uvShare": 27.8,
+					"deviceUv": 436
+				},
+				{
+					"key": "2.5-4s",
+					"label": "2.5–4s",
+					"from": 2500,
+					"to": 4000,
+					"pv": 1514,
+					"pvShare": 42.3,
+					"uv": 940,
+					"uvShare": 60,
+					"deviceUv": 943
+				},
+				{
+					"key": "4-6s",
+					"label": "4–6s",
+					"from": 4000,
+					"to": 6000,
+					"pv": 560,
+					"pvShare": 15.7,
+					"uv": 456,
+					"uvShare": 29.1,
+					"deviceUv": 459
+				},
+				{
+					"key": "6-10s",
+					"label": "6–10s",
+					"from": 6000,
+					"to": 10000,
+					"pv": 279,
+					"pvShare": 7.8,
+					"uv": 243,
+					"uvShare": 15.5,
+					"deviceUv": 243
+				},
+				{
+					"key": "10s+",
+					"label": "10s+",
+					"from": 10000,
+					"to": null,
+					"pv": 27,
+					"pvShare": 0.8,
+					"uv": 25,
+					"uvShare": 1.6,
+					"deviceUv": 25
+				}
+			],
+			"tail": {
+				"key": "8s+",
+				"label": "8s+",
+				"from": 8000,
+				"to": null,
+				"pv": 90,
+				"pvShare": 2.5,
+				"uv": 83,
+				"uvShare": 5.3,
+				"deviceUv": 83
+			}
+		},
+		{
+			"date": "2026-11-19",
+			"pv": 3117,
+			"uv": 1412,
+			"deviceUv": 1422,
+			"mean": 3434.1,
+			"p50": 2988.3,
+			"p95": 7007.5,
+			"min": 252,
+			"max": 42697,
+			"buckets": [
+				{
+					"from": 0,
+					"to": 500,
+					"label": "0–0.5s",
+					"pv": 11,
+					"pvShare": 0.4,
+					"uv": 10,
+					"uvShare": 0.7,
+					"deviceUv": 10
+				},
+				{
+					"from": 500,
+					"to": 1000,
+					"label": "0.5–1s",
+					"pv": 65,
+					"pvShare": 2.1,
+					"uv": 54,
+					"uvShare": 3.8,
+					"deviceUv": 54
+				},
+				{
+					"from": 1000,
+					"to": 1500,
+					"label": "1–1.5s",
+					"pv": 101,
+					"pvShare": 3.2,
+					"uv": 86,
+					"uvShare": 6.1,
+					"deviceUv": 86
+				},
+				{
+					"from": 1500,
+					"to": 2000,
+					"label": "1.5–2s",
+					"pv": 287,
+					"pvShare": 9.2,
+					"uv": 204,
+					"uvShare": 14.4,
+					"deviceUv": 204
+				},
+				{
+					"from": 2000,
+					"to": 2500,
+					"label": "2–2.5s",
+					"pv": 555,
+					"pvShare": 17.8,
+					"uv": 375,
+					"uvShare": 26.6,
+					"deviceUv": 375
+				},
+				{
+					"from": 2500,
+					"to": 3000,
+					"label": "2.5–3s",
+					"pv": 552,
+					"pvShare": 17.7,
+					"uv": 426,
+					"uvShare": 30.2,
+					"deviceUv": 425
+				},
+				{
+					"from": 3000,
+					"to": 3500,
+					"label": "3–3.5s",
+					"pv": 444,
+					"pvShare": 14.2,
+					"uv": 346,
+					"uvShare": 24.5,
+					"deviceUv": 346
+				},
+				{
+					"from": 3500,
+					"to": 4000,
+					"label": "3.5–4s",
+					"pv": 317,
+					"pvShare": 10.2,
+					"uv": 264,
+					"uvShare": 18.7,
+					"deviceUv": 264
+				},
+				{
+					"from": 4000,
+					"to": 4500,
+					"label": "4–4.5s",
+					"pv": 206,
+					"pvShare": 6.6,
+					"uv": 172,
+					"uvShare": 12.2,
+					"deviceUv": 171
+				},
+				{
+					"from": 4500,
+					"to": 5000,
+					"label": "4.5–5s",
+					"pv": 141,
+					"pvShare": 4.5,
+					"uv": 130,
+					"uvShare": 9.2,
+					"deviceUv": 130
+				},
+				{
+					"from": 5000,
+					"to": 5500,
+					"label": "5–5.5s",
+					"pv": 88,
+					"pvShare": 2.8,
+					"uv": 84,
+					"uvShare": 5.9,
+					"deviceUv": 84
+				},
+				{
+					"from": 5500,
+					"to": 6000,
+					"label": "5.5–6s",
+					"pv": 77,
+					"pvShare": 2.5,
+					"uv": 73,
+					"uvShare": 5.2,
+					"deviceUv": 73
+				},
+				{
+					"from": 6000,
+					"to": 6500,
+					"label": "6–6.5s",
+					"pv": 59,
+					"pvShare": 1.9,
+					"uv": 54,
+					"uvShare": 3.8,
+					"deviceUv": 55
+				},
+				{
+					"from": 6500,
+					"to": 7000,
+					"label": "6.5–7s",
+					"pv": 55,
+					"pvShare": 1.8,
+					"uv": 52,
+					"uvShare": 3.7,
+					"deviceUv": 52
+				},
+				{
+					"from": 7000,
+					"to": 7500,
+					"label": "7–7.5s",
+					"pv": 45,
+					"pvShare": 1.4,
+					"uv": 45,
+					"uvShare": 3.2,
+					"deviceUv": 45
+				},
+				{
+					"from": 7500,
+					"to": 8000,
+					"label": "7.5–8s",
+					"pv": 38,
+					"pvShare": 1.2,
+					"uv": 38,
+					"uvShare": 2.7,
+					"deviceUv": 38
+				},
+				{
+					"from": 8000,
+					"to": 8500,
+					"label": "8–8.5s",
+					"pv": 24,
+					"pvShare": 0.8,
+					"uv": 24,
+					"uvShare": 1.7,
+					"deviceUv": 24
+				},
+				{
+					"from": 8500,
+					"to": 9000,
+					"label": "8.5–9s",
+					"pv": 8,
+					"pvShare": 0.3,
+					"uv": 8,
+					"uvShare": 0.6,
+					"deviceUv": 8
+				},
+				{
+					"from": 9000,
+					"to": 9500,
+					"label": "9–9.5s",
+					"pv": 10,
+					"pvShare": 0.3,
+					"uv": 10,
+					"uvShare": 0.7,
+					"deviceUv": 10
+				},
+				{
+					"from": 9500,
+					"to": 10000,
+					"label": "9.5–10s",
+					"pv": 10,
+					"pvShare": 0.3,
+					"uv": 10,
+					"uvShare": 0.7,
+					"deviceUv": 10
+				},
+				{
+					"from": 10000,
+					"to": 10500,
+					"label": "10–10.5s",
+					"pv": 7,
+					"pvShare": 0.2,
+					"uv": 7,
+					"uvShare": 0.5,
+					"deviceUv": 7
+				},
+				{
+					"from": 10500,
+					"to": 11000,
+					"label": "10.5–11s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 11000,
+					"to": 11500,
+					"label": "11–11.5s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 11500,
+					"to": 12000,
+					"label": "11.5–12s",
+					"pv": 2,
+					"pvShare": 0.1,
+					"uv": 2,
+					"uvShare": 0.1,
+					"deviceUv": 2
+				},
+				{
+					"from": 12000,
+					"to": 12500,
+					"label": "12–12.5s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 12500,
+					"to": 13000,
+					"label": "12.5–13s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 13000,
+					"to": 13500,
+					"label": "13–13.5s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 13500,
+					"to": 14000,
+					"label": "13.5–14s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 14000,
+					"to": 14500,
+					"label": "14–14.5s",
+					"pv": 2,
+					"pvShare": 0.1,
+					"uv": 2,
+					"uvShare": 0.1,
+					"deviceUv": 2
+				},
+				{
+					"from": 14500,
+					"to": 15000,
+					"label": "14.5–15s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 15000,
+					"to": 15500,
+					"label": "15–15.5s",
+					"pv": 2,
+					"pvShare": 0.1,
+					"uv": 2,
+					"uvShare": 0.1,
+					"deviceUv": 2
+				},
+				{
+					"from": 15500,
+					"to": 16000,
+					"label": "15.5–16s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 16000,
+					"to": 16500,
+					"label": "16–16.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 16500,
+					"to": 17000,
+					"label": "16.5–17s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 17000,
+					"to": 17500,
+					"label": "17–17.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 17500,
+					"to": 18000,
+					"label": "17.5–18s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 18000,
+					"to": 18500,
+					"label": "18–18.5s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 18500,
+					"to": 19000,
+					"label": "18.5–19s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 19000,
+					"to": 19500,
+					"label": "19–19.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 19500,
+					"to": 20000,
+					"label": "19.5–20s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 20000,
+					"to": 20500,
+					"label": "20–20.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 20500,
+					"to": 21000,
+					"label": "20.5–21s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 21000,
+					"to": 21500,
+					"label": "21–21.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 21500,
+					"to": 22000,
+					"label": "21.5–22s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 22000,
+					"to": 22500,
+					"label": "22–22.5s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 22500,
+					"to": 23000,
+					"label": "22.5–23s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 23000,
+					"to": 23500,
+					"label": "23–23.5s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				},
+				{
+					"from": 23500,
+					"to": 24000,
+					"label": "23.5–24s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 24000,
+					"to": 24500,
+					"label": "24–24.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 24500,
+					"to": 25000,
+					"label": "24.5–25s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 25000,
+					"to": 25500,
+					"label": "25–25.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 25500,
+					"to": 26000,
+					"label": "25.5–26s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 26000,
+					"to": 26500,
+					"label": "26–26.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 26500,
+					"to": 27000,
+					"label": "26.5–27s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 27000,
+					"to": 27500,
+					"label": "27–27.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 27500,
+					"to": 28000,
+					"label": "27.5–28s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 28000,
+					"to": 28500,
+					"label": "28–28.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 28500,
+					"to": 29000,
+					"label": "28.5–29s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 29000,
+					"to": 29500,
+					"label": "29–29.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 29500,
+					"to": 30000,
+					"label": "29.5–30s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 30000,
+					"to": 30500,
+					"label": "30–30.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 30500,
+					"to": 31000,
+					"label": "30.5–31s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 31000,
+					"to": 31500,
+					"label": "31–31.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 31500,
+					"to": 32000,
+					"label": "31.5–32s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 32000,
+					"to": 32500,
+					"label": "32–32.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 32500,
+					"to": 33000,
+					"label": "32.5–33s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 33000,
+					"to": 33500,
+					"label": "33–33.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 33500,
+					"to": 34000,
+					"label": "33.5–34s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 34000,
+					"to": 34500,
+					"label": "34–34.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 34500,
+					"to": 35000,
+					"label": "34.5–35s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 35000,
+					"to": 35500,
+					"label": "35–35.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 35500,
+					"to": 36000,
+					"label": "35.5–36s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 36000,
+					"to": 36500,
+					"label": "36–36.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 36500,
+					"to": 37000,
+					"label": "36.5–37s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 37000,
+					"to": 37500,
+					"label": "37–37.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 37500,
+					"to": 38000,
+					"label": "37.5–38s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 38000,
+					"to": 38500,
+					"label": "38–38.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 38500,
+					"to": 39000,
+					"label": "38.5–39s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 39000,
+					"to": 39500,
+					"label": "39–39.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 39500,
+					"to": 40000,
+					"label": "39.5–40s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 40000,
+					"to": 40500,
+					"label": "40–40.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 40500,
+					"to": 41000,
+					"label": "40.5–41s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 41000,
+					"to": 41500,
+					"label": "41–41.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 41500,
+					"to": 42000,
+					"label": "41.5–42s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 42000,
+					"to": 42500,
+					"label": "42–42.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 42500,
+					"to": 43000,
+					"label": "42.5–43s",
+					"pv": 1,
+					"pvShare": 0,
+					"uv": 1,
+					"uvShare": 0.1,
+					"deviceUv": 1
+				}
+			],
+			"intervals": [
+				{
+					"key": "0-1s",
+					"label": "0–1s",
+					"from": 0,
+					"to": 1000,
+					"pv": 76,
+					"pvShare": 2.4,
+					"uv": 61,
+					"uvShare": 4.3,
+					"deviceUv": 61
+				},
+				{
+					"key": "1-2s",
+					"label": "1–2s",
+					"from": 1000,
+					"to": 2000,
+					"pv": 388,
+					"pvShare": 12.4,
+					"uv": 262,
+					"uvShare": 18.6,
+					"deviceUv": 263
+				},
+				{
+					"key": "2-2.5s",
+					"label": "2–2.5s",
+					"from": 2000,
+					"to": 2500,
+					"pv": 555,
+					"pvShare": 17.8,
+					"uv": 375,
+					"uvShare": 26.6,
+					"deviceUv": 375
+				},
+				{
+					"key": "2.5-4s",
+					"label": "2.5–4s",
+					"from": 2500,
+					"to": 4000,
+					"pv": 1313,
+					"pvShare": 42.1,
+					"uv": 828,
+					"uvShare": 58.6,
+					"deviceUv": 830
+				},
+				{
+					"key": "4-6s",
+					"label": "4–6s",
+					"from": 4000,
+					"to": 6000,
+					"pv": 512,
+					"pvShare": 16.4,
+					"uv": 400,
+					"uvShare": 28.3,
+					"deviceUv": 398
+				},
+				{
+					"key": "6-10s",
+					"label": "6–10s",
+					"from": 6000,
+					"to": 10000,
+					"pv": 249,
+					"pvShare": 8,
+					"uv": 216,
+					"uvShare": 15.3,
+					"deviceUv": 218
+				},
+				{
+					"key": "10s+",
+					"label": "10s+",
+					"from": 10000,
+					"to": null,
+					"pv": 24,
+					"pvShare": 0.8,
+					"uv": 23,
+					"uvShare": 1.6,
+					"deviceUv": 23
+				}
+			],
+			"tail": {
+				"key": "8s+",
+				"label": "8s+",
+				"from": 8000,
+				"to": null,
+				"pv": 76,
+				"pvShare": 2.4,
+				"uv": 73,
+				"uvShare": 5.2,
+				"deviceUv": 73
+			}
+		},
+		{
+			"date": "2026-11-20",
+			"pv": 1253,
+			"uv": 618,
+			"deviceUv": 625,
+			"mean": 3386.9,
+			"p50": 2857.3,
+			"p95": 7188,
+			"min": 436,
+			"max": 17756,
+			"buckets": [
+				{
+					"from": 0,
+					"to": 500,
+					"label": "0–0.5s",
+					"pv": 5,
+					"pvShare": 0.4,
+					"uv": 5,
+					"uvShare": 0.8,
+					"deviceUv": 5
+				},
+				{
+					"from": 500,
+					"to": 1000,
+					"label": "0.5–1s",
+					"pv": 30,
+					"pvShare": 2.4,
+					"uv": 24,
+					"uvShare": 3.9,
+					"deviceUv": 25
+				},
+				{
+					"from": 1000,
+					"to": 1500,
+					"label": "1–1.5s",
+					"pv": 62,
+					"pvShare": 4.9,
+					"uv": 50,
+					"uvShare": 8.1,
+					"deviceUv": 50
+				},
+				{
+					"from": 1500,
+					"to": 2000,
+					"label": "1.5–2s",
+					"pv": 147,
+					"pvShare": 11.7,
+					"uv": 104,
+					"uvShare": 16.8,
+					"deviceUv": 104
+				},
+				{
+					"from": 2000,
+					"to": 2500,
+					"label": "2–2.5s",
+					"pv": 203,
+					"pvShare": 16.2,
+					"uv": 149,
+					"uvShare": 24.1,
+					"deviceUv": 149
+				},
+				{
+					"from": 2500,
+					"to": 3000,
+					"label": "2.5–3s",
+					"pv": 224,
+					"pvShare": 17.9,
+					"uv": 172,
+					"uvShare": 27.8,
+					"deviceUv": 171
+				},
+				{
+					"from": 3000,
+					"to": 3500,
+					"label": "3–3.5s",
+					"pv": 157,
+					"pvShare": 12.5,
+					"uv": 134,
+					"uvShare": 21.7,
+					"deviceUv": 136
+				},
+				{
+					"from": 3500,
+					"to": 4000,
+					"label": "3.5–4s",
+					"pv": 97,
+					"pvShare": 7.7,
+					"uv": 89,
+					"uvShare": 14.4,
+					"deviceUv": 89
+				},
+				{
+					"from": 4000,
+					"to": 4500,
+					"label": "4–4.5s",
+					"pv": 68,
+					"pvShare": 5.4,
+					"uv": 54,
+					"uvShare": 8.7,
+					"deviceUv": 54
+				},
+				{
+					"from": 4500,
+					"to": 5000,
+					"label": "4.5–5s",
+					"pv": 52,
+					"pvShare": 4.2,
+					"uv": 49,
+					"uvShare": 7.9,
+					"deviceUv": 50
+				},
+				{
+					"from": 5000,
+					"to": 5500,
+					"label": "5–5.5s",
+					"pv": 54,
+					"pvShare": 4.3,
+					"uv": 51,
+					"uvShare": 8.3,
+					"deviceUv": 51
+				},
+				{
+					"from": 5500,
+					"to": 6000,
+					"label": "5.5–6s",
+					"pv": 35,
+					"pvShare": 2.8,
+					"uv": 31,
+					"uvShare": 5,
+					"deviceUv": 31
+				},
+				{
+					"from": 6000,
+					"to": 6500,
+					"label": "6–6.5s",
+					"pv": 30,
+					"pvShare": 2.4,
+					"uv": 28,
+					"uvShare": 4.5,
+					"deviceUv": 28
+				},
+				{
+					"from": 6500,
+					"to": 7000,
+					"label": "6.5–7s",
+					"pv": 17,
+					"pvShare": 1.4,
+					"uv": 17,
+					"uvShare": 2.8,
+					"deviceUv": 17
+				},
+				{
+					"from": 7000,
+					"to": 7500,
+					"label": "7–7.5s",
+					"pv": 22,
+					"pvShare": 1.8,
+					"uv": 21,
+					"uvShare": 3.4,
+					"deviceUv": 21
+				},
+				{
+					"from": 7500,
+					"to": 8000,
+					"label": "7.5–8s",
+					"pv": 16,
+					"pvShare": 1.3,
+					"uv": 16,
+					"uvShare": 2.6,
+					"deviceUv": 16
+				},
+				{
+					"from": 8000,
+					"to": 8500,
+					"label": "8–8.5s",
+					"pv": 12,
+					"pvShare": 1,
+					"uv": 12,
+					"uvShare": 1.9,
+					"deviceUv": 12
+				},
+				{
+					"from": 8500,
+					"to": 9000,
+					"label": "8.5–9s",
+					"pv": 6,
+					"pvShare": 0.5,
+					"uv": 6,
+					"uvShare": 1,
+					"deviceUv": 6
+				},
+				{
+					"from": 9000,
+					"to": 9500,
+					"label": "9–9.5s",
+					"pv": 5,
+					"pvShare": 0.4,
+					"uv": 4,
+					"uvShare": 0.6,
+					"deviceUv": 4
+				},
+				{
+					"from": 9500,
+					"to": 10000,
+					"label": "9.5–10s",
+					"pv": 3,
+					"pvShare": 0.2,
+					"uv": 3,
+					"uvShare": 0.5,
+					"deviceUv": 3
+				},
+				{
+					"from": 10000,
+					"to": 10500,
+					"label": "10–10.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 10500,
+					"to": 11000,
+					"label": "10.5–11s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 11000,
+					"to": 11500,
+					"label": "11–11.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 11500,
+					"to": 12000,
+					"label": "11.5–12s",
+					"pv": 1,
+					"pvShare": 0.1,
+					"uv": 1,
+					"uvShare": 0.2,
+					"deviceUv": 1
+				},
+				{
+					"from": 12000,
+					"to": 12500,
+					"label": "12–12.5s",
+					"pv": 4,
+					"pvShare": 0.3,
+					"uv": 4,
+					"uvShare": 0.6,
+					"deviceUv": 4
+				},
+				{
+					"from": 12500,
+					"to": 13000,
+					"label": "12.5–13s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 13000,
+					"to": 13500,
+					"label": "13–13.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 13500,
+					"to": 14000,
+					"label": "13.5–14s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 14000,
+					"to": 14500,
+					"label": "14–14.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 14500,
+					"to": 15000,
+					"label": "14.5–15s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 15000,
+					"to": 15500,
+					"label": "15–15.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 15500,
+					"to": 16000,
+					"label": "15.5–16s",
+					"pv": 1,
+					"pvShare": 0.1,
+					"uv": 1,
+					"uvShare": 0.2,
+					"deviceUv": 1
+				},
+				{
+					"from": 16000,
+					"to": 16500,
+					"label": "16–16.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 16500,
+					"to": 17000,
+					"label": "16.5–17s",
+					"pv": 1,
+					"pvShare": 0.1,
+					"uv": 1,
+					"uvShare": 0.2,
+					"deviceUv": 1
+				},
+				{
+					"from": 17000,
+					"to": 17500,
+					"label": "17–17.5s",
+					"pv": 0,
+					"pvShare": 0,
+					"uv": 0,
+					"uvShare": 0,
+					"deviceUv": 0
+				},
+				{
+					"from": 17500,
+					"to": 18000,
+					"label": "17.5–18s",
+					"pv": 1,
+					"pvShare": 0.1,
+					"uv": 1,
+					"uvShare": 0.2,
+					"deviceUv": 1
+				}
+			],
+			"intervals": [
+				{
+					"key": "0-1s",
+					"label": "0–1s",
+					"from": 0,
+					"to": 1000,
+					"pv": 35,
+					"pvShare": 2.8,
+					"uv": 28,
+					"uvShare": 4.5,
+					"deviceUv": 29
+				},
+				{
+					"key": "1-2s",
+					"label": "1–2s",
+					"from": 1000,
+					"to": 2000,
+					"pv": 209,
+					"pvShare": 16.7,
+					"uv": 138,
+					"uvShare": 22.3,
+					"deviceUv": 139
+				},
+				{
+					"key": "2-2.5s",
+					"label": "2–2.5s",
+					"from": 2000,
+					"to": 2500,
+					"pv": 203,
+					"pvShare": 16.2,
+					"uv": 149,
+					"uvShare": 24.1,
+					"deviceUv": 149
+				},
+				{
+					"key": "2.5-4s",
+					"label": "2.5–4s",
+					"from": 2500,
+					"to": 4000,
+					"pv": 478,
+					"pvShare": 38.1,
+					"uv": 330,
+					"uvShare": 53.4,
+					"deviceUv": 331
+				},
+				{
+					"key": "4-6s",
+					"label": "4–6s",
+					"from": 4000,
+					"to": 6000,
+					"pv": 209,
+					"pvShare": 16.7,
+					"uv": 165,
+					"uvShare": 26.7,
+					"deviceUv": 166
+				},
+				{
+					"key": "6-10s",
+					"label": "6–10s",
+					"from": 6000,
+					"to": 10000,
+					"pv": 111,
+					"pvShare": 8.9,
+					"uv": 94,
+					"uvShare": 15.2,
+					"deviceUv": 94
+				},
+				{
+					"key": "10s+",
+					"label": "10s+",
+					"from": 10000,
+					"to": null,
+					"pv": 8,
+					"pvShare": 0.6,
+					"uv": 8,
+					"uvShare": 1.3,
+					"deviceUv": 8
+				}
+			],
+			"tail": {
+				"key": "8s+",
+				"label": "8s+",
+				"from": 8000,
+				"to": null,
+				"pv": 34,
+				"pvShare": 2.7,
+				"uv": 33,
+				"uvShare": 5.3,
+				"deviceUv": 33
+			}
+		}
+	]
+}
